@@ -6,7 +6,13 @@
     "about": "About us",
     "home": "Home",
     "signin": "Sign in",
-    "register": "Register"
+    "register": "Register",
+    "resources": "Resources",
+    "worldbuilding": "Worldbuilding Tool",
+    "campaignManager": "D&D Campaign Manager",
+    "useCases": "Use Cases",
+    "guides": "Worldbuilding Guides",
+    "learn": "Learning Hub"
   },
   "footer": {
     "tagline1": "Made with ❤️ in Geneva, Switzerland",
@@ -23,7 +29,10 @@
       "forPlayers": "For players",
       "forWorldbuilders": "For worldbuilders",
       "forWriters": "For writers",
-      "forContentCreators": "For content creators"
+      "forContentCreators": "For content creators",
+      "worldbuilding": "Worldbuilding tool",
+      "campaignManager": "Campaign manager",
+      "ttrpgTools": "TTRPG tools"
     },
     "resources": {
       "title": "Resources",
@@ -39,7 +48,8 @@
       "status": "Service status",
       "guidesTitle": "Worldbuilding guides",
       "guideStart": "Start creating your world",
-      "guideHowMuch": "How much worldbuilding do you need"
+      "guideHowMuch": "How much worldbuilding do you need",
+      "comparisonNotion": "Kanka vs Notion"
     },
     "community": {
       "title": "Community",
@@ -259,6 +269,16 @@
     },
     "faq": {
       "title": "FAQ"
+    },
+    "explore": {
+      "title": "Built for every worldbuilder and game master",
+      "lead": "Explore how Kanka fits your table, read our worldbuilding guides, or compare Kanka with other tools.",
+      "toolsTitle": "Core Tools",
+      "worldbuilding": "Worldbuilding Tool",
+      "campaignManager": "D&D Campaign Manager",
+      "ttrpgTools": "TTRPG Tools for GMs",
+      "useCasesTitle": "Use Cases",
+      "guidesTitle": "Guides & Comparisons"
     }
   },
   "features": {
@@ -396,18 +416,54 @@
     "readMore": "Read more",
     "readLess": "Read less",
     "history": {
-      "e1": { "date": "October 2017", "text": "Jay starts working on Kanka" },
-      "e2": { "date": "February 2018", "text": "1,000+ account created" },
-      "e3": { "date": "March 2018", "text": "Launch of the Discord" },
-      "e4": { "date": "January 2020", "text": "Jon joins Kanka" },
-      "e5": { "date": "July 2020", "text": "Jay & Jon quit their jobs to work full time on Kanka" },
-      "e6": { "date": "September 2020", "text": "Launch of the Plugins Library" },
-      "e7": { "date": "October 2020", "text": "Owlchester SNC is founded" },
-      "e8": { "date": "January 2021", "text": "Launch of Kanka 1.0" },
-      "e9": { "date": "October 2021", "text": "100,000th account created" },
-      "e10": { "date": "January 2025", "text": "We launch Kanka 3.0 and introduce custom categories" },
-      "e11": { "date": "Early 2026", "text": "We introduce a new modern text editor" },
-      "e12": { "date": "Soon", "text": "Kanka casually takes over the world" }
+      "e1": {
+        "date": "October 2017",
+        "text": "Jay starts working on Kanka"
+      },
+      "e2": {
+        "date": "February 2018",
+        "text": "1,000+ account created"
+      },
+      "e3": {
+        "date": "March 2018",
+        "text": "Launch of the Discord"
+      },
+      "e4": {
+        "date": "January 2020",
+        "text": "Jon joins Kanka"
+      },
+      "e5": {
+        "date": "July 2020",
+        "text": "Jay & Jon quit their jobs to work full time on Kanka"
+      },
+      "e6": {
+        "date": "September 2020",
+        "text": "Launch of the Plugins Library"
+      },
+      "e7": {
+        "date": "October 2020",
+        "text": "Owlchester SNC is founded"
+      },
+      "e8": {
+        "date": "January 2021",
+        "text": "Launch of Kanka 1.0"
+      },
+      "e9": {
+        "date": "October 2021",
+        "text": "100,000th account created"
+      },
+      "e10": {
+        "date": "January 2025",
+        "text": "We launch Kanka 3.0 and introduce custom categories"
+      },
+      "e11": {
+        "date": "Early 2026",
+        "text": "We introduce a new modern text editor"
+      },
+      "e12": {
+        "date": "Soon",
+        "text": "Kanka casually takes over the world"
+      }
     },
     "translators": {
       "l1": "English, French",
@@ -503,7 +559,8 @@
     "moreComparisons": "More comparisons",
     "vsWorldAnvil": "Kanka vs World Anvil",
     "vsObsidian": "Kanka vs Obsidian",
-    "vsLegendKeeper": "Kanka vs LegendKeeper"
+    "vsLegendKeeper": "Kanka vs LegendKeeper",
+    "vsNotion": "Kanka vs Notion"
   },
   "comparison": {
     "title": "Kanka vs World Anvil: Choosing Your Worldbuilding Platform",
@@ -575,7 +632,18 @@
     "conclusionBody": "Choose Kanka if you want a modern, intuitive platform that seamlessly blends worldbuilding with RPG campaign management, and value quick setup with consistent organization tools.",
     "preview4Alt": "Kanka dashboard with intro, calendar, recaps",
     "preview4Caption": "Focus on your worldbuilding and let Kanka handle the rest.",
-    "ctaLink": "Join 425,000 worldbuilders who didn't want to pay for complexity they'd never use."
+    "ctaLink": "Join 425,000 worldbuilders who didn't want to pay for complexity they'd never use.",
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "q1": "Is Kanka a good free alternative to World Anvil?",
+      "a1": "Yes. Kanka’s free plan includes unlimited campaigns, unlimited entries, private worlds, interactive maps, custom calendars, timelines, and player permissions—features that require paid tiers on World Anvil.",
+      "q2": "Can I keep my world private for free on Kanka?",
+      "a2": "Yes. Campaigns on Kanka are private by default on the free tier, and you can share specific entries or map pins with invited players while keeping GM secrets hidden.",
+      "q3": "How does Kanka’s learning curve compare to World Anvil?",
+      "a3": "Kanka uses a clean, consistent interface across 20+ entity types so you can start building in minutes without configuring complex CSS or dozens of article templates.",
+      "q4": "Can I export my campaign data from Kanka anytime?",
+      "a4": "Yes. Every user—including free accounts—can export their entire campaign data anytime with no paywall, and Kanka’s codebase is source-available on GitHub."
+    }
   },
   "comparisonObsidian": {
     "title": "Kanka vs Obsidian for Worldbuilding & TTRPGs",
@@ -831,5 +899,75 @@
     "machineReadableBody": "Use llms.txt as a concise index of Kanka's public resources and developer documentation.",
     "llmsLink": "Read llms.txt",
     "baseUrlTitle": "API base URL"
+  },
+  "comparisonNotion": {
+    "title": "Kanka vs Notion for D&D & Worldbuilding",
+    "lead": "Notion is a versatile all-in-one workspace for notes and databases. Kanka is a purpose-built worldbuilding and RPG campaign manager—giving you interactive maps, custom calendars, timelines, and granular player permissions out of the box, without spending hours building templates.",
+    "tableTitle": "At a glance: Kanka vs Notion",
+    "setupTitle": "Ready in Minutes vs. DIY Template Engineering",
+    "setupBody1": "Notion is a blank canvas. Running a D&D campaign or building a fictional world in Notion usually means hunting down community templates, wiring relational databases together, and maintaining rollups for NPCs, locations, sessions, and quests.",
+    "setupBody2": "Kanka is built specifically for worldbuilders and game masters from day one. Characters, locations, organizations, quests, items, and 20+ other categories are already connected with {'@'}mentions and relationship webs—so you spend your prep time creating lore, not debugging database formulas.",
+    "preview1Alt": "Kanka campaign dashboard with structured RPG categories and quick links",
+    "preview1Caption": "Structured categories, dashboards, and {'@'}mentions work together immediately—no template setup needed.",
+    "visualTitle": "Native Interactive Maps, Calendars & Timelines",
+    "visualBody1": "Notion has no native interactive map viewer, fantasy calendar builder, or era-based timeline. Embedding third-party widgets or maintaining flat tables makes it hard to visualize geography and history.",
+    "visualBody2": "Kanka includes multi-layer interactive maps with permission-aware pins and polygons, custom fantasy calendars (with moons, seasons, and automatic character ages), and interactive timelines linked directly to your world entries.",
+    "preview2Alt": "Kanka interactive map with layers, polygons, and custom pins",
+    "preview2Caption": "Upload world or regional maps, draw territories, and pin locations with per-player visibility.",
+    "preview3Alt": "Kanka interactive timeline organized by eras and linked entries",
+    "preview3Caption": "Organize your world’s history across eras and link every event directly to characters and places.",
+    "permissionsTitle": "Spoiler-Free Player Sharing & Role Permissions",
+    "permissionsBody1": "Sharing a Notion workspace with your players without leaking GM secrets requires splitting private and public databases or paying for per-member workspace seats as your group grows.",
+    "permissionsBody2": "Kanka lets you invite unlimited players for free and control visibility per entity, attribute, relation, or map pin. You can even preview your campaign as a specific player to verify secrets stay hidden.",
+    "decisionTitle": "Which one should you choose?",
+    "chooseKankaTitle": "Choose Kanka if...",
+    "chooseKanka1": "You want a free-forever worldbuilding and D&D campaign manager with unlimited entries and no block limits",
+    "chooseKanka2": "You need interactive maps, custom fantasy calendars, and timelines linked to your lore",
+    "chooseKanka3": "You want spoiler-free player permissions and unlimited free collaborators",
+    "chooseKanka4": "You value an independent, source-available platform with full campaign export anytime",
+    "chooseNotionTitle": "Choose Notion if...",
+    "chooseNotion1": "You already live in Notion for work or study and want your campaign in the same workspace",
+    "chooseNotion2": "You enjoy designing custom databases, Kanban boards, and workflows from scratch",
+    "chooseNotion3": "You do not need native maps, fantasy calendars, or granular RPG player permissions",
+    "testimonialRole": "30+ year GM & subscriber",
+    "testimonialQuote": "\"After decades of scattered notebooks and general-purpose tools, Kanka gives me one place where every NPC, faction, and location connects naturally during a live session.\"",
+    "faqTitle": "Frequently asked questions",
+    "ctaLink": "Start your free campaign in Kanka",
+    "table": {
+      "freePlan": "Free plan",
+      "freePlanKanka": "Free forever (unlimited campaigns, entries & players, no block limits)",
+      "freePlanComp": "Free personal plan has a 5,000-block cap (including deleted blocks in trash) plus guest/team limits",
+      "setup": "Setup time & learning curve",
+      "setupKanka": "Ready out of the box in minutes",
+      "setupComp": "Requires building or importing custom templates & databases",
+      "structure": "RPG & worldbuilding structure",
+      "structureKanka": "20+ dedicated categories + custom categories & quests",
+      "structureComp": "Generic pages & databases you must structure yourself",
+      "maps": "Interactive maps",
+      "mapsKanka": "Built-in multi-layer maps, pins, polygons & player visibility",
+      "mapsComp": "Not built in (requires external embeds)",
+      "calendars": "Custom calendars & timelines",
+      "calendarsKanka": "Native fantasy calendars, moons, seasons & era timelines",
+      "calendarsComp": "Basic real-world date/timeline views only",
+      "permissions": "Player permissions & secrets",
+      "permissionsKanka": "Granular per-entry, per-pin & per-attribute secrets free",
+      "permissionsComp": "Page-level sharing; hiding GM spoilers requires separate databases",
+      "mentions": "Search & {'@'}mentions",
+      "mentionsKanka": "Instant {'@'}mentions, backlinks & relationship webs",
+      "mentionsComp": "{'@'}mentions and page links across workspace",
+      "ownership": "Data ownership & export",
+      "ownershipKanka": "Full campaign export anytime; source-available on GitHub",
+      "ownershipComp": "Markdown/CSV/HTML export; closed-source SaaS"
+    },
+    "faq": {
+      "q1": "Is Kanka better than Notion for D&D and worldbuilding?",
+      "a1": "If you want to start playing or worldbuilding right away, yes. Kanka includes RPG-specific categories, interactive maps, custom fantasy calendars, timelines, and spoiler-free player permissions out of the box—whereas Notion requires hours of template and database setup.",
+      "q2": "Is Kanka free for my whole D&D group?",
+      "a2": "Yes. Kanka’s free plan includes unlimited campaigns, unlimited entries, and unlimited players with role-based permissions—with no per-seat pricing or block caps (unlike Notion’s 5,000-block free-tier limit, which even counts deleted blocks in trash).",
+      "q3": "Can Kanka replace Notion templates for maps and calendars?",
+      "a3": "Yes. Kanka has native multi-layer maps with clickable pins and polygons, plus custom fantasy calendars with moons, seasons, and automatic character age tracking—features Notion does not support natively.",
+      "q4": "Can I export my worldbuilding data from Kanka?",
+      "a4": "Yes. You can export your entire campaign anytime on any plan, including the free tier, with no paywall or lock-in."
+    }
   }
 }

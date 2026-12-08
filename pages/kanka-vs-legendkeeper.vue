@@ -92,6 +92,9 @@
       <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="btn">
         {{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}
       </NuxtLink>
+      <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
+        {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
+      </NuxtLink>
     </div>
   </Section>
 </template>

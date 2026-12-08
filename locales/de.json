@@ -7,7 +7,13 @@
     "home": "Startseite",
     "signin": "Anmelden",
     "register": "Konto erstellen",
-    "skipToContent": "Zum Inhalt springen"
+    "skipToContent": "Zum Inhalt springen",
+    "resources": "Ressourcen",
+    "worldbuilding": "Worldbuilding-Tool",
+    "campaignManager": "D&D Kampagnen-Manager",
+    "useCases": "Anwendungsfälle",
+    "guides": "Worldbuilding-Guides",
+    "learn": "Lernzentrum"
   },
   "footer": {
     "tagline1": "Mit ❤️ aus Genf.",
@@ -24,7 +30,10 @@
       "forPlayers": "Für Spieler",
       "forWorldbuilders": "Für Weltenbauer",
       "forWriters": "Für Autoren",
-      "forContentCreators": "Für Kreative"
+      "forContentCreators": "Für Kreative",
+      "worldbuilding": "Worldbuilding-Tool",
+      "campaignManager": "Kampagnen-Manager",
+      "ttrpgTools": "TTRPG-Tools"
     },
     "resources": {
       "title": "Ressourcen",
@@ -40,7 +49,8 @@
       "status": "Systemstatus",
       "guidesTitle": "Leitfäden zum Weltenbau",
       "guideStart": "Wie fängst du mit deiner Welt an?",
-      "guideHowMuch": "Was brauchst du für die erste Runde?"
+      "guideHowMuch": "Was brauchst du für die erste Runde?",
+      "comparisonNotion": "Kanka vs Notion"
     },
     "community": {
       "title": "Community",
@@ -262,6 +272,16 @@
     },
     "faq": {
       "title": "Häufige Fragen"
+    },
+    "explore": {
+      "title": "Gemacht für alle Worldbuilder und Spielleiter",
+      "lead": "Entdecke, wie Kanka zu deiner Gruppe passt, lies unsere Worldbuilding-Guides oder vergleiche Kanka mit anderen Tools.",
+      "toolsTitle": "Haupt-Tools",
+      "worldbuilding": "Worldbuilding-Tool",
+      "campaignManager": "D&D Kampagnen-Manager",
+      "ttrpgTools": "TTRPG-Tools für SLs",
+      "useCasesTitle": "Anwendungsfälle",
+      "guidesTitle": "Guides & Vergleiche"
     }
   },
   "features": {
@@ -588,7 +608,8 @@
     "moreComparisons": "Weitere Vergleiche",
     "vsWorldAnvil": "Kanka vs World Anvil",
     "vsObsidian": "Kanka vs Obsidian",
-    "vsLegendKeeper": "Kanka vs LegendKeeper"
+    "vsLegendKeeper": "Kanka vs LegendKeeper",
+    "vsNotion": "Kanka vs Notion"
   },
   "comparison": {
     "title": "Kanka und World Anvil im Vergleich",
@@ -660,7 +681,18 @@
     "conclusionBody": "Fang mit einem Ort oder einer Quest an. Lege die beteiligten Figuren an und verknüpfe ihre Einträge. Bei der nächsten Runde merkst du, welche Notizen du noch ergänzen willst.",
     "preview4Alt": "Kampagnen-Dashboard mit Einführung, Kalender und Berichten",
     "preview4Caption": "Auf dem Dashboard kannst du sammeln, was deine Gruppe am häufigsten nachschlägt.",
-    "ctaLink": "Kostenlose Kampagne erstellen"
+    "ctaLink": "Kostenlose Kampagne erstellen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": {
+      "q1": "Ist Kanka eine gute kostenlose Alternative zu World Anvil?",
+      "a1": "Ja. Kankas kostenloser Tarif umfasst unbegrenzte Kampagnen, unbegrenzte Einträge, private Welten, interaktive Karten, eigene Kalender, Zeitstrahlen und Spieler-Berechtigungen – Funktionen, die bei World Anvil kostenpflichtig sind.",
+      "q2": "Kann ich meine Welt auf Kanka kostenlos privat halten?",
+      "a2": "Ja. Kampagnen sind bei Kanka im kostenlosen Tarif standardmäßig privat, und du kannst gezielt Einträge oder Karten-Pins für Spieler freigeben.",
+      "q3": "Wie ist die Lernkurve im Vergleich zu World Anvil?",
+      "a3": "Kanka bietet eine klare, einheitliche Oberfläche über 20+ Kategorien hinweg, sodass du in wenigen Minuten ohne komplexes CSS starten kannst.",
+      "q4": "Kann ich meine Kampagnendaten jederzeit exportieren?",
+      "a4": "Ja. Jeder Nutzer – auch im kostenlosen Tarif – kann seine komplette Kampagne jederzeit ohne Paywall exportieren."
+    }
   },
   "comparisonObsidian": {
     "title": "Kanka vs Obsidian für Weltenbau & Pen & Paper",
@@ -1029,6 +1061,80 @@
     "worldbuilding-guides": {
       "title": "Leitfäden zum Weltenbau mit Kanka",
       "description": "Wo fängst du an und was brauchst du für deine erste Runde? Hier findest du Beispiele für beides."
+    },
+    "kanka-vs-notion": {
+      "title": "Kanka vs Notion (2026): Spezielle RPG- & Worldbuilding-Alternative",
+      "description": "Vergleiche Kanka und Notion für D&D-Kampagnen und Worldbuilding. Spare dir stundenlanges Template-Basteln: Karten, Kalender und Rechte sind kostenlos integriert."
+    }
+  },
+  "comparisonNotion": {
+    "title": "Kanka vs Notion für D&D & Worldbuilding",
+    "lead": "Notion ist ein vielseitiger Workspace für Notizen und Datenbanken. Kanka ist ein spezialisierter Worldbuilding- und RPG-Kampagnen-Manager mit interaktiven Karten, Fantasy-Kalendern, Zeitstrahlen und Spieler-Rechten direkt ab Start.",
+    "tableTitle": "Auf einen Blick: Kanka vs Notion",
+    "setupTitle": "In Minuten startklar vs. stundenlanges Template-Basteln",
+    "setupBody1": "Notion ist eine leere Leinwand. Eine D&D-Kampagne in Notion bedeutet meist, Community-Templates anzupassen und Datenbanken selbst zu verknüpfen.",
+    "setupBody2": "Kanka ist von Tag eins an für SLs und Worldbuilder gebaut: 20+ Kategorien, {'@'}Erwähnungen und Beziehungsnetze greifen sofort ineinander.",
+    "preview1Alt": "Kanka Kampagnen-Dashboard mit strukturierten RPG-Kategorien",
+    "preview1Caption": "Strukturierte Kategorien, Dashboards und {'@'}Erwähnungen funktionieren sofort ohne Setup.",
+    "visualTitle": "Native interaktive Karten, Kalender & Zeitstrahlen",
+    "visualBody1": "Notion hat keinen nativen Karten-Viewer, keinen Fantasy-Kalender und keine Ären-Zeitstrahlen.",
+    "visualBody2": "Kanka bietet mehrschichtige Karten mit sichtbarkeitsgesteuerten Pins, eigene Fantasy-Kalender mit Monden und Jahreszeiten sowie verknüpfte Zeitstrahlen.",
+    "preview2Alt": "Interaktive Kanka-Karte mit Ebenen und Pins",
+    "preview2Caption": "Lade Weltkarten hoch, zeichne Regionen und steuere die Sichtbarkeit pro Spieler.",
+    "preview3Alt": "Interaktiver Kanka-Zeitstrahl nach Ären",
+    "preview3Caption": "Organisiere deine Weltgeschichte nach Ären und verknüpfe Ereignisse mit Charakteren und Orten.",
+    "permissionsTitle": "Spoilerfreies Teilen & granulare Rechte",
+    "permissionsBody1": "In Notion erfordern SL-Geheimnisse meist getrennte Datenbanken oder kostenpflichtige Team-Plätze.",
+    "permissionsBody2": "Mit Kanka lädst du kostenlos unbegrenzt Spieler ein und steuerst die Sichtbarkeit pro Eintrag, Attribut oder Karten-Pin.",
+    "decisionTitle": "Welches Tool passt zu dir?",
+    "chooseKankaTitle": "Wähle Kanka, wenn...",
+    "chooseKanka1": "du einen dauerhaft kostenlosen Worldbuilding- und Kampagnen-Manager mit unbegrenzten Einträgen und ohne Block-Limit suchst",
+    "chooseKanka2": "du interaktive Karten, Fantasy-Kalender und Zeitstrahlen integriert brauchst",
+    "chooseKanka3": "du spoilerfreie Spieler-Berechtigungen und unbegrenzte Mitspieler möchtest",
+    "chooseKanka4": "dir voller Datenexport und eine unabhängige Plattform wichtig sind",
+    "chooseNotionTitle": "Wähle Notion, wenn...",
+    "chooseNotion1": "du Notion bereits beruflich nutzt und alles in einem Workspace halten willst",
+    "chooseNotion2": "du gerne eigene Datenbanken und Kanban-Boards von Grund auf baust",
+    "chooseNotion3": "du keine nativen Karten, Kalender oder RPG-Rechte benötigst",
+    "testimonialRole": "30+ Jahre SL & Abonnent",
+    "testimonialQuote": "\"Nach Jahrzehnten mit verstreuten Notizen gibt mir Kanka einen zentralen Ort, an dem NSCs, Fraktionen und Orte am Spieltisch sofort zusammenfinden.\"",
+    "faqTitle": "Häufig gestellte Fragen",
+    "ctaLink": "Kostenlose Kampagne in Kanka starten",
+    "table": {
+      "freePlan": "Kostenloser Tarif",
+      "freePlanKanka": "Dauerhaft kostenlos (unbegrenzte Kampagnen, Einträge & Spieler, ohne Block-Limit)",
+      "freePlanComp": "Kostenloser Tarif auf 5.000 Blöcke begrenzt (inkl. gelöschter Blöcke im Papierkorb) plus Team-Limits",
+      "setup": "Einrichtung & Lernkurve",
+      "setupKanka": "In Minuten sofort einsatzbereit",
+      "setupComp": "Erfordert eigene Templates & Datenbank-Logik",
+      "structure": "RPG- & Worldbuilding-Struktur",
+      "structureKanka": "20+ feste Kategorien + eigene Kategorien & Quests",
+      "structureComp": "Allgemeine Seiten & Datenbanken selbst aufzubauen",
+      "maps": "Interaktive Karten",
+      "mapsKanka": "Mehrschichtige Karten, Pins, Polygone & Spielersichtbarkeit",
+      "mapsComp": "Nicht integriert (nur über externe Embeds)",
+      "calendars": "Kalender & Zeitstrahlen",
+      "calendarsKanka": "Native Fantasy-Kalender, Monde, Jahreszeiten & Ären",
+      "calendarsComp": "Nur einfache Echtzeit-Datumsansichten",
+      "permissions": "Spieler-Rechte & Geheimnisse",
+      "permissionsKanka": "Granulare Geheimnisse pro Eintrag, Pin & Attribut kostenlos",
+      "permissionsComp": "Seitenfreigabe; SL-Geheimnisse erfordern getrennte Datenbanken",
+      "mentions": "Suche & {'@'}Erwähnungen",
+      "mentionsKanka": "Sofortige {'@'}Erwähnungen, Backlinks & Beziehungsnetze",
+      "mentionsComp": "{'@'}Erwähnungen und Seitenlinks im Workspace",
+      "ownership": "Dateneigentum & Export",
+      "ownershipKanka": "Voller Export jederzeit; Quellcode auf GitHub einsehbar",
+      "ownershipComp": "Markdown/CSV/HTML-Export; Closed-Source-SaaS"
+    },
+    "faq": {
+      "q1": "Ist Kanka besser als Notion für D&D und Worldbuilding?",
+      "a1": "Wenn du direkt loslegen willst, ja. Kanka bringt RPG-Kategorien, interaktive Karten, Fantasy-Kalender, Zeitstrahlen und spoilerfreie Spieler-Rechte von Haus aus mit.",
+      "q2": "Ist Kanka für meine ganze D&D-Gruppe kostenlos?",
+      "a2": "Ja. Im kostenlosen Tarif sind unbegrenzte Kampagnen, Einträge und Spieler enthalten – ohne Sitzplatzpreise oder Block-Limits (anders als Notions 5.000-Blöcke-Limit im kostenlosen Tarif, das sogar gelöschte Blöcke im Papierkorb mitzählt).",
+      "q3": "Kann Kanka Notion-Templates für Karten und Kalender ersetzen?",
+      "a3": "Ja. Kanka bietet native interaktive Karten und individuelle Fantasy-Kalender direkt verknüpft mit deinen Welteinträgen.",
+      "q4": "Kann ich meine Daten aus Kanka exportieren?",
+      "a4": "Ja, der komplette Kampagnen-Export steht dir jederzeit in jedem Tarif – auch kostenlos – offen."
     }
   }
 }

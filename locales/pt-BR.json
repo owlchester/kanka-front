@@ -6,7 +6,13 @@
     "about": "Sobre nós",
     "home": "Início",
     "signin": "Entrar",
-    "register": "Cadastrar"
+    "register": "Cadastrar",
+    "resources": "Recursos",
+    "worldbuilding": "Ferramenta de Worldbuilding",
+    "campaignManager": "Gerenciador de Campanhas D&D",
+    "useCases": "Casos de uso",
+    "guides": "Guias de Worldbuilding",
+    "learn": "Central de aprendizado"
   },
   "footer": {
     "tagline1": "Feito com ❤️ em Genebra, Suíça",
@@ -23,7 +29,10 @@
       "forPlayers": "Para jogadores",
       "forWorldbuilders": "Para criadores de mundos",
       "forWriters": "Para escritores",
-      "forContentCreators": "Para criadores de conteúdo"
+      "forContentCreators": "Para criadores de conteúdo",
+      "worldbuilding": "Ferramenta de worldbuilding",
+      "campaignManager": "Gerenciador de campanhas",
+      "ttrpgTools": "Ferramentas de RPG"
     },
     "resources": {
       "title": "Recursos",
@@ -39,7 +48,8 @@
       "status": "Status do serviço",
       "guidesTitle": "Guias de worldbuilding",
       "guideStart": "Comece a criar o teu mundo",
-      "guideHowMuch": "Quanta construção de mundo tu precisas"
+      "guideHowMuch": "Quanta construção de mundo tu precisas",
+      "comparisonNotion": "Kanka vs Notion"
     },
     "community": {
       "title": "Comunidade",
@@ -259,6 +269,16 @@
     },
     "faq": {
       "title": "FAQ"
+    },
+    "explore": {
+      "title": "Feito para cada worldbuilder e mestre de RPG",
+      "lead": "Veja como o Kanka se adapta à sua mesa, leia nossos guias de worldbuilding ou compare o Kanka com outras ferramentas.",
+      "toolsTitle": "Ferramentas principais",
+      "worldbuilding": "Ferramenta de Worldbuilding",
+      "campaignManager": "Gerenciador de Campanhas D&D",
+      "ttrpgTools": "Ferramentas para Mestres",
+      "useCasesTitle": "Casos de uso",
+      "guidesTitle": "Guias e comparativos"
     }
   },
   "features": {
@@ -396,18 +416,54 @@
     "readMore": "Ler mais",
     "readLess": "Ler menos",
     "history": {
-      "e1": { "date": "Outubro 2017", "text": "Jay começa a trabalhar no Kanka" },
-      "e2": { "date": "Fevereiro 2018", "text": "Mais de 1.000 contas criadas" },
-      "e3": { "date": "Março 2018", "text": "Lançamento do Discord" },
-      "e4": { "date": "Janeiro 2020", "text": "Jon se junta ao Kanka" },
-      "e5": { "date": "Julho 2020", "text": "Jay e Jon deixam seus empregos para trabalhar em tempo integral no Kanka" },
-      "e6": { "date": "Setembro 2020", "text": "Lançamento da Plugins Library" },
-      "e7": { "date": "Outubro 2020", "text": "Owlchester SNC é fundada" },
-      "e8": { "date": "Janeiro 2021", "text": "Lançamento do Kanka 1.0" },
-      "e9": { "date": "Outubro 2021", "text": "100.000ª conta criada" },
-      "e10": { "date": "Janeiro 2025", "text": "Lançamos o Kanka 3.0 e introduzimos as categorias personalizadas" },
-      "e11": { "date": "Início de 2026", "text": "Introduzimos um novo editor de texto moderno" },
-      "e12": { "date": "Em breve", "text": "Kanka toma conta do mundo tranquilamente" }
+      "e1": {
+        "date": "Outubro 2017",
+        "text": "Jay começa a trabalhar no Kanka"
+      },
+      "e2": {
+        "date": "Fevereiro 2018",
+        "text": "Mais de 1.000 contas criadas"
+      },
+      "e3": {
+        "date": "Março 2018",
+        "text": "Lançamento do Discord"
+      },
+      "e4": {
+        "date": "Janeiro 2020",
+        "text": "Jon se junta ao Kanka"
+      },
+      "e5": {
+        "date": "Julho 2020",
+        "text": "Jay e Jon deixam seus empregos para trabalhar em tempo integral no Kanka"
+      },
+      "e6": {
+        "date": "Setembro 2020",
+        "text": "Lançamento da Plugins Library"
+      },
+      "e7": {
+        "date": "Outubro 2020",
+        "text": "Owlchester SNC é fundada"
+      },
+      "e8": {
+        "date": "Janeiro 2021",
+        "text": "Lançamento do Kanka 1.0"
+      },
+      "e9": {
+        "date": "Outubro 2021",
+        "text": "100.000ª conta criada"
+      },
+      "e10": {
+        "date": "Janeiro 2025",
+        "text": "Lançamos o Kanka 3.0 e introduzimos as categorias personalizadas"
+      },
+      "e11": {
+        "date": "Início de 2026",
+        "text": "Introduzimos um novo editor de texto moderno"
+      },
+      "e12": {
+        "date": "Em breve",
+        "text": "Kanka toma conta do mundo tranquilamente"
+      }
     },
     "translators": {
       "l1": "Inglês, Francês",
@@ -503,7 +559,8 @@
     "moreComparisons": "Mais comparações",
     "vsWorldAnvil": "Kanka vs World Anvil",
     "vsObsidian": "Kanka vs Obsidian",
-    "vsLegendKeeper": "Kanka vs LegendKeeper"
+    "vsLegendKeeper": "Kanka vs LegendKeeper",
+    "vsNotion": "Kanka vs Notion"
   },
   "comparison": {
     "title": "Kanka vs World Anvil: Escolhendo a tua plataforma de worldbuilding",
@@ -575,7 +632,18 @@
     "conclusionBody": "Escolha o Kanka se tu quiseres uma plataforma moderna e intuitiva que combina perfeitamente o worldbuilding com o gerenciamento de campanhas de RPG, e se valorizas uma configuração rápida com ferramentas de organização consistentes.",
     "preview4Alt": "Painel do Kanka com introdução, calendário e resumos",
     "preview4Caption": "Foque no teu worldbuilding e deixa o Kanka cuidar do resto.",
-    "ctaLink": "Junte-se a 425.000 criadores de mundos que não queriam pagar por complexidade que nunca usariam."
+    "ctaLink": "Junte-se a 425.000 criadores de mundos que não queriam pagar por complexidade que nunca usariam.",
+    "faqTitle": "Perguntas frequentes",
+    "faq": {
+      "q1": "O Kanka é uma boa alternativa gratuita ao World Anvil?",
+      "a1": "Sim. O plano gratuito do Kanka inclui campanhas ilimitadas, entradas ilimitadas, mundos privados, mapas interativos, calendários personalizados, linhas do tempo e permissões de jogadores — recursos que exigem planos pagos no World Anvil.",
+      "q2": "Posso manter meu mundo privado gratuitamente no Kanka?",
+      "a2": "Sim. As campanhas no Kanka são privadas por padrão no plano gratuito, e você pode compartilhar entradas ou pinos específicos do mapa com seus jogadores mantendo os segredos do mestre ocultos.",
+      "q3": "Como é a curva de aprendizado em comparação ao World Anvil?",
+      "a3": "O Kanka usa uma interface limpa e consistente em mais de 20 tipos de entidades para você começar em minutos, sem precisar configurar CSS complexo nem dezenas de templates.",
+      "q4": "Posso exportar os dados da minha campanha a qualquer momento?",
+      "a4": "Sim. Qualquer usuário, inclusive no plano gratuito, pode exportar toda a campanha a qualquer momento sem paywall."
+    }
   },
   "comparisonObsidian": {
     "title": "Kanka vs Obsidian para worldbuilding e RPGs de mesa",
@@ -831,5 +899,177 @@
     "machineReadableBody": "Use o llms.txt como um índice conciso dos recursos públicos e da documentação para desenvolvedores do Kanka.",
     "llmsLink": "Ler llms.txt",
     "baseUrlTitle": "URL base da API"
+  },
+  "seo": {
+    "home": {
+      "title": "Kanka — Gerenciador de Campanhas RPG e Worldbuilding Grátis",
+      "description": "Organize campanhas de D&D e RPG, personagens, mapas interativos e linhas do tempo em uma só ferramenta de worldbuilding. Grátis para começar."
+    },
+    "features": {
+      "title": "Recursos do Kanka — Mapas, Personagens, Calendários e Lore",
+      "description": "Conheça todos os recursos do Kanka: mais de 20 categorias, menções automáticas, mapas interativos, calendários personalizados e permissões para jogadores."
+    },
+    "pricing": {
+      "title": "Planos e Preços do Kanka — Comece Grátis para Sempre",
+      "description": "Crie campanhas e entradas ilimitadas gratuitamente no Kanka. Compare os planos pagos caso queira uploads maiores, temas personalizados e recursos extras."
+    },
+    "about": {
+      "title": "Sobre o Kanka — A Equipe Independente por Trás da Ferramenta",
+      "description": "Conheça Jay e Jon e descubra como o Kanka cresceu de notas de campanha para uma plataforma independente financiada pela comunidade desde 2017."
+    },
+    "premium": {
+      "title": "Campanhas Premium no Kanka — Mais Poder para Toda a Mesa",
+      "description": "Personalize sua campanha com temas, compartilhe arquivos maiores, recupere entradas excluídas e libere recursos extras para todos os jogadores da mesa."
+    },
+    "campaigns": {
+      "title": "Campanhas Públicas no Kanka — Explore Mundos da Comunidade",
+      "description": "Descubra mundos e campanhas de RPG compartilhados pela comunidade do Kanka e encontre inspiração para organizar seu próprio cenário."
+    },
+    "showcase": {
+      "title": "Vitrine de Campanhas — Mundos em Destaque no Kanka",
+      "description": "Explore uma seleção especial de mundos e campanhas criadas por mestres, escritores e worldbuilders da comunidade Kanka."
+    },
+    "kanka-vs-worldanvil": {
+      "title": "Kanka vs World Anvil (2026): Alternativa Gratuita e Comparativo",
+      "description": "Procurando uma alternativa gratuita ao World Anvil? Compare Kanka e World Anvil em plano gratuito privado, mapas, facilidade de uso e exportação de dados."
+    },
+    "kanka-vs-obsidian": {
+      "title": "Kanka vs Obsidian para Worldbuilding e RPG (Comparativo 2026)",
+      "description": "Gosta dos links do Obsidian, mas quer zero configuração de plugins, mapas interativos, calendários e permissões para jogadores? Compare as duas ferramentas."
+    },
+    "kanka-vs-legendkeeper": {
+      "title": "Kanka vs LegendKeeper (2026): Comparativo de Worldbuilding",
+      "description": "Compare Kanka e LegendKeeper em preço, plano gratuito, mapas, calendários, linhas do tempo e ferramentas de campanha para mestres e criadores."
+    },
+    "kanka-vs-notion": {
+      "title": "Kanka vs Notion (2026): Alternativa Pronta para RPG e Worldbuilding",
+      "description": "Compare Kanka e Notion para campanhas de D&D e worldbuilding. Economize horas de templates e tenha mapas, calendários e permissões prontos grátis."
+    },
+    "kb": {
+      "title": "Perguntas Frequentes sobre o Kanka — Base de Conhecimento",
+      "description": "Tire dúvidas sobre campanhas gratuitas, mapas, permissões de jogadores, exportação de dados e assinaturas no Kanka."
+    },
+    "contact": {
+      "title": "Contato — Fale com a Equipe do Kanka",
+      "description": "Tem alguma dúvida, sugestão ou encontrou um problema? Entre em contato com a equipe do Kanka por e-mail ou junte-se ao nosso Discord."
+    },
+    "partners": {
+      "title": "Parceiros do Kanka — Comunidade e Integrações RPG",
+      "description": "Conheça os criadores, ferramentas e equipes parceiras que colaboram com o ecossistema do Kanka."
+    },
+    "hall-of-fame": {
+      "title": "Hall da Fama do Kanka — Apoiadores da Comunidade",
+      "description": "Conheça os apoiadores e assinantes que ajudam a manter o Kanka independente e em constante evolução desde 2017."
+    },
+    "developers": {
+      "title": "API e Recursos para Desenvolvedores — Kanka",
+      "description": "Acesse a documentação da API REST do Kanka e crie integrações, bots ou ferramentas personalizadas para suas campanhas."
+    },
+    "security": {
+      "title": "Segurança, Privacidade e Backups no Kanka",
+      "description": "Saiba como o Kanka hospeda, protege e faz backup dos seus mundos e campanhas, com exportação completa disponível a qualquer momento."
+    },
+    "press-kit": {
+      "title": "Kit de Imprensa do Kanka — Logos e Informações Oficiais",
+      "description": "Baixe logotipos oficiais, capturas de tela e descrições do Kanka para artigos, vídeos e materiais de divulgação."
+    },
+    "roadmap": {
+      "title": "Roadmap do Kanka — Próximos Recursos e Sugestões",
+      "description": "Veja o que estamos desenvolvendo para o Kanka e acompanhe as sugestões e votos da comunidade."
+    },
+    "worldbuilding": {
+      "title": "Ferramenta de Worldbuilding Grátis para RPG e Livros — Kanka",
+      "description": "Conecte personagens, lugares, facções e histórias com menções automáticas. Crie um mundo consistente no Kanka gratuitamente."
+    },
+    "ttrpg-tools": {
+      "title": "Ferramentas de RPG de Mesa para Mestres — Kanka",
+      "description": "Tudo o que o mestre precisa em um só lugar: NPCs, mapas interativos, missões, calendários e notas conectadas para D&D e qualquer sistema."
+    },
+    "campaign-manager": {
+      "title": "Gerenciador de Campanhas de D&D e RPG — Kanka",
+      "description": "Mantenha cada NPC, missão, sessão e trama interligados e fáceis de achar durante o jogo. Gerenciador de campanhas grátis para mestres."
+    },
+    "use-cases": {
+      "title": "Casos de Uso do Kanka — Para Mestres, Escritores e Jogadores",
+      "description": "Descubra como mestres de RPG, worldbuilders, autores e jogadores usam o Kanka para organizar mundos, campanhas e personagens."
+    },
+    "learn": {
+      "title": "Central de Aprendizado Kanka — Guias de Campanha e Lore",
+      "description": "Guias práticos para estruturar mundos, gerenciar NPCs e facções, preparar sessões de RPG e compartilhar notas sem spoilers."
+    },
+    "worldbuilding-guides": {
+      "title": "Guias de Worldbuilding — Como Criar Seu Mundo do Zero",
+      "description": "Não sabe por onde começar seu cenário de RPG ou fantasia? Veja guias práticos sobre quanto worldbuilding você realmente precisa."
+    }
+  },
+  "comparisonNotion": {
+    "title": "Kanka vs Notion para D&D e Worldbuilding",
+    "lead": "O Notion é um workspace versátil para notas e bancos de dados. O Kanka é um gerenciador de campanhas de RPG e worldbuilding feito sob medida: mapas interativos, calendários de fantasia, linhas do tempo e permissões de jogadores prontos desde o início.",
+    "tableTitle": "Resumo rápido: Kanka vs Notion",
+    "setupTitle": "Pronto em minutos vs. horas criando templates",
+    "setupBody1": "O Notion é uma tela em branco. Rodar uma campanha de D&D no Notion geralmente exige caçar templates, conectar bancos de dados e manter fórmulas para NPCs, locais e missões.",
+    "setupBody2": "O Kanka foi criado para mestres e worldbuilders desde o primeiro dia: mais de 20 categorias conectadas automaticamente com {'@'}menções e teias de relacionamento.",
+    "preview1Alt": "Painel de campanha do Kanka com categorias de RPG estruturadas",
+    "preview1Caption": "Categorias estruturadas, painéis e {'@'}menções funcionam juntos na hora — sem precisar montar templates.",
+    "visualTitle": "Mapas interativos, calendários e linhas do tempo nativos",
+    "visualBody1": "O Notion não possui visualizador de mapas interativos, criador de calendários de fantasia nem linha do tempo por eras.",
+    "visualBody2": "O Kanka inclui mapas multicamadas com pinos e polígonos, calendários personalizados (com luas, estações e idades automáticas) e linhas do tempo ligadas ao seu lore.",
+    "preview2Alt": "Mapa interativo do Kanka com camadas e pinos",
+    "preview2Caption": "Envie mapas do mundo, desenhe territórios e controle a visibilidade por jogador.",
+    "preview3Alt": "Linha do tempo interativa do Kanka por eras",
+    "preview3Caption": "Organize a história do seu mundo por eras e conecte cada evento a personagens e lugares.",
+    "permissionsTitle": "Compartilhamento sem spoilers e permissões por função",
+    "permissionsBody1": "Compartilhar o Notion com jogadores sem vazar segredos do mestre costuma exigir bancos separados ou pagamento por assento.",
+    "permissionsBody2": "No Kanka você convida jogadores ilimitados de graça e controla a visibilidade por entidade, atributo, relação ou pino no mapa.",
+    "decisionTitle": "Qual escolher?",
+    "chooseKankaTitle": "Escolha o Kanka se...",
+    "chooseKanka1": "Você quer um gerenciador de campanhas D&D e worldbuilding gratuito para sempre, com entradas ilimitadas e sem limite de blocos",
+    "chooseKanka2": "Você precisa de mapas interativos, calendários de fantasia e linhas do tempo integrados",
+    "chooseKanka3": "Você quer permissões sem spoilers e colaboradores ilimitados de graça",
+    "chooseKanka4": "Você valoriza uma plataforma independente com exportação completa a qualquer hora",
+    "chooseNotionTitle": "Escolha o Notion se...",
+    "chooseNotion1": "Você já usa o Notion no trabalho ou estudos e quer centralizar tudo lá",
+    "chooseNotion2": "Você gosta de construir bancos de dados, quadros Kanban e fluxos do zero",
+    "chooseNotion3": "Você não precisa de mapas nativos, calendários de fantasia nem permissões granulares de RPG",
+    "testimonialRole": "Mestre há 30+ anos e assinante",
+    "testimonialQuote": "\"Depois de décadas com cadernos espalhados e ferramentas genéricas, o Kanka me dá um só lugar onde cada NPC, facção e local se conecta naturalmente durante a sessão.\"",
+    "faqTitle": "Perguntas frequentes",
+    "ctaLink": "Comece sua campanha grátis no Kanka",
+    "table": {
+      "freePlan": "Plano gratuito",
+      "freePlanKanka": "Grátis para sempre (campanhas, entradas e jogadores ilimitados, sem limite de blocos)",
+      "freePlanComp": "Plano gratuito limitado a 5.000 blocos (incluindo blocos excluídos na lixeira) e limites para convidados",
+      "setup": "Tempo de configuração",
+      "setupKanka": "Pronto para usar em minutos",
+      "setupComp": "Exige criar ou importar templates e bancos de dados",
+      "structure": "Estrutura para RPG e worldbuilding",
+      "structureKanka": "20+ categorias dedicadas + categorias personalizadas e missões",
+      "structureComp": "Páginas e bancos genéricos que você precisa estruturar",
+      "maps": "Mapas interativos",
+      "mapsKanka": "Mapas multicamadas, pinos, polígonos e visibilidade para jogadores",
+      "mapsComp": "Não integrado (depende de embeds externos)",
+      "calendars": "Calendários e linhas do tempo",
+      "calendarsKanka": "Calendários de fantasia nativos, luas, estações e eras",
+      "calendarsComp": "Apenas datas reais e visualizações simples",
+      "permissions": "Permissões e segredos",
+      "permissionsKanka": "Segredos granulares por entrada, pino e atributo grátis",
+      "permissionsComp": "Compartilhamento por página; segredos exigem bancos separados",
+      "mentions": "Busca e {'@'}menções",
+      "mentionsKanka": "{'@'}menções instantâneas, backlinks e teias de relacionamento",
+      "mentionsComp": "{'@'}menções e links entre páginas",
+      "ownership": "Propriedade dos dados e exportação",
+      "ownershipKanka": "Exportação completa a qualquer momento; código visível no GitHub",
+      "ownershipComp": "Exportação Markdown/CSV/HTML; SaaS de código fechado"
+    },
+    "faq": {
+      "q1": "O Kanka é melhor que o Notion para D&D e worldbuilding?",
+      "a1": "Se você quer começar a jogar ou construir seu mundo imediatamente, sim. O Kanka traz categorias de RPG, mapas interativos, calendários de fantasia, linhas do tempo e permissões sem spoilers prontos de fábrica.",
+      "q2": "O Kanka é gratuito para todo o meu grupo de RPG?",
+      "a2": "Sim. O plano gratuito inclui campanhas, entradas e jogadores ilimitados com permissões por função, sem cobrança por assento nem limite de blocos (ao contrário do teto de 5.000 blocos no plano gratuito do Notion, que conta até blocos excluídos na lixeira).",
+      "q3": "O Kanka substitui templates do Notion para mapas e calendários?",
+      "a3": "Sim. O Kanka tem mapas multicamadas nativos e calendários de fantasia conectados diretamente às suas entradas.",
+      "q4": "Posso exportar meus dados do Kanka?",
+      "a4": "Sim, você pode exportar toda a sua campanha a qualquer momento em qualquer plano, inclusive no gratuito."
+    }
   }
 }

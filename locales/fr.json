@@ -7,7 +7,13 @@
     "home": "Accueil",
     "signin": "Se connecter",
     "register": "Créer un compte",
-    "skipToContent": "Aller au contenu"
+    "skipToContent": "Aller au contenu",
+    "resources": "Ressources",
+    "worldbuilding": "Outil de worldbuilding",
+    "campaignManager": "Gestionnaire de campagne D&D",
+    "useCases": "Cas d'utilisation",
+    "guides": "Guides de worldbuilding",
+    "learn": "Centre d'apprentissage"
   },
   "footer": {
     "tagline1": "Fait avec ❤️ à Genève, en Suisse.",
@@ -24,7 +30,10 @@
       "forPlayers": "Pour les joueurs",
       "forWorldbuilders": "Pour les créateurs de mondes",
       "forWriters": "Pour les écrivains",
-      "forContentCreators": "Pour les créateurs de contenu"
+      "forContentCreators": "Pour les créateurs de contenu",
+      "worldbuilding": "Outil de worldbuilding",
+      "campaignManager": "Gestionnaire de campagne",
+      "ttrpgTools": "Outils pour JDR"
     },
     "resources": {
       "title": "Ressources",
@@ -40,7 +49,8 @@
       "status": "État du service",
       "guidesTitle": "Guides de création de mondes",
       "guideStart": "Par où commencer pour créer ton monde?",
-      "guideHowMuch": "Que préparer avant ta première partie?"
+      "guideHowMuch": "Que préparer avant ta première partie?",
+      "comparisonNotion": "Kanka vs Notion"
     },
     "community": {
       "title": "Communauté",
@@ -60,414 +70,424 @@
       "pressKit": "Kit de presse"
     }
   },
-    "pricing": {
-      "hero": {
-        "title": "Tarifs de Kanka",
-        "lead": "Tu peux créer ta campagne gratuitement et passer au premium quand tu en as besoin. Si tu prends un abonnement annuel, tu as 14 jours pour demander un remboursement."
+  "pricing": {
+    "hero": {
+      "title": "Tarifs de Kanka",
+      "lead": "Tu peux créer ta campagne gratuitement et passer au premium quand tu en as besoin. Si tu prends un abonnement annuel, tu as 14 jours pour demander un remboursement."
+    },
+    "periodToggle": {
+      "monthly": "Mensuel",
+      "yearly": "Annuel",
+      "savePercent": "−17 %"
+    },
+    "currencyToggle": {
+      "usd": "USD",
+      "eur": "EUR"
+    },
+    "comparePlans": "Comparer les offres",
+    "paidFeatures": {
+      "title": "Ce que change un abonnement",
+      "lead": "Compare ce que chaque offre t’apporte, de la taille des fichiers au nombre de campagnes que tu peux passer en premium."
+    },
+    "premium": {
+      "title": "Campagnes premium",
+      "lead": "Chaque abonnement payant te permet d’activer le premium sur au moins une campagne. Tu peux le transférer à tout moment, par exemple quand tu termines une campagne et que tu en commences une autre. Les données liées au premium restent enregistrées et réapparaissent si tu le réactives."
+    },
+    "faqTitle": "Questions sur les abonnements",
+    "overview": {
+      "kobold": {
+        "f1": "Entrées illimitées",
+        "f2": "Campagnes illimitées",
+        "f3": "Tous les outils de base, sans limite de durée",
+        "f4": "Mises à jour régulières"
       },
-      "periodToggle": {
-        "monthly": "Mensuel",
-        "yearly": "Annuel",
-        "savePercent": "−17 %"
+      "owlbear": {
+        "f1": "1 campagne premium active",
+        "f2": "Fichiers et cartes jusqu’à 10 MiB",
+        "f3": "Vote sur les idées à développer",
+        "f4": "Salon Discord privé",
+        "f5": "Sans publicité"
       },
-      "currencyToggle": {
-        "usd": "USD",
-        "eur": "EUR"
+      "wyvern": {
+        "f1": "3 campagnes premium actives",
+        "f2": "Fichiers et cartes jusqu’à 25 MiB",
+        "f3": "Vote sur les idées à développer",
+        "f4": "Salon Discord privé",
+        "f5": "Sans publicité",
+        "f6": "Accès au serveur MCP"
       },
-      "comparePlans": "Comparer les offres",
-      "paidFeatures": {
-        "title": "Ce que change un abonnement",
-        "lead": "Compare ce que chaque offre t’apporte, de la taille des fichiers au nombre de campagnes que tu peux passer en premium."
-      },
-      "premium": {
-        "title": "Campagnes premium",
-        "lead": "Chaque abonnement payant te permet d’activer le premium sur au moins une campagne. Tu peux le transférer à tout moment, par exemple quand tu termines une campagne et que tu en commences une autre. Les données liées au premium restent enregistrées et réapparaissent si tu le réactives."
-      },
-      "faqTitle": "Questions sur les abonnements",
-      "overview": {
-        "kobold": {
-          "f1": "Entrées illimitées",
-          "f2": "Campagnes illimitées",
-          "f3": "Tous les outils de base, sans limite de durée",
-          "f4": "Mises à jour régulières"
-        },
-        "owlbear": {
-          "f1": "1 campagne premium active",
-          "f2": "Fichiers et cartes jusqu’à 10 MiB",
-          "f3": "Vote sur les idées à développer",
-          "f4": "Salon Discord privé",
-          "f5": "Sans publicité"
-        },
-        "wyvern": {
-          "f1": "3 campagnes premium actives",
-          "f2": "Fichiers et cartes jusqu’à 25 MiB",
-          "f3": "Vote sur les idées à développer",
-          "f4": "Salon Discord privé",
-          "f5": "Sans publicité",
-          "f6": "Accès au serveur MCP"
-        },
-        "elemental": {
-          "f1": "7 campagnes premium actives",
-          "f2": "Fichiers et cartes jusqu’à 100 MiB",
-          "f3": "Vote sur les idées à développer",
-          "f4": "Salon Discord privé",
-          "f5": "Sans publicité",
-          "f6": "Participe aux choix de développement sur Discord",
-          "f7": "Accès au serveur MCP",
-          "f8": "1 nom de domaine personnalisé"
-        }
-      },
-      "paidFeaturesTable": {
-        "free": "Gratuit",
-        "fileUploadSizes": "Taille maximale par fichier ou image",
-        "mapUploadSizes": "Taille maximale par carte",
-        "premiumCampaigns": "Campagnes premium",
-        "adFree": "Sans publicité",
-        "discordChannel": "Salon {discord} privé",
-        "roadmapVote": "Vote sur les idées de la feuille de route",
-        "hallOfFame": "Ton nom au {hallOfFame}",
-        "apiRequests": "Jusqu’à 90 requêtes API par minute",
-        "moreElements": "Plus de résultats par page",
-        "campaignImporter": "Import de campagnes",
-        "mcp": "Accès au serveur MCP",
-        "customDomain": "Noms de domaine personnalisés",
-        "csvMarkdownImporter": "Import CSV et Markdown"
-      },
-      "premiumFeaturesTable": {
-        "standardCampaign": "Campagne standard",
-        "premiumCampaigns": "Campagne premium",
-        "wyvernsCol": "Wyvern *",
-        "elementalsCol": "Elemental *",
-        "maxEntries": "Nombre maximal d’entrées",
-        "maxCategories": "Nombre maximal de catégories personnalisées",
-        "maxMembers": "Nombre maximal de membres",
-        "maxRoles": "Nombre maximal de rôles",
-        "maxBookmarks": "Nombre maximal de favoris",
-        "galleryStorage": "Espace de stockage dans la galerie",
-        "maxFileSize": "Taille maximale par fichier ou image pour les membres",
-        "maxFileAssets": "Nombre maximal de fichiers joints par entrée",
-        "aliases": "Alias utilisables dans la recherche et les mentions",
-        "adFreeMembers": "Sans publicité pour tous les membres",
-        "plugins": "Plugins de la {plugins}",
-        "pluginsLabel": "bibliothèque de plugins",
-        "forceTheme": "Même thème pour tous les membres et visiteurs",
-        "customTheme": "Éditeur de thèmes et CSS personnalisé",
-        "customTooltips": "Infobulles personnalisées pour les entrées",
-        "headerImages": "Grandes images d’en-tête pour les entrées",
-        "multipleDashboards": "Plusieurs tableaux de bord, avec la possibilité d’en choisir un par rôle",
-        "customThumbnails": "Vignettes par défaut personnalisées",
-        "easyAccessLinks": "Raccourcis vers des ressources externes depuis les entrées",
-        "beautifulMaps": "Marqueurs polygonaux et milliers d’icônes pour tes cartes",
-        "renameSidebar": "Noms et ordre des éléments du menu latéral personnalisables",
-        "renameCategories": "Noms et icônes des catégories personnalisables",
-        "familyTrees": "Arbres généalogiques détaillés",
-        "fullLogs": "Historique complet des modifications des entrées jusqu’à 30 jours",
-        "recoverEntries": "Récupération des entrées et articles jusqu’à 30 jours après leur suppression",
-        "achievements": "Succès de campagne",
-        "webhooks": "Mises à jour envoyées à Discord ou à d’autres outils via des webhooks",
-        "tierPerks": "* Tous les membres en profitent si la personne qui active le premium a l’abonnement indiqué."
+      "elemental": {
+        "f1": "7 campagnes premium actives",
+        "f2": "Fichiers et cartes jusqu’à 100 MiB",
+        "f3": "Vote sur les idées à développer",
+        "f4": "Salon Discord privé",
+        "f5": "Sans publicité",
+        "f6": "Participe aux choix de développement sur Discord",
+        "f7": "Accès au serveur MCP",
+        "f8": "1 nom de domaine personnalisé"
       }
     },
-    "pricingTier": {
-      "billedYearly": "Paiement annuel",
-      "perMonth": "/mois",
+    "paidFeaturesTable": {
       "free": "Gratuit",
-      "popular": "Populaire",
-      "bestValue": "Meilleur rapport qualité-prix",
-      "learnMore": "En savoir plus",
-      "startFree": "Créer un compte gratuit"
+      "fileUploadSizes": "Taille maximale par fichier ou image",
+      "mapUploadSizes": "Taille maximale par carte",
+      "premiumCampaigns": "Campagnes premium",
+      "adFree": "Sans publicité",
+      "discordChannel": "Salon {discord} privé",
+      "roadmapVote": "Vote sur les idées de la feuille de route",
+      "hallOfFame": "Ton nom au {hallOfFame}",
+      "apiRequests": "Jusqu’à 90 requêtes API par minute",
+      "moreElements": "Plus de résultats par page",
+      "campaignImporter": "Import de campagnes",
+      "mcp": "Accès au serveur MCP",
+      "customDomain": "Noms de domaine personnalisés",
+      "csvMarkdownImporter": "Import CSV et Markdown"
     },
-    "index": {
-      "hero": {
-        "title": "Gère ta campagne sans perdre un seul détail.",
-        "lead": "Prépare tes parties et garde sous la main les personnages, les lieux et l’histoire de ton monde. Que tu joues à D&D ou avec tes propres règles, tu peux organiser ta campagne à ta façon.",
-        "trailing": "Plus de 425'000 maîtres de jeu et créateurs de mondes utilisent Kanka.",
-        "cta": "Commencer gratuitement",
-        "videoCaption": "Découvre Kanka en 45 secondes",
-        "dashboardAlt": "Un tableau de bord Kanka sur ordinateur, tablette et téléphone",
-        "videoTitle": "Présentation de Kanka"
-      },
-      "pitch": {
-        "title": "Retrouve tes notes en pleine partie",
-        "body": "Tes joueurs retournent dans une ville où ils n’ont pas mis les pieds depuis trois mois? Ouvre la fiche de la ville pour retrouver qui la dirige et ce qui s’y est passé. Pour relier un personnage à ton compte rendu de partie, tape {'@'} suivi de son nom. Tu pourras ouvrir sa fiche directement depuis tes notes."
-      },
-      "features": {
-        "f1Title": "Gratuit, sans limite de durée",
-        "f1Lead": "Crée autant de campagnes et d’entrées que tu veux. Les fonctions de base restent gratuites, même si ta campagne dure des années.",
-        "f2Title": "Partage ce que tu veux avec ton groupe",
-        "f2Lead": "Invite tes joueurs à consulter la carte ou à compléter leurs fiches. Tu peux partager tes notes de préparation avec un autre MJ et les garder hors de vue des joueurs.",
-        "f3Title": "Organise ta campagne à ta façon",
-        "f3Lead": "Garde les catégories qui te servent. Avec une campagne premium, tu peux aussi les renommer, modifier l’apparence de ta campagne et installer des fiches adaptées à tes règles.",
-        "f4Title": "Relie les éléments de ton monde",
-        "f4Lead": "Passe d’un personnage à sa famille, de sa famille à son fief, puis retrouve ce fief sur ta carte. Chaque élément a sa fiche et tu peux la relier aux autres.",
-        "learnMore": "Voir les fonctionnalités"
-      },
-      "socialProof": {
-        "title": "Ce qu’en dit la communauté",
-        "lead": "Certains se servent de Kanka pour retrouver une info en pleine partie, d’autres pour garder le fil de leurs histoires."
-      },
-      "testimonials": {
-        "t1": {
-          "quote": "«J’en avais assez du manque de cap d’Obsidian et de la lourdeur de World Anvil. Me voilà donc à bâtir mon propre monde ici, et pour l’instant j’aime vraiment l’appli.»",
-          "role": "Abonné Owlbear"
-        },
-        "t2": {
-          "quote": "«Agacé par le ressenti sur LegendKeeper et par d’autres outils inutilement compliqués. Kanka m’a permis d’organiser mon monde et mes idées bien plus en profondeur.»",
-          "role": "Créateur de monde et MJ"
-        },
-        "t3": {
-          "quote": "«Je joue et je maîtrise depuis plus de 30 ans et je n’ai pas le temps de me battre avec un outil de plus. Kanka est bien plus agréable à utiliser, autant pour moi que pour mes joueurs.»",
-          "role": "MJ depuis 30+ ans et abonné"
-        },
-        "t4": {
-          "quote": "«J’ai trouvé Kanka en cherchant des alternatives qui ne te facturent pas le moindre petit truc. J’adore jusqu’ici, ça libère vraiment ma créativité pour créer des mondes.»",
-          "role": "Créateur de monde et abonné"
-        }
-      },
-      "trust": {
-        "title": "Tu gardes la main sur ton contenu",
-        "f1Title": "Export de ta campagne",
-        "f1Lead": "Tu peux télécharger une copie de ta campagne quand tu veux.",
-        "f2Title": "Hébergement et sauvegardes",
-        "f2Lead": "Tes données sont hébergées en Allemagne. Nous sauvegardons nos serveurs deux fois par jour.",
-        "f3Title": "Code source public",
-        "f3Lead": "Tu peux consulter le code source de Kanka sur GitHub.",
-        "f4Title": "Campagnes privées par défaut",
-        "f4Lead": "Ton monde t’appartient. Tu choisis à qui tu veux ouvrir ta campagne."
-      },
-      "pricing": {
-        "title": "Tarifs"
-      },
-      "team": {
-        "title": "Qui fait Kanka?",
-        "stat1Value": "Depuis 2017",
-        "stat1Label": "Indépendant et pérenne",
-        "stat2Value": "Sans VC",
-        "stat2Label": "100% financé par nos abonnés",
-        "stat3Value": "400 000+",
-        "stat3Label": "Créateurs et 9M+ d’entrées",
-        "stat4Value": "Code accessible",
-        "stat4Label": "Public sur GitHub, export libre",
-        "body": "Kanka a démarré en 2017 parce que Jay voulait mieux suivre notre campagne pendant que Jon continuait d’ignorer l’intrigue principale. Près de dix ans plus tard, nous ne sommes toujours que deux: pas de capital-risque, pas de feuille de route dictée par des investisseurs, 100% financé par les abonnés qui aiment l’outil. Quand tu nous écris ou passes sur Discord, tu parles directement à ceux qui développent Kanka. On ne va nulle part, et on continue à bâtir l’outil dans lequel on a envie de jouer nos propres parties.",
-        "cta": "Lire notre histoire"
-      },
-      "featured": {
-        "title": "Campagnes à découvrir",
-        "lead": "Promène-toi dans les mondes de la communauté. Tu y trouveras peut-être une idée pour présenter ta carte ou organiser tes notes.",
-        "cta": "Explorer les campagnes publiques"
-      },
-      "register": {
-        "title": "Commence par un lieu ou un personnage",
-        "cta": "Créer une campagne gratuitement"
-      },
-      "faq": {
-        "title": "Questions fréquentes"
-      }
+    "premiumFeaturesTable": {
+      "standardCampaign": "Campagne standard",
+      "premiumCampaigns": "Campagne premium",
+      "wyvernsCol": "Wyvern *",
+      "elementalsCol": "Elemental *",
+      "maxEntries": "Nombre maximal d’entrées",
+      "maxCategories": "Nombre maximal de catégories personnalisées",
+      "maxMembers": "Nombre maximal de membres",
+      "maxRoles": "Nombre maximal de rôles",
+      "maxBookmarks": "Nombre maximal de favoris",
+      "galleryStorage": "Espace de stockage dans la galerie",
+      "maxFileSize": "Taille maximale par fichier ou image pour les membres",
+      "maxFileAssets": "Nombre maximal de fichiers joints par entrée",
+      "aliases": "Alias utilisables dans la recherche et les mentions",
+      "adFreeMembers": "Sans publicité pour tous les membres",
+      "plugins": "Plugins de la {plugins}",
+      "pluginsLabel": "bibliothèque de plugins",
+      "forceTheme": "Même thème pour tous les membres et visiteurs",
+      "customTheme": "Éditeur de thèmes et CSS personnalisé",
+      "customTooltips": "Infobulles personnalisées pour les entrées",
+      "headerImages": "Grandes images d’en-tête pour les entrées",
+      "multipleDashboards": "Plusieurs tableaux de bord, avec la possibilité d’en choisir un par rôle",
+      "customThumbnails": "Vignettes par défaut personnalisées",
+      "easyAccessLinks": "Raccourcis vers des ressources externes depuis les entrées",
+      "beautifulMaps": "Marqueurs polygonaux et milliers d’icônes pour tes cartes",
+      "renameSidebar": "Noms et ordre des éléments du menu latéral personnalisables",
+      "renameCategories": "Noms et icônes des catégories personnalisables",
+      "familyTrees": "Arbres généalogiques détaillés",
+      "fullLogs": "Historique complet des modifications des entrées jusqu’à 30 jours",
+      "recoverEntries": "Récupération des entrées et articles jusqu’à 30 jours après leur suppression",
+      "achievements": "Succès de campagne",
+      "webhooks": "Mises à jour envoyées à Discord ou à d’autres outils via des webhooks",
+      "tierPerks": "* Tous les membres en profitent si la personne qui active le premium a l’abonnement indiqué."
+    }
+  },
+  "pricingTier": {
+    "billedYearly": "Paiement annuel",
+    "perMonth": "/mois",
+    "free": "Gratuit",
+    "popular": "Populaire",
+    "bestValue": "Meilleur rapport qualité-prix",
+    "learnMore": "En savoir plus",
+    "startFree": "Créer un compte gratuit"
+  },
+  "index": {
+    "hero": {
+      "title": "Gère ta campagne sans perdre un seul détail.",
+      "lead": "Prépare tes parties et garde sous la main les personnages, les lieux et l’histoire de ton monde. Que tu joues à D&D ou avec tes propres règles, tu peux organiser ta campagne à ta façon.",
+      "trailing": "Plus de 425'000 maîtres de jeu et créateurs de mondes utilisent Kanka.",
+      "cta": "Commencer gratuitement",
+      "videoCaption": "Découvre Kanka en 45 secondes",
+      "dashboardAlt": "Un tableau de bord Kanka sur ordinateur, tablette et téléphone",
+      "videoTitle": "Présentation de Kanka"
+    },
+    "pitch": {
+      "title": "Retrouve tes notes en pleine partie",
+      "body": "Tes joueurs retournent dans une ville où ils n’ont pas mis les pieds depuis trois mois? Ouvre la fiche de la ville pour retrouver qui la dirige et ce qui s’y est passé. Pour relier un personnage à ton compte rendu de partie, tape {'@'} suivi de son nom. Tu pourras ouvrir sa fiche directement depuis tes notes."
     },
     "features": {
-      "hero": {
-        "title": "Prépare tes parties et garde le fil de ton univers",
-        "lead": "Retrouve un détail en pleine partie et partage avec ton groupe ce qu’il a découvert. Tes notes, tes cartes et tes personnages sont au même endroit, avec des liens pour passer de l’un à l’autre."
-      },
-      "toc": {
-        "general": "Les bases",
-        "free": "Offre gratuite",
-        "collaborative": "Travail à plusieurs",
-        "dashboards": "Tableaux de bord",
-        "modular": "Choix des catégories",
-        "updates": "Mises à jour",
-        "rpgs": "Jeu de rôle",
-        "entries": "Entrées",
-        "inventory": "Inventaire",
-        "abilities": "Pouvoirs",
-        "properties": "Propriétés",
-        "journals": "Journaux",
-        "quests": "Quêtes",
-        "worldbuilding": "Création d’univers",
-        "relations": "Relations",
-        "timelines": "Chronologies",
-        "calendars": "Calendriers",
-        "maps": "Cartes",
-        "editor": "Éditeur de texte",
-        "premiumFeatures": "Options premium",
-        "premium": "Campagnes premium",
-        "marketplace": "Bibliothèque de plugins",
-        "theming": "Thèmes",
-        "familyTrees": "Arbres généalogiques",
-        "webhooks": "Webhooks"
-      },
-      "general": {
-        "title": "Les bases",
-        "freeTitle": "L’essentiel est gratuit",
-        "freeBody": "Crée autant de campagnes et d’entrées que tu veux et choisis qui peut voir tes notes. Si tu as besoin de plus, un abonnement donne accès à {bonuses}.",
-        "freeBonuses": "des options supplémentaires",
-        "collaborativeTitle": "Partage ta campagne avec ton groupe",
-        "collaborativeBody": "Invite ton groupe et choisis ce que chaque rôle peut consulter ou modifier. Avant la partie, tu peux afficher la campagne telle qu’un membre la voit et vérifier que tes notes privées restent cachées.",
-        "modularTitle": "Garde les catégories qui te servent",
-        "modularBody": "Choisis parmi une vingtaine de catégories, des personnages aux calendriers. Si ton univers se passe de magie, tu peux par exemple masquer la catégorie Pouvoirs pour alléger le menu.",
-        "updatesTitle": "Un outil qui évolue avec tes retours",
-        "updatesBody": "Kanka reçoit régulièrement des mises à jour. Nous présentons nos projets sur {discord} et recueillons les avis avant de les mettre en œuvre.",
-        "updatesDiscord": "Discord",
-        "dashboardsTitle": "L’essentiel dès l’ouverture de ta campagne",
-        "dashboardsBody": "Affiche sur ton tableau de bord les quêtes en cours, les derniers comptes rendus ou les lieux à explorer. Avec une campagne premium, tu peux prévoir un tableau de bord différent pour chaque rôle.",
-        "dashboardsCaption": "Le tableau de bord d’une campagne"
-      },
-      "rpgs": {
-        "title": "Jeu de rôle",
-        "entriesTitle": "Une page par personnage, lieu ou quête",
-        "entriesBody": "La page d’un personnage, d’un lieu ou d’une quête s’appelle une entrée. Relie ces pages entre elles pour passer, par exemple, du profil d’un personnage à la ville où il vit.",
-        "entriesCaption": "L’entrée d’un personnage dans Kanka",
-        "inventoryTitle": "Inventaire",
-        "inventoryBody": "Retrouve ce qu’un personnage transporte, ce qu’une boutique vend ou ce que le groupe recevra à la fin d’une quête. Ajoute un objet déjà présent dans ta campagne ou saisis son nom directement.",
-        "inventoryCaption": "L’inventaire d’un personnage",
-        "abilitiesTitle": "Pouvoirs",
-        "abilitiesBody": "Associe un sort à un personnage ou un effet à un lieu. Tu peux noter combien de fois un pouvoir a été utilisé et t’appuyer sur les propriétés de l’entrée pour définir le nombre d’utilisations.",
-        "abilitiesCaption": "Les pouvoirs d’un personnage et leurs utilisations",
-        "propertiesTitle": "Propriétés",
-        "propertiesBody": "Note les points de vie d’un personnage, la population d’une ville ou toute autre valeur utile à ta campagne. Une propriété peut se calculer à partir d’autres valeurs, par exemple en multipliant le niveau d’un personnage par sa constitution.",
-        "propertiesBody2": "Tu peux aussi reprendre une fiche de personnage de la {pluginLibrary}.",
-        "propertiesPluginLibrary": "bibliothèque de plugins",
-        "propertiesCaption": "Les propriétés sur une fiche de personnage",
-        "journalsTitle": "Journaux",
-        "journalsBody": "Prépare ta prochaine partie ou raconte la dernière du point de vue d’un personnage. Note la date de la partie et relie le récit au calendrier de ton univers.",
-        "journalsCaption": "Un compte rendu de partie dans le journal",
-        "questsTitle": "Quêtes",
-        "questsBody": "Garde sous la main les lieux à visiter, les personnes impliquées et la récompense promise. Une fois la quête terminée, indique-le pour garder une vue claire de celles qui restent en cours.",
-        "questsCaption": "Les éléments d’une quête"
-      },
-      "worldbuilding": {
-        "title": "Création d’univers",
-        "relationsTitle": "Relations",
-        "relationsBody": "Qui a fondé cette ville? De qui Svynna est-elle la rivale? Relie les entrées concernées pour retrouver la réponse. Tu peux garder certaines relations privées jusqu’à ce que ton groupe les découvre.",
-        "relationsBody2": "{premiumCampaigns} permettent aussi d’explorer ces liens sous forme de réseau.",
-        "relationsPremiumCampaigns": "Les campagnes premium",
-        "relationsCaption1": "Les relations d’un personnage sous forme de liste",
-        "relationsCaption2": "Les relations d’un personnage sous forme de réseau",
-        "timelinesTitle": "Chronologies",
-        "timelinesBody": "Replace une guerre, une succession ou l’exil d’un personnage dans l’histoire de ton univers. Répartis les événements par époque et relie-les aux lieux et aux personnages concernés.",
-        "timelinesCaption": "Les événements d’une chronologie classés par époque",
-        "calendarsTitle": "Calendriers",
-        "calendarsBody": "Donne à ton univers ses propres semaines, saisons et phases de lune. Une fois les dates en place, tu peux y situer des événements et calculer l’âge des personnages selon le calendrier.",
-        "calendarsCaption": "Les événements dans le calendrier d’une campagne",
-        "mapsTitle": "Cartes",
-        "mapsBody": "Ajoute ta carte, organise-la en couches et place des marqueurs pour retrouver les lieux importants. Tu peux garder certains marqueurs privés jusqu’à ce que ton groupe découvre ce qu’ils cachent.",
-        "mapsCaption": "Une carte de campagne avec ses marqueurs",
-        "editorTitle": "Éditeur de texte",
-        "editorBody": "Mets tes notes en forme directement dans l’éditeur. Tape {at} suivi du nom d’un personnage ou d’un lieu pour insérer un lien vers son entrée.",
-        "editorCaption": "Une mention avec {'@'} dans l’éditeur de texte"
-      },
-      "premium": {
-        "title": "Options premium",
-        "premiumCampaignsTitle": "Campagnes premium",
-        "premiumCampaignsBody": "Ton abonnement te permet de passer une ou plusieurs campagnes en premium. Si une campagne se termine, tu peux transférer ses avantages à la suivante.",
-        "marketplaceTitle": "Bibliothèque de plugins",
-        "marketplaceBody": "Reprends une fiche adaptée à ton jeu, un thème ou un pack de contenu créé par la communauté. Avec une campagne premium, tu peux les installer depuis la {pluginLibrary}.",
-        "marketplacePluginLibrary": "bibliothèque de plugins",
-        "themingTitle": "Thèmes",
-        "themingBody": "Choisis le thème que les membres et les visiteurs verront en ouvrant ta campagne. Modifie-le avec l’éditeur de thème ou écris ton propre CSS.",
-        "familyTreesTitle": "Arbres généalogiques",
-        "familyTreesBody": "Retrace les liens de parenté d’une famille et retrouve qui descend de qui, même sur plusieurs générations.",
-        "webhooksTitle": "Webhooks",
-        "webhooksBody": "Préviens ton groupe sur Discord quand une entrée change. Les webhooks peuvent aussi envoyer ces mises à jour à d’autres outils."
-      },
-      "cta": {
-        "title": "Commence avec ta prochaine partie",
-        "button": "Créer un compte gratuit",
-        "comparison": "Comparer Kanka et World Anvil"
-      },
-      "learnMore": "En savoir plus"
+      "f1Title": "Gratuit, sans limite de durée",
+      "f1Lead": "Crée autant de campagnes et d’entrées que tu veux. Les fonctions de base restent gratuites, même si ta campagne dure des années.",
+      "f2Title": "Partage ce que tu veux avec ton groupe",
+      "f2Lead": "Invite tes joueurs à consulter la carte ou à compléter leurs fiches. Tu peux partager tes notes de préparation avec un autre MJ et les garder hors de vue des joueurs.",
+      "f3Title": "Organise ta campagne à ta façon",
+      "f3Lead": "Garde les catégories qui te servent. Avec une campagne premium, tu peux aussi les renommer, modifier l’apparence de ta campagne et installer des fiches adaptées à tes règles.",
+      "f4Title": "Relie les éléments de ton monde",
+      "f4Lead": "Passe d’un personnage à sa famille, de sa famille à son fief, puis retrouve ce fief sur ta carte. Chaque élément a sa fiche et tu peux la relier aux autres.",
+      "learnMore": "Voir les fonctionnalités"
     },
-    "about": {
-      "title": "L’équipe derrière Kanka",
-      "lead": "Au départ, on voulait rassembler les notes de notre campagne et pouvoir en partager une partie avec nos joueurs. C’est comme ça qu’est né Kanka. Aujourd’hui, on est une petite équipe d’amis qui développe l’outil depuis plusieurs pays.",
-      "teamTitle": "Qui fait quoi?",
-      "communityBody": "Quand on prépare un changement, on demande souvent leur avis aux personnes qui utilisent Kanka. Leurs retours nous aident à décider quoi changer et à repérer ce qui manque en cours de partie ou de préparation.",
-      "stats": {
-        "users": "utilisateurs",
-        "countries": "pays",
-        "entries": "entrées",
-        "missedPlotHooks": "pistes ignorées par les joueurs",
-        "campaigns": "campagnes",
-        "marketplacePlugins": "plugins dans la bibliothèque",
-        "dailyApiCalls": "requêtes API par jour",
-        "ruinedSessions": "parties gâchées"
-      },
-      "historyTitle": "Notre histoire",
-      "historyBody": "Jay a commencé à bricoler Kanka le temps d’un week-end, en octobre 2017. Jon l’a rejoint en 2020 et ils ont tous les deux fini par s’y consacrer à plein temps.",
-      "translationsTitle": "Traductions",
-      "translationsBody": "Si tu peux utiliser Kanka dans plusieurs langues, c’est grâce aux personnes qui prennent le temps de le traduire.",
-      "readMore": "Lire la suite",
-      "readLess": "Voir moins",
-      "history": {
-        "e1": {
-          "date": "Octobre 2017",
-          "text": "Jay commence à travailler sur Kanka"
-        },
-        "e2": {
-          "date": "Février 2018",
-          "text": "Plus de 1 000 comptes créés"
-        },
-        "e3": {
-          "date": "Mars 2018",
-          "text": "Ouverture du serveur Discord"
-        },
-        "e4": {
-          "date": "Janvier 2020",
-          "text": "Jon rejoint Kanka"
-        },
-        "e5": {
-          "date": "Juillet 2020",
-          "text": "Jay et Jon quittent leur emploi pour travailler à plein temps sur Kanka"
-        },
-        "e6": {
-          "date": "Septembre 2020",
-          "text": "Ouverture de la bibliothèque de plugins"
-        },
-        "e7": {
-          "date": "Octobre 2020",
-          "text": "Création d’Owlchester SNC"
-        },
-        "e8": {
-          "date": "Janvier 2021",
-          "text": "Sortie de Kanka 1.0"
-        },
-        "e9": {
-          "date": "Octobre 2021",
-          "text": "100 000e compte créé"
-        },
-        "e10": {
-          "date": "Janvier 2025",
-          "text": "Kanka 3.0 ajoute les catégories personnalisées"
-        },
-        "e11": {
-          "date": "Début 2026",
-          "text": "Le nouvel éditeur de texte arrive"
-        },
-        "e12": {
-          "date": "Bientôt",
-          "text": "Kanka prend le contrôle du monde, tranquillement"
-        }
-      },
-      "translators": {
-        "l1": "Anglais et français",
-        "l2": "Portugais brésilien",
-        "l3": "Allemand",
-        "l4": "Polonais",
-        "l5": "Espagnol",
-        "l6": "Italien",
-        "l7": "Russe",
-        "l8": "Néerlandais",
-        "l9": "Slovaque"
-      },
-      "amounts": {
-        "users": "425'000+",
-          "entries": "9 millions+",
-        "missedPlotHooks": "150 000+",
-        "campaigns": "350 000+",
-          "dailyApiCalls": "30 000+"
-      },
-      "translationTeam": "Équipe Kanka"
+    "socialProof": {
+      "title": "Ce qu’en dit la communauté",
+      "lead": "Certains se servent de Kanka pour retrouver une info en pleine partie, d’autres pour garder le fil de leurs histoires."
     },
+    "testimonials": {
+      "t1": {
+        "quote": "«J’en avais assez du manque de cap d’Obsidian et de la lourdeur de World Anvil. Me voilà donc à bâtir mon propre monde ici, et pour l’instant j’aime vraiment l’appli.»",
+        "role": "Abonné Owlbear"
+      },
+      "t2": {
+        "quote": "«Agacé par le ressenti sur LegendKeeper et par d’autres outils inutilement compliqués. Kanka m’a permis d’organiser mon monde et mes idées bien plus en profondeur.»",
+        "role": "Créateur de monde et MJ"
+      },
+      "t3": {
+        "quote": "«Je joue et je maîtrise depuis plus de 30 ans et je n’ai pas le temps de me battre avec un outil de plus. Kanka est bien plus agréable à utiliser, autant pour moi que pour mes joueurs.»",
+        "role": "MJ depuis 30+ ans et abonné"
+      },
+      "t4": {
+        "quote": "«J’ai trouvé Kanka en cherchant des alternatives qui ne te facturent pas le moindre petit truc. J’adore jusqu’ici, ça libère vraiment ma créativité pour créer des mondes.»",
+        "role": "Créateur de monde et abonné"
+      }
+    },
+    "trust": {
+      "title": "Tu gardes la main sur ton contenu",
+      "f1Title": "Export de ta campagne",
+      "f1Lead": "Tu peux télécharger une copie de ta campagne quand tu veux.",
+      "f2Title": "Hébergement et sauvegardes",
+      "f2Lead": "Tes données sont hébergées en Allemagne. Nous sauvegardons nos serveurs deux fois par jour.",
+      "f3Title": "Code source public",
+      "f3Lead": "Tu peux consulter le code source de Kanka sur GitHub.",
+      "f4Title": "Campagnes privées par défaut",
+      "f4Lead": "Ton monde t’appartient. Tu choisis à qui tu veux ouvrir ta campagne."
+    },
+    "pricing": {
+      "title": "Tarifs"
+    },
+    "team": {
+      "title": "Qui fait Kanka?",
+      "stat1Value": "Depuis 2017",
+      "stat1Label": "Indépendant et pérenne",
+      "stat2Value": "Sans VC",
+      "stat2Label": "100% financé par nos abonnés",
+      "stat3Value": "400 000+",
+      "stat3Label": "Créateurs et 9M+ d’entrées",
+      "stat4Value": "Code accessible",
+      "stat4Label": "Public sur GitHub, export libre",
+      "body": "Kanka a démarré en 2017 parce que Jay voulait mieux suivre notre campagne pendant que Jon continuait d’ignorer l’intrigue principale. Près de dix ans plus tard, nous ne sommes toujours que deux: pas de capital-risque, pas de feuille de route dictée par des investisseurs, 100% financé par les abonnés qui aiment l’outil. Quand tu nous écris ou passes sur Discord, tu parles directement à ceux qui développent Kanka. On ne va nulle part, et on continue à bâtir l’outil dans lequel on a envie de jouer nos propres parties.",
+      "cta": "Lire notre histoire"
+    },
+    "featured": {
+      "title": "Campagnes à découvrir",
+      "lead": "Promène-toi dans les mondes de la communauté. Tu y trouveras peut-être une idée pour présenter ta carte ou organiser tes notes.",
+      "cta": "Explorer les campagnes publiques"
+    },
+    "register": {
+      "title": "Commence par un lieu ou un personnage",
+      "cta": "Créer une campagne gratuitement"
+    },
+    "faq": {
+      "title": "Questions fréquentes"
+    },
+    "explore": {
+      "title": "Conçu pour chaque créateur de monde et maître du jeu",
+      "lead": "Découvre comment Kanka s’adapte à ta table, lis nos guides de worldbuilding ou compare Kanka avec d’autres outils.",
+      "toolsTitle": "Outils principaux",
+      "worldbuilding": "Outil de worldbuilding",
+      "campaignManager": "Gestionnaire de campagne D&D",
+      "ttrpgTools": "Outils pour maîtres du jeu",
+      "useCasesTitle": "Cas d'utilisation",
+      "guidesTitle": "Guides et comparatifs"
+    }
+  },
+  "features": {
+    "hero": {
+      "title": "Prépare tes parties et garde le fil de ton univers",
+      "lead": "Retrouve un détail en pleine partie et partage avec ton groupe ce qu’il a découvert. Tes notes, tes cartes et tes personnages sont au même endroit, avec des liens pour passer de l’un à l’autre."
+    },
+    "toc": {
+      "general": "Les bases",
+      "free": "Offre gratuite",
+      "collaborative": "Travail à plusieurs",
+      "dashboards": "Tableaux de bord",
+      "modular": "Choix des catégories",
+      "updates": "Mises à jour",
+      "rpgs": "Jeu de rôle",
+      "entries": "Entrées",
+      "inventory": "Inventaire",
+      "abilities": "Pouvoirs",
+      "properties": "Propriétés",
+      "journals": "Journaux",
+      "quests": "Quêtes",
+      "worldbuilding": "Création d’univers",
+      "relations": "Relations",
+      "timelines": "Chronologies",
+      "calendars": "Calendriers",
+      "maps": "Cartes",
+      "editor": "Éditeur de texte",
+      "premiumFeatures": "Options premium",
+      "premium": "Campagnes premium",
+      "marketplace": "Bibliothèque de plugins",
+      "theming": "Thèmes",
+      "familyTrees": "Arbres généalogiques",
+      "webhooks": "Webhooks"
+    },
+    "general": {
+      "title": "Les bases",
+      "freeTitle": "L’essentiel est gratuit",
+      "freeBody": "Crée autant de campagnes et d’entrées que tu veux et choisis qui peut voir tes notes. Si tu as besoin de plus, un abonnement donne accès à {bonuses}.",
+      "freeBonuses": "des options supplémentaires",
+      "collaborativeTitle": "Partage ta campagne avec ton groupe",
+      "collaborativeBody": "Invite ton groupe et choisis ce que chaque rôle peut consulter ou modifier. Avant la partie, tu peux afficher la campagne telle qu’un membre la voit et vérifier que tes notes privées restent cachées.",
+      "modularTitle": "Garde les catégories qui te servent",
+      "modularBody": "Choisis parmi une vingtaine de catégories, des personnages aux calendriers. Si ton univers se passe de magie, tu peux par exemple masquer la catégorie Pouvoirs pour alléger le menu.",
+      "updatesTitle": "Un outil qui évolue avec tes retours",
+      "updatesBody": "Kanka reçoit régulièrement des mises à jour. Nous présentons nos projets sur {discord} et recueillons les avis avant de les mettre en œuvre.",
+      "updatesDiscord": "Discord",
+      "dashboardsTitle": "L’essentiel dès l’ouverture de ta campagne",
+      "dashboardsBody": "Affiche sur ton tableau de bord les quêtes en cours, les derniers comptes rendus ou les lieux à explorer. Avec une campagne premium, tu peux prévoir un tableau de bord différent pour chaque rôle.",
+      "dashboardsCaption": "Le tableau de bord d’une campagne"
+    },
+    "rpgs": {
+      "title": "Jeu de rôle",
+      "entriesTitle": "Une page par personnage, lieu ou quête",
+      "entriesBody": "La page d’un personnage, d’un lieu ou d’une quête s’appelle une entrée. Relie ces pages entre elles pour passer, par exemple, du profil d’un personnage à la ville où il vit.",
+      "entriesCaption": "L’entrée d’un personnage dans Kanka",
+      "inventoryTitle": "Inventaire",
+      "inventoryBody": "Retrouve ce qu’un personnage transporte, ce qu’une boutique vend ou ce que le groupe recevra à la fin d’une quête. Ajoute un objet déjà présent dans ta campagne ou saisis son nom directement.",
+      "inventoryCaption": "L’inventaire d’un personnage",
+      "abilitiesTitle": "Pouvoirs",
+      "abilitiesBody": "Associe un sort à un personnage ou un effet à un lieu. Tu peux noter combien de fois un pouvoir a été utilisé et t’appuyer sur les propriétés de l’entrée pour définir le nombre d’utilisations.",
+      "abilitiesCaption": "Les pouvoirs d’un personnage et leurs utilisations",
+      "propertiesTitle": "Propriétés",
+      "propertiesBody": "Note les points de vie d’un personnage, la population d’une ville ou toute autre valeur utile à ta campagne. Une propriété peut se calculer à partir d’autres valeurs, par exemple en multipliant le niveau d’un personnage par sa constitution.",
+      "propertiesBody2": "Tu peux aussi reprendre une fiche de personnage de la {pluginLibrary}.",
+      "propertiesPluginLibrary": "bibliothèque de plugins",
+      "propertiesCaption": "Les propriétés sur une fiche de personnage",
+      "journalsTitle": "Journaux",
+      "journalsBody": "Prépare ta prochaine partie ou raconte la dernière du point de vue d’un personnage. Note la date de la partie et relie le récit au calendrier de ton univers.",
+      "journalsCaption": "Un compte rendu de partie dans le journal",
+      "questsTitle": "Quêtes",
+      "questsBody": "Garde sous la main les lieux à visiter, les personnes impliquées et la récompense promise. Une fois la quête terminée, indique-le pour garder une vue claire de celles qui restent en cours.",
+      "questsCaption": "Les éléments d’une quête"
+    },
+    "worldbuilding": {
+      "title": "Création d’univers",
+      "relationsTitle": "Relations",
+      "relationsBody": "Qui a fondé cette ville? De qui Svynna est-elle la rivale? Relie les entrées concernées pour retrouver la réponse. Tu peux garder certaines relations privées jusqu’à ce que ton groupe les découvre.",
+      "relationsBody2": "{premiumCampaigns} permettent aussi d’explorer ces liens sous forme de réseau.",
+      "relationsPremiumCampaigns": "Les campagnes premium",
+      "relationsCaption1": "Les relations d’un personnage sous forme de liste",
+      "relationsCaption2": "Les relations d’un personnage sous forme de réseau",
+      "timelinesTitle": "Chronologies",
+      "timelinesBody": "Replace une guerre, une succession ou l’exil d’un personnage dans l’histoire de ton univers. Répartis les événements par époque et relie-les aux lieux et aux personnages concernés.",
+      "timelinesCaption": "Les événements d’une chronologie classés par époque",
+      "calendarsTitle": "Calendriers",
+      "calendarsBody": "Donne à ton univers ses propres semaines, saisons et phases de lune. Une fois les dates en place, tu peux y situer des événements et calculer l’âge des personnages selon le calendrier.",
+      "calendarsCaption": "Les événements dans le calendrier d’une campagne",
+      "mapsTitle": "Cartes",
+      "mapsBody": "Ajoute ta carte, organise-la en couches et place des marqueurs pour retrouver les lieux importants. Tu peux garder certains marqueurs privés jusqu’à ce que ton groupe découvre ce qu’ils cachent.",
+      "mapsCaption": "Une carte de campagne avec ses marqueurs",
+      "editorTitle": "Éditeur de texte",
+      "editorBody": "Mets tes notes en forme directement dans l’éditeur. Tape {at} suivi du nom d’un personnage ou d’un lieu pour insérer un lien vers son entrée.",
+      "editorCaption": "Une mention avec {'@'} dans l’éditeur de texte"
+    },
+    "premium": {
+      "title": "Options premium",
+      "premiumCampaignsTitle": "Campagnes premium",
+      "premiumCampaignsBody": "Ton abonnement te permet de passer une ou plusieurs campagnes en premium. Si une campagne se termine, tu peux transférer ses avantages à la suivante.",
+      "marketplaceTitle": "Bibliothèque de plugins",
+      "marketplaceBody": "Reprends une fiche adaptée à ton jeu, un thème ou un pack de contenu créé par la communauté. Avec une campagne premium, tu peux les installer depuis la {pluginLibrary}.",
+      "marketplacePluginLibrary": "bibliothèque de plugins",
+      "themingTitle": "Thèmes",
+      "themingBody": "Choisis le thème que les membres et les visiteurs verront en ouvrant ta campagne. Modifie-le avec l’éditeur de thème ou écris ton propre CSS.",
+      "familyTreesTitle": "Arbres généalogiques",
+      "familyTreesBody": "Retrace les liens de parenté d’une famille et retrouve qui descend de qui, même sur plusieurs générations.",
+      "webhooksTitle": "Webhooks",
+      "webhooksBody": "Préviens ton groupe sur Discord quand une entrée change. Les webhooks peuvent aussi envoyer ces mises à jour à d’autres outils."
+    },
+    "cta": {
+      "title": "Commence avec ta prochaine partie",
+      "button": "Créer un compte gratuit",
+      "comparison": "Comparer Kanka et World Anvil"
+    },
+    "learnMore": "En savoir plus"
+  },
+  "about": {
+    "title": "L’équipe derrière Kanka",
+    "lead": "Au départ, on voulait rassembler les notes de notre campagne et pouvoir en partager une partie avec nos joueurs. C’est comme ça qu’est né Kanka. Aujourd’hui, on est une petite équipe d’amis qui développe l’outil depuis plusieurs pays.",
+    "teamTitle": "Qui fait quoi?",
+    "communityBody": "Quand on prépare un changement, on demande souvent leur avis aux personnes qui utilisent Kanka. Leurs retours nous aident à décider quoi changer et à repérer ce qui manque en cours de partie ou de préparation.",
+    "stats": {
+      "users": "utilisateurs",
+      "countries": "pays",
+      "entries": "entrées",
+      "missedPlotHooks": "pistes ignorées par les joueurs",
+      "campaigns": "campagnes",
+      "marketplacePlugins": "plugins dans la bibliothèque",
+      "dailyApiCalls": "requêtes API par jour",
+      "ruinedSessions": "parties gâchées"
+    },
+    "historyTitle": "Notre histoire",
+    "historyBody": "Jay a commencé à bricoler Kanka le temps d’un week-end, en octobre 2017. Jon l’a rejoint en 2020 et ils ont tous les deux fini par s’y consacrer à plein temps.",
+    "translationsTitle": "Traductions",
+    "translationsBody": "Si tu peux utiliser Kanka dans plusieurs langues, c’est grâce aux personnes qui prennent le temps de le traduire.",
+    "readMore": "Lire la suite",
+    "readLess": "Voir moins",
+    "history": {
+      "e1": {
+        "date": "Octobre 2017",
+        "text": "Jay commence à travailler sur Kanka"
+      },
+      "e2": {
+        "date": "Février 2018",
+        "text": "Plus de 1 000 comptes créés"
+      },
+      "e3": {
+        "date": "Mars 2018",
+        "text": "Ouverture du serveur Discord"
+      },
+      "e4": {
+        "date": "Janvier 2020",
+        "text": "Jon rejoint Kanka"
+      },
+      "e5": {
+        "date": "Juillet 2020",
+        "text": "Jay et Jon quittent leur emploi pour travailler à plein temps sur Kanka"
+      },
+      "e6": {
+        "date": "Septembre 2020",
+        "text": "Ouverture de la bibliothèque de plugins"
+      },
+      "e7": {
+        "date": "Octobre 2020",
+        "text": "Création d’Owlchester SNC"
+      },
+      "e8": {
+        "date": "Janvier 2021",
+        "text": "Sortie de Kanka 1.0"
+      },
+      "e9": {
+        "date": "Octobre 2021",
+        "text": "100 000e compte créé"
+      },
+      "e10": {
+        "date": "Janvier 2025",
+        "text": "Kanka 3.0 ajoute les catégories personnalisées"
+      },
+      "e11": {
+        "date": "Début 2026",
+        "text": "Le nouvel éditeur de texte arrive"
+      },
+      "e12": {
+        "date": "Bientôt",
+        "text": "Kanka prend le contrôle du monde, tranquillement"
+      }
+    },
+    "translators": {
+      "l1": "Anglais et français",
+      "l2": "Portugais brésilien",
+      "l3": "Allemand",
+      "l4": "Polonais",
+      "l5": "Espagnol",
+      "l6": "Italien",
+      "l7": "Russe",
+      "l8": "Néerlandais",
+      "l9": "Slovaque"
+    },
+    "amounts": {
+      "users": "425'000+",
+      "entries": "9 millions+",
+      "missedPlotHooks": "150 000+",
+      "campaigns": "350 000+",
+      "dailyApiCalls": "30 000+"
+    },
+    "translationTeam": "Équipe Kanka"
+  },
   "campaigns": {
     "title": "Campagnes publiques",
     "lead": "Explore les mondes que la communauté a choisi de partager. Tu peux les parcourir sans compte.",
@@ -524,71 +544,72 @@
     "lead": "Qui gouvernait cette ville avant la guerre? Où se cache la guilde? Relie tes personnages, lieux et factions avec des mentions {'@'} pour retrouver ce que tu as déjà écrit.",
     "startFree": "Commencer gratuitement"
   },
-    "premiumPage": {
-      "title": "Campagnes premium",
-      "lead": "Personnalise ta campagne et donne à tout ton groupe plus de place pour les images et les fichiers. Une campagne premium s’affiche sans publicité pour tous ses membres.",
-      "startingAt": "À partir de {currency}",
-      "perMonth": "par mois",
-      "card1Title": "Ce que le premium change pour ta campagne",
-      "card1Body": "Quand tu passes une campagne en premium, tout le groupe en profite.",
-      "tableTitle": "Comparer une campagne standard et une campagne premium",
-      "tableBody": "Chaque abonnement permet de passer au moins une campagne en premium. Quand ta campagne se termine, tu peux transférer ses avantages à une autre. Les données liées au premium sont conservées et restent masquées jusqu’à ce que tu réactives le premium sur la campagne.",
-      "ctaTitle": "Passer ta campagne en premium",
-      "ctaBody": "Choisis un abonnement, puis active le premium sur les campagnes de ton choix.",
-      "ctaButton": "Voir les abonnements",
-      "cards": {
-        "c1": {
-          "title": "L’apparence de ta campagne",
-          "body": "Réorganise le menu pour retrouver ce que tu utilises le plus. Adapte le style avec ton propre CSS ou installe un thème de la <a href=\"https://plugins.kanka.io\" class=\"link-light\">bibliothèque de plugins</a>."
-        },
-        "c2": {
-          "title": "Des entrées plus faciles à retrouver",
-          "body": "Ajoute des surnoms à un personnage pour le retrouver dans la recherche et les mentions. Tu peux aussi personnaliser les images d’en-tête et les infobulles, et joindre davantage de fichiers à chaque entrée."
-        },
-        "c3": {
-          "title": "Récupération des entrées",
-          "body": "Si tu effaces une entrée par erreur, tu as 30 jours pour la récupérer."
-        },
-        "c4": {
-          "title": "De la place pour tout ton groupe",
-          "body": "Invite autant de membres que tu veux. Tu peux aussi créer autant de rôles et de favoris que nécessaire."
-        },
-        "c5": {
-          "title": "Images par défaut",
-          "body": "Choisis une image par défaut pour chaque catégorie. Elle s’affiche sur les entrées auxquelles tu n’as pas encore ajouté d’illustration."
-        },
-        "c6": {
-          "title": "Fichiers plus volumineux",
-          "body": "Les membres peuvent ajouter des fichiers plus volumineux, par exemple des illustrations en haute résolution. La campagne s’affiche sans publicité pour tout le groupe."
-        },
-        "c7": {
-          "title": "Des repères sur tes cartes et chronologies",
-          "body": "Distingue une ville d’une ruine ou un couronnement d’une bataille avec des couleurs et des icônes. Tu peux choisir parmi des milliers d’icônes de <a href=\"https://fontawesome.com/search\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">Font Awesome</a> et de <a href=\"https://nagoshiashumari.github.io/Rpg-Awesome/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">RPG Awesome</a>."
-        },
-        "c8": {
-          "title": "Les relations en un coup d’œil",
-          "body": "Pars d’un personnage ou d’un lieu et remonte le fil de ses relations dans une vue en réseau."
-        },
-        "c9": {
-          "title": "Galerie de campagne",
-          "body": "Ajoute tes images à la galerie pour les retrouver et les réutiliser dans plusieurs entrées de ta campagne."
-        },
-        "c10": {
-          "title": "Succès",
-          "body": "Retrouve les étapes franchies par ton groupe, comme le nombre de lieux créés ou de marqueurs posés sur une carte."
-        },
-        "c11": {
-          "title": "Historique des modifications",
-          "body": "Tu as changé la famille d’un personnage et oublié l’ancienne? L’historique des entrées conserve les modifications des 30 derniers jours."
-        }
+  "premiumPage": {
+    "title": "Campagnes premium",
+    "lead": "Personnalise ta campagne et donne à tout ton groupe plus de place pour les images et les fichiers. Une campagne premium s’affiche sans publicité pour tous ses membres.",
+    "startingAt": "À partir de {currency}",
+    "perMonth": "par mois",
+    "card1Title": "Ce que le premium change pour ta campagne",
+    "card1Body": "Quand tu passes une campagne en premium, tout le groupe en profite.",
+    "tableTitle": "Comparer une campagne standard et une campagne premium",
+    "tableBody": "Chaque abonnement permet de passer au moins une campagne en premium. Quand ta campagne se termine, tu peux transférer ses avantages à une autre. Les données liées au premium sont conservées et restent masquées jusqu’à ce que tu réactives le premium sur la campagne.",
+    "ctaTitle": "Passer ta campagne en premium",
+    "ctaBody": "Choisis un abonnement, puis active le premium sur les campagnes de ton choix.",
+    "ctaButton": "Voir les abonnements",
+    "cards": {
+      "c1": {
+        "title": "L’apparence de ta campagne",
+        "body": "Réorganise le menu pour retrouver ce que tu utilises le plus. Adapte le style avec ton propre CSS ou installe un thème de la <a href=\"https://plugins.kanka.io\" class=\"link-light\">bibliothèque de plugins</a>."
+      },
+      "c2": {
+        "title": "Des entrées plus faciles à retrouver",
+        "body": "Ajoute des surnoms à un personnage pour le retrouver dans la recherche et les mentions. Tu peux aussi personnaliser les images d’en-tête et les infobulles, et joindre davantage de fichiers à chaque entrée."
+      },
+      "c3": {
+        "title": "Récupération des entrées",
+        "body": "Si tu effaces une entrée par erreur, tu as 30 jours pour la récupérer."
+      },
+      "c4": {
+        "title": "De la place pour tout ton groupe",
+        "body": "Invite autant de membres que tu veux. Tu peux aussi créer autant de rôles et de favoris que nécessaire."
+      },
+      "c5": {
+        "title": "Images par défaut",
+        "body": "Choisis une image par défaut pour chaque catégorie. Elle s’affiche sur les entrées auxquelles tu n’as pas encore ajouté d’illustration."
+      },
+      "c6": {
+        "title": "Fichiers plus volumineux",
+        "body": "Les membres peuvent ajouter des fichiers plus volumineux, par exemple des illustrations en haute résolution. La campagne s’affiche sans publicité pour tout le groupe."
+      },
+      "c7": {
+        "title": "Des repères sur tes cartes et chronologies",
+        "body": "Distingue une ville d’une ruine ou un couronnement d’une bataille avec des couleurs et des icônes. Tu peux choisir parmi des milliers d’icônes de <a href=\"https://fontawesome.com/search\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">Font Awesome</a> et de <a href=\"https://nagoshiashumari.github.io/Rpg-Awesome/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">RPG Awesome</a>."
+      },
+      "c8": {
+        "title": "Les relations en un coup d’œil",
+        "body": "Pars d’un personnage ou d’un lieu et remonte le fil de ses relations dans une vue en réseau."
+      },
+      "c9": {
+        "title": "Galerie de campagne",
+        "body": "Ajoute tes images à la galerie pour les retrouver et les réutiliser dans plusieurs entrées de ta campagne."
+      },
+      "c10": {
+        "title": "Succès",
+        "body": "Retrouve les étapes franchies par ton groupe, comme le nombre de lieux créés ou de marqueurs posés sur une carte."
+      },
+      "c11": {
+        "title": "Historique des modifications",
+        "body": "Tu as changé la famille d’un personnage et oublié l’ancienne? L’historique des entrées conserve les modifications des 30 derniers jours."
       }
-    },
+    }
+  },
   "comparisonCommon": {
     "featureCol": "Critère",
     "moreComparisons": "Autres comparatifs",
     "vsWorldAnvil": "Kanka vs World Anvil",
     "vsObsidian": "Kanka vs Obsidian",
-    "vsLegendKeeper": "Kanka vs LegendKeeper"
+    "vsLegendKeeper": "Kanka vs LegendKeeper",
+    "vsNotion": "Kanka vs Notion"
   },
   "comparison": {
     "title": "Kanka et World Anvil",
@@ -660,7 +681,18 @@
     "conclusionBody": "Si tu veux voir comment Kanka s’intègre à tes parties, commence par une quête ou un lieu. Ajoute les personnages concernés et relie leurs fiches. Tu pourras étoffer ta campagne au fil du jeu.",
     "preview4Alt": "Tableau de bord avec une introduction, un calendrier et des résumés de parties",
     "preview4Caption": "Regroupe sur le tableau de bord les informations que ton groupe consulte le plus.",
-    "ctaLink": "Créer une campagne gratuite"
+    "ctaLink": "Créer une campagne gratuite",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "q1": "Kanka est-il une bonne alternative gratuite à World Anvil ?",
+      "a1": "Oui. L’offre gratuite de Kanka inclut des campagnes illimitées, des entrées illimitées, des mondes privés, des cartes interactives, des calendriers personnalisés, des chronologies et des permissions joueurs — des fonctions payantes sur World Anvil.",
+      "q2": "Puis-je garder mon monde privé gratuitement sur Kanka ?",
+      "a2": "Oui. Les campagnes sur Kanka sont privées par défaut sur l’offre gratuite, et tu peux partager uniquement certaines entrées ou marqueurs de carte avec tes joueurs tout en gardant tes secrets de MJ cachés.",
+      "q3": "Comment se compare la prise en main par rapport à World Anvil ?",
+      "a3": "Kanka propose une interface claire et cohérente sur plus de 20 types d’entités : tu peux commencer en quelques minutes sans configurer de CSS complexe ni des dizaines de modèles.",
+      "q4": "Puis-je exporter mes données de campagne à tout moment ?",
+      "a4": "Oui. Chaque utilisateur, y compris avec un compte gratuit, peut exporter l’intégralité de sa campagne à tout moment sans restriction, et le code de Kanka est disponible sur GitHub."
+    }
   },
   "comparisonObsidian": {
     "title": "Kanka vs Obsidian pour le worldbuilding et le JDR",
@@ -917,118 +949,192 @@
     "llmsLink": "Lire llms.txt",
     "baseUrlTitle": "URL de base de l'API"
   },
-      "article": {
-      "by": "Par",
-      "relatedUseCases": "Autres exemples",
-      "relatedArticles": "À lire aussi",
-      "relatedGuides": "Autres guides",
-      "backToUseCases": "Retour aux exemples",
-      "backToLearn": "Retour aux guides Kanka",
-      "backToGuides": "Retour aux guides de création de mondes",
-      "useCaseNotFound": "Cet exemple est introuvable.",
-      "articleNotFound": "Cet article est introuvable.",
-      "guideNotFound": "Ce guide est introuvable."
-    },
+  "article": {
+    "by": "Par",
+    "relatedUseCases": "Autres exemples",
+    "relatedArticles": "À lire aussi",
+    "relatedGuides": "Autres guides",
+    "backToUseCases": "Retour aux exemples",
+    "backToLearn": "Retour aux guides Kanka",
+    "backToGuides": "Retour aux guides de création de mondes",
+    "useCaseNotFound": "Cet exemple est introuvable.",
+    "articleNotFound": "Cet article est introuvable.",
+    "guideNotFound": "Ce guide est introuvable."
+  },
   "video": {
     "play": "Lire la vidéo « {title} »",
     "defaultTitle": "Vidéo"
   },
   "seo": {
-      "home": {
-        "title": "Kanka, ton outil de gestion de campagne de jeu de rôle",
-        "description": "Prépare tes parties et retrouve tes notes en cours de jeu. Relie les personnages, les lieux et les événements de ton monde, puis partage ce que ton groupe peut voir."
-      },
-      "features": {
-        "title": "Fonctionnalités de Kanka",
-        "description": "Retrouve tes notes en pleine partie, relie tes personnages et tes lieux, et choisis ce que tu veux partager avec ton groupe."
-      },
-      "pricing": {
-        "title": "Tarifs et abonnements Kanka",
-        "description": "Crée tes campagnes gratuitement. Compare les abonnements si tu veux passer une campagne en premium ou ajouter des fichiers plus volumineux."
-      },
-      "about": {
-        "title": "L’équipe derrière Kanka",
-        "description": "Fais connaissance avec Jay et Jon et découvre comment Kanka est passé des notes d’une campagne à un outil partagé par des milliers de groupes."
-      },
-      "premium": {
-        "title": "Campagnes premium sur Kanka",
-        "description": "Personnalise ta campagne, partage des fichiers plus volumineux et retrouve une entrée supprimée par erreur. Toute ta table en profite."
-      },
-      "campaigns": {
-        "title": "Campagnes publiques sur Kanka",
-        "description": "Explore les campagnes que la communauté partage et trouve des idées pour organiser la tienne."
-      },
-      "showcase": {
-        "title": "Notre sélection de campagnes sur Kanka",
-        "description": "Découvre les mondes de la communauté et les personnes qui les font vivre."
-      },
-      "kanka-vs-worldanvil": {
-        "title": "Kanka vs World Anvil (2026): comparatif honnête et alternative gratuite",
-        "description": "Compare Kanka et World Anvil sur l’offre gratuite, la prise en main, les cartes, les permissions et la propriété de tes données."
-      },
-      "kanka-vs-obsidian": {
-        "title": "Kanka vs Obsidian pour le worldbuilding et le JDR (2026)",
-        "description": "Tu aimes les liens d’Obsidian mais tu veux zéro configuration de plugins, des cartes, des calendriers et des permissions joueurs intégrés? Compare les deux."
-      },
-      "kanka-vs-legendkeeper": {
-        "title": "Kanka vs LegendKeeper (2026): comparatif d’outils de worldbuilding",
-        "description": "Compare Kanka et LegendKeeper sur les tarifs, l’offre gratuite, les cartes, les calendriers, les chronologies et les outils de campagne."
-      },
-      "kb": {
-        "title": "Questions fréquentes sur Kanka",
-        "description": "Retrouve les réponses sur les campagnes, les cartes, les permissions et les abonnements."
-      },
-      "contact": {
-        "title": "Contacter l’équipe Kanka",
-        "description": "Une question ou un bug à signaler? Écris-nous ou rejoins-nous sur Discord."
-      },
-      "partners": {
-        "title": "Partenaires de Kanka",
-        "description": "Découvre les équipes avec lesquelles Kanka travaille."
-      },
-      "hall-of-fame": {
-        "title": "Panthéon de Kanka",
-        "description": "Retrouve les personnes qui soutiennent le développement de Kanka."
-      },
-      "developers": {
-        "title": "API et documentation de Kanka",
-        "description": "Retrouve la documentation de l’API REST de Kanka pour connecter tes outils à tes campagnes."
-      },
-      "security": {
-        "title": "Sécurité et sauvegardes chez Kanka",
-        "description": "Découvre comment Kanka héberge, sauvegarde et protège tes données."
-      },
-      "press-kit": {
-        "title": "Kit de presse de Kanka",
-        "description": "Retrouve les logos et une courte présentation à utiliser si tu écris sur Kanka."
-      },
-      "roadmap": {
-        "title": "Feuille de route de Kanka",
-        "description": "Consulte les idées de la communauté et découvre ce que nous préparons."
-      },
-      "worldbuilding": {
-        "title": "Créer ton monde avec Kanka",
-        "description": "Relie les personnages, lieux et factions de ton monde pour retrouver ce que tu as déjà écrit."
-      },
-      "ttrpg-tools": {
-        "title": "Préparer tes parties avec Kanka",
-        "description": "Garde tes notes à portée de main quand tes joueurs prennent un chemin imprévu."
-      },
-      "campaign-manager": {
-        "title": "Gérer ta campagne D&D avec Kanka",
-        "description": "Retrouve les personnages, les quêtes et les détails de ta campagne d’une partie à l’autre."
-      },
-      "use-cases": {
-        "title": "Comment utiliser Kanka dans ton projet?",
-        "description": "Découvre comment d’autres personnes se servent de Kanka pour mener une campagne, écrire ou suivre leur personnage."
-      },
-      "learn": {
-        "title": "Guides Kanka",
-        "description": "Des exemples pour organiser ton monde, préparer une partie et partager tes notes avec ton groupe."
-      },
-      "worldbuilding-guides": {
-        "title": "Guides Kanka pour créer ton monde",
-        "description": "Par où commencer? Que préparer avant la première partie? Découvre des pistes pour avancer dans ton projet."
-      }
+    "home": {
+      "title": "Kanka, ton outil de gestion de campagne de jeu de rôle",
+      "description": "Prépare tes parties et retrouve tes notes en cours de jeu. Relie les personnages, les lieux et les événements de ton monde, puis partage ce que ton groupe peut voir."
+    },
+    "features": {
+      "title": "Fonctionnalités de Kanka",
+      "description": "Retrouve tes notes en pleine partie, relie tes personnages et tes lieux, et choisis ce que tu veux partager avec ton groupe."
+    },
+    "pricing": {
+      "title": "Tarifs et abonnements Kanka",
+      "description": "Crée tes campagnes gratuitement. Compare les abonnements si tu veux passer une campagne en premium ou ajouter des fichiers plus volumineux."
+    },
+    "about": {
+      "title": "L’équipe derrière Kanka",
+      "description": "Fais connaissance avec Jay et Jon et découvre comment Kanka est passé des notes d’une campagne à un outil partagé par des milliers de groupes."
+    },
+    "premium": {
+      "title": "Campagnes premium sur Kanka",
+      "description": "Personnalise ta campagne, partage des fichiers plus volumineux et retrouve une entrée supprimée par erreur. Toute ta table en profite."
+    },
+    "campaigns": {
+      "title": "Campagnes publiques sur Kanka",
+      "description": "Explore les campagnes que la communauté partage et trouve des idées pour organiser la tienne."
+    },
+    "showcase": {
+      "title": "Notre sélection de campagnes sur Kanka",
+      "description": "Découvre les mondes de la communauté et les personnes qui les font vivre."
+    },
+    "kanka-vs-worldanvil": {
+      "title": "Kanka vs World Anvil (2026): comparatif honnête et alternative gratuite",
+      "description": "Compare Kanka et World Anvil sur l’offre gratuite, la prise en main, les cartes, les permissions et la propriété de tes données."
+    },
+    "kanka-vs-obsidian": {
+      "title": "Kanka vs Obsidian pour le worldbuilding et le JDR (2026)",
+      "description": "Tu aimes les liens d’Obsidian mais tu veux zéro configuration de plugins, des cartes, des calendriers et des permissions joueurs intégrés? Compare les deux."
+    },
+    "kanka-vs-legendkeeper": {
+      "title": "Kanka vs LegendKeeper (2026): comparatif d’outils de worldbuilding",
+      "description": "Compare Kanka et LegendKeeper sur les tarifs, l’offre gratuite, les cartes, les calendriers, les chronologies et les outils de campagne."
+    },
+    "kb": {
+      "title": "Questions fréquentes sur Kanka",
+      "description": "Retrouve les réponses sur les campagnes, les cartes, les permissions et les abonnements."
+    },
+    "contact": {
+      "title": "Contacter l’équipe Kanka",
+      "description": "Une question ou un bug à signaler? Écris-nous ou rejoins-nous sur Discord."
+    },
+    "partners": {
+      "title": "Partenaires de Kanka",
+      "description": "Découvre les équipes avec lesquelles Kanka travaille."
+    },
+    "hall-of-fame": {
+      "title": "Panthéon de Kanka",
+      "description": "Retrouve les personnes qui soutiennent le développement de Kanka."
+    },
+    "developers": {
+      "title": "API et documentation de Kanka",
+      "description": "Retrouve la documentation de l’API REST de Kanka pour connecter tes outils à tes campagnes."
+    },
+    "security": {
+      "title": "Sécurité et sauvegardes chez Kanka",
+      "description": "Découvre comment Kanka héberge, sauvegarde et protège tes données."
+    },
+    "press-kit": {
+      "title": "Kit de presse de Kanka",
+      "description": "Retrouve les logos et une courte présentation à utiliser si tu écris sur Kanka."
+    },
+    "roadmap": {
+      "title": "Feuille de route de Kanka",
+      "description": "Consulte les idées de la communauté et découvre ce que nous préparons."
+    },
+    "worldbuilding": {
+      "title": "Créer ton monde avec Kanka",
+      "description": "Relie les personnages, lieux et factions de ton monde pour retrouver ce que tu as déjà écrit."
+    },
+    "ttrpg-tools": {
+      "title": "Préparer tes parties avec Kanka",
+      "description": "Garde tes notes à portée de main quand tes joueurs prennent un chemin imprévu."
+    },
+    "campaign-manager": {
+      "title": "Gérer ta campagne D&D avec Kanka",
+      "description": "Retrouve les personnages, les quêtes et les détails de ta campagne d’une partie à l’autre."
+    },
+    "use-cases": {
+      "title": "Comment utiliser Kanka dans ton projet?",
+      "description": "Découvre comment d’autres personnes se servent de Kanka pour mener une campagne, écrire ou suivre leur personnage."
+    },
+    "learn": {
+      "title": "Guides Kanka",
+      "description": "Des exemples pour organiser ton monde, préparer une partie et partager tes notes avec ton groupe."
+    },
+    "worldbuilding-guides": {
+      "title": "Guides Kanka pour créer ton monde",
+      "description": "Par où commencer? Que préparer avant la première partie? Découvre des pistes pour avancer dans ton projet."
+    },
+    "kanka-vs-notion": {
+      "title": "Kanka vs Notion (2026): alternative dédiée au JDR et au worldbuilding",
+      "description": "Compare Kanka et Notion pour tes campagnes D&D et ton worldbuilding. Évite des heures de templates et profite de cartes, calendriers et permissions gratuits."
     }
+  },
+  "comparisonNotion": {
+    "title": "Kanka vs Notion pour le JDR et le worldbuilding",
+    "lead": "Notion est un espace de travail polyvalent pour les notes et bases de données. Kanka est une plateforme dédiée au worldbuilding et aux campagnes de JDR : cartes interactives, calendriers personnalisés, chronologies et permissions joueurs sont prêts dès le départ, sans passer des heures à bricoler des templates.",
+    "tableTitle": "En un coup d’œil : Kanka vs Notion",
+    "setupTitle": "Prêt en quelques minutes vs. bricolage de templates",
+    "setupBody1": "Notion est une page blanche. Gérer une campagne D&D ou un monde fictif dans Notion oblige souvent à chercher des templates, relier des bases de données et entretenir des formules pour les PNJ, lieux, sessions et quêtes.",
+    "setupBody2": "Kanka est conçu dès le départ pour les créateurs de mondes et les MJ. Personnages, lieux, organisations, quêtes, objets et plus de 20 catégories sont déjà reliés par {'@'}mentions et graphes de relations.",
+    "preview1Alt": "Tableau de bord Kanka avec catégories JDR structurées",
+    "preview1Caption": "Catégories structurées, tableaux de bord et {'@'}mentions fonctionnent immédiatement sans configuration.",
+    "visualTitle": "Cartes interactives, calendriers et chronologies natifs",
+    "visualBody1": "Notion ne propose ni lecteur de cartes interactives, ni créateur de calendriers fantastiques, ni chronologie par ères.",
+    "visualBody2": "Kanka intègre des cartes multi-couches avec marqueurs et polygones, des calendriers sur mesure (lunes, saisons, âges automatiques) et des chronologies reliées à tes entrées.",
+    "preview2Alt": "Carte interactive Kanka avec couches et marqueurs",
+    "preview2Caption": "Importe tes cartes du monde, trace des territoires et gère la visibilité de chaque marqueur.",
+    "preview3Alt": "Chronologie interactive Kanka organisée par ères",
+    "preview3Caption": "Structure l’histoire de ton monde par ères et relie chaque événement aux personnages et lieux.",
+    "permissionsTitle": "Partage sans spoilers et permissions par rôle",
+    "permissionsBody1": "Partager un espace Notion avec des joueurs sans dévoiler les secrets du MJ demande souvent de séparer les bases ou de payer par membre.",
+    "permissionsBody2": "Kanka te permet d’inviter un nombre illimité de joueurs gratuitement et de contrôler la visibilité par entité, attribut, relation ou marqueur de carte.",
+    "decisionTitle": "Lequel choisir ?",
+    "chooseKankaTitle": "Choisis Kanka si...",
+    "chooseKanka1": "Tu veux un outil de worldbuilding et de campagne D&D gratuit pour toujours, avec entrées illimitées et sans plafond de blocs",
+    "chooseKanka2": "Tu as besoin de cartes interactives, calendriers fantastiques et chronologies intégrés",
+    "chooseKanka3": "Tu veux des permissions joueurs sans spoilers et un nombre illimité de collaborateurs gratuits",
+    "chooseKanka4": "Tu préfères une plateforme indépendante avec export complet à tout moment",
+    "chooseNotionTitle": "Choisis Notion si...",
+    "chooseNotion1": "Tu utilises déjà Notion au quotidien et tu veux tout centraliser au même endroit",
+    "chooseNotion2": "Tu aimes concevoir tes propres bases de données et tableaux Kanban de zéro",
+    "chooseNotion3": "Tu n’as pas besoin de cartes natives, de calendriers personnalisés ni de permissions JDR",
+    "testimonialRole": "MJ depuis 30+ ans & abonné",
+    "testimonialQuote": "\"Après des décennies de carnets éparpillés et d’outils généralistes, Kanka m’offre un endroit unique où chaque PNJ, faction et lieu se relie naturellement en pleine partie.\"",
+    "faqTitle": "Questions fréquentes",
+    "ctaLink": "Créer ta campagne gratuite sur Kanka",
+    "table": {
+      "freePlan": "Offre gratuite",
+      "freePlanKanka": "Gratuit pour toujours (campagnes, entrées et joueurs illimités, sans limite de blocs)",
+      "freePlanComp": "Offre gratuite limitée à 5 000 blocs (blocs supprimés dans la corbeille inclus) et limites pour la collaboration",
+      "setup": "Prise en main",
+      "setupKanka": "Prêt en quelques minutes sans configuration",
+      "setupComp": "Demande de créer ou importer des templates et bases de données",
+      "structure": "Structure JDR & worldbuilding",
+      "structureKanka": "20+ catégories dédiées + catégories personnalisées et quêtes",
+      "structureComp": "Pages et bases génériques à structurer soi-même",
+      "maps": "Cartes interactives",
+      "mapsKanka": "Cartes multi-couches, marqueurs, polygones et visibilité joueurs",
+      "mapsComp": "Non intégré (nécessite des embeds externes)",
+      "calendars": "Calendriers & chronologies",
+      "calendarsKanka": "Calendriers fantastiques natifs, lunes, saisons et ères",
+      "calendarsComp": "Vues de dates réelles uniquement",
+      "permissions": "Permissions & secrets",
+      "permissionsKanka": "Secrets granulaires par entrée, marqueur et attribut gratuits",
+      "permissionsComp": "Partage par page ; bases séparées nécessaires pour les secrets MJ",
+      "mentions": "Recherche & {'@'}mentions",
+      "mentionsKanka": "{'@'}mentions instantanées, rétro-liens et graphes de relations",
+      "mentionsComp": "{'@'}mentions et liens entre pages",
+      "ownership": "Propriété des données & export",
+      "ownershipKanka": "Export complet à tout moment ; code source disponible sur GitHub",
+      "ownershipComp": "Export Markdown/CSV/HTML ; SaaS propriétaire"
+    },
+    "faq": {
+      "q1": "Kanka est-il meilleur que Notion pour D&D et le worldbuilding ?",
+      "a1": "Si tu veux jouer ou créer ton monde tout de suite, oui. Kanka inclut des catégories JDR, des cartes interactives, des calendriers fantastiques, des chronologies et des permissions sans spoilers dès le départ.",
+      "q2": "Kanka est-il gratuit pour tout mon groupe de JDR ?",
+      "a2": "Oui. L’offre gratuite inclut des campagnes, entrées et joueurs illimités avec gestion des rôles, sans tarification par siège ni plafond de blocs (contrairement à la limite de 5 000 blocs sur Notion gratuit, qui compte même les blocs supprimés dans la corbeille).",
+      "q3": "Kanka peut-il remplacer les templates Notion pour les cartes et calendriers ?",
+      "a3": "Oui. Kanka intègre nativement des cartes multi-couches et des calendriers fantastiques reliés à tes personnages et événements.",
+      "q4": "Puis-je exporter mes données depuis Kanka ?",
+      "a4": "Oui, tu peux exporter l’intégralité de ta campagne à tout moment, même avec un compte gratuit."
+    }
+  }
 }

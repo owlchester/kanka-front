@@ -108,6 +108,11 @@
   </Section>
 
   <Section>
+    <h2 class="text-purple">{{ $t('comparison.faqTitle', 'Frequently asked questions') }}</h2>
+    <PricingFaq :faqs="comparisonFaqs" />
+  </Section>
+
+  <Section>
     <p>
       <a :href="registerUrl" class="btn-round rounded-full" @click="trackRegisterClick('vs_worldanvil')">
           {{ $t('comparison.ctaLink') }}
@@ -123,6 +128,9 @@
       </NuxtLink>
       <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="btn">
         {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
+      </NuxtLink>
+      <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
+        {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
       </NuxtLink>
     </div>
   </Section>
@@ -171,9 +179,32 @@ const comparisonRows = computed(() => [
   },
 ])
 
+const comparisonFaqs = computed(() => [
+  {
+    id: 'wa-free-alternative',
+    q: t('comparison.faq.q1', 'Is Kanka a good free alternative to World Anvil?'),
+    a: t('comparison.faq.a1', 'Yes. Kanka’s free plan includes unlimited campaigns, unlimited entries, private worlds, interactive maps, custom calendars, timelines, and player permissions—features that require paid tiers on World Anvil.'),
+  },
+  {
+    id: 'wa-private-worlds',
+    q: t('comparison.faq.q2', 'Can I keep my world private for free on Kanka?'),
+    a: t('comparison.faq.a2', 'Yes. Campaigns on Kanka are private by default on the free tier, and you can share specific entries or map pins with invited players while keeping GM secrets hidden.'),
+  },
+  {
+    id: 'wa-learning-curve',
+    q: t('comparison.faq.q3', 'How does Kanka’s learning curve compare to World Anvil?'),
+    a: t('comparison.faq.a3', 'Kanka uses a clean, consistent interface across 20+ entity types so you can start building in minutes without configuring complex CSS or dozens of article templates.'),
+  },
+  {
+    id: 'wa-export',
+    q: t('comparison.faq.q4', 'Can I export my campaign data from Kanka anytime?'),
+    a: t('comparison.faq.a4', 'Yes. Every user—including free accounts—can export their entire campaign data anytime with no paywall, and Kanka’s codebase is source-available on GitHub.'),
+  },
+])
+
 useSeo({
-  title: 'Kanka vs World Anvil (2026): Honest Comparison & Free Alternative',
-  description: 'Comparing Kanka and World Anvil across pricing, free tier, ease of use, maps, timelines, and data ownership. See why 425,000+ GMs and worldbuilders choose Kanka.',
+  title: 'Kanka vs World Anvil (2026): Free World Anvil Alternative & Comparison',
+  description: 'Looking for a free World Anvil alternative? Compare Kanka vs World Anvil on free private worlds, pricing, maps, timelines, ease of use, and full data export.',
   path: '/kanka-vs-worldanvil',
   schemas: [
     {
@@ -182,6 +213,44 @@ useSeo({
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanka.io" },
         { "@type": "ListItem", "position": 2, "name": "Kanka vs World Anvil", "item": "https://kanka.io/kanka-vs-worldanvil" },
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Kanka a good free alternative to World Anvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Kanka's free plan includes unlimited campaigns, unlimited entries, private worlds, interactive maps, custom calendars, timelines, and player permissions—features that require paid tiers on World Anvil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep my world private for free on Kanka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Campaigns on Kanka are private by default on the free tier, and you can share specific entries or map pins with invited players while keeping GM secrets hidden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Kanka's learning curve compare to World Anvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kanka uses a clean, consistent interface across 20+ entity types so you can start building in minutes without configuring complex CSS or dozens of article templates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export my campaign data from Kanka anytime?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every user—including free accounts—can export their entire campaign data anytime with no paywall, and Kanka's codebase is source-available on GitHub."
+          }
+        }
       ]
     }
   ],

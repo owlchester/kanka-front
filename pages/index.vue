@@ -212,6 +212,46 @@
 
 
 
+  <Section id="explore">
+    <div class="flex flex-col gap-3">
+      <h2 class="text-purple">{{ $t('index.explore.title', 'Built for every worldbuilder and game master') }}</h2>
+      <p class="lg:max-w-2xl lg:mx-auto">{{ $t('index.explore.lead', 'Explore how Kanka fits your table, read our worldbuilding guides, or compare Kanka with other tools.') }}</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto w-full text-left">
+      <div class="rounded-xl border border-light/40 bg-purple/5 p-6 flex flex-col gap-3">
+        <h3 class="text-purple font-bold !text-xl !leading-snug">{{ $t('index.explore.toolsTitle', 'Core Tools') }}</h3>
+        <div class="flex flex-col gap-2 text-sm">
+          <NuxtLink :to="localePath('/worldbuilding')" class="link">{{ $t('index.explore.worldbuilding', 'Worldbuilding Tool') }}</NuxtLink>
+          <NuxtLink :to="localePath('/campaign-manager')" class="link">{{ $t('index.explore.campaignManager', 'D&D Campaign Manager') }}</NuxtLink>
+          <NuxtLink :to="localePath('/ttrpg-tools')" class="link">{{ $t('index.explore.ttrpgTools', 'TTRPG Tools for GMs') }}</NuxtLink>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-light/40 bg-purple/5 p-6 flex flex-col gap-3">
+        <h3 class="text-purple font-bold !text-xl !leading-snug">{{ $t('index.explore.useCasesTitle', 'Use Cases') }}</h3>
+        <div class="flex flex-col gap-2 text-sm">
+          <NuxtLink :to="localePath('/use-cases/game-masters')" class="link">{{ $t('footer.platform.forGameMasters') }}</NuxtLink>
+          <NuxtLink :to="localePath('/use-cases/worldbuilders')" class="link">{{ $t('footer.platform.forWorldbuilders') }}</NuxtLink>
+          <NuxtLink :to="localePath('/use-cases/writers')" class="link">{{ $t('footer.platform.forWriters') }}</NuxtLink>
+          <NuxtLink :to="localePath('/use-cases/players')" class="link">{{ $t('footer.platform.forPlayers') }}</NuxtLink>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-light/40 bg-purple/5 p-6 flex flex-col gap-3">
+        <h3 class="text-purple font-bold !text-xl !leading-snug">{{ $t('index.explore.guidesTitle', 'Guides & Comparisons') }}</h3>
+        <div class="flex flex-col gap-2 text-sm">
+          <NuxtLink :to="localePath('/worldbuilding-guides/start-creating-your-world')" class="link">{{ $t('footer.resources.guideStart') }}</NuxtLink>
+          <NuxtLink :to="localePath('/learn')" class="link">{{ $t('footer.resources.learn') }}</NuxtLink>
+          <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link">{{ $t('comparisonCommon.vsWorldAnvil', 'Kanka vs World Anvil') }}</NuxtLink>
+          <NuxtLink :to="localePath('/kanka-vs-notion')" class="link">{{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}</NuxtLink>
+          <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link">{{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}</NuxtLink>
+          <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link">{{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}</NuxtLink>
+        </div>
+      </div>
+    </div>
+  </Section>
+
   <Section id="register">
     <h2 class="text-purple">{{ $t('index.register.title') }}</h2>
     <p>
