@@ -234,6 +234,7 @@
         <div class="flex flex-col gap-2 text-sm">
           <NuxtLink :to="localePath('/worldbuilding-guides/start-creating-your-world')" class="link">{{ $t('footer.resources.guideStart') }}</NuxtLink>
           <NuxtLink :to="localePath('/worldbuilding-guides/how-much-worldbuilding-do-you-really-need')" class="link">{{ $t('footer.resources.guideHowMuch') }}</NuxtLink>
+          <NuxtLink :to="localePath('/free-worldbuilding-websites')" class="link">{{ $t('footer.resources.freeWorldbuilding', 'Free worldbuilding websites') }}</NuxtLink>
           <NuxtLink :to="localePath('/learn')" class="link">{{ $t('footer.resources.learn') }}</NuxtLink>
           <NuxtLink :to="localePath('/learn/characters')" class="link">{{ $t('nav.learn', 'Learning Hub') }}</NuxtLink>
         </div>

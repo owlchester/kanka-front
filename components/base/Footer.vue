@@ -57,6 +57,7 @@
                     <span class="block text-nav uppercase mt-3">{{ $t('footer.resources.guidesTitle') }}</span>
                     <NuxtLink :to="localePath('/worldbuilding-guides/start-creating-your-world')">{{ $t('footer.resources.guideStart') }}</NuxtLink>
                     <NuxtLink :to="localePath('/worldbuilding-guides/how-much-worldbuilding-do-you-really-need')">{{ $t('footer.resources.guideHowMuch') }}</NuxtLink>
+                    <NuxtLink :to="localePath('/free-worldbuilding-websites')">{{ $t('footer.resources.freeWorldbuilding', 'Free worldbuilding websites') }}</NuxtLink>
                 </BaseFooterSection>
                 <BaseFooterSection :title="$t('footer.community.title')">
                     <a href="https://blog.kanka.io/category/news">{{ $t('footer.community.news') }}</a>

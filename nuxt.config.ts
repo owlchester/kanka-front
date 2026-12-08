@@ -52,6 +52,7 @@ export default defineNuxtConfig({
     "/features": { prerender: true },
     "/developers": { prerender: true },
     "/kanka-vs-notion": { prerender: true },
+    "/free-worldbuilding-websites": { prerender: true },
     "/learn/**": { prerender: true },
     "/use-cases/**": { prerender: true },
     "/worldbuilding-guides/**": { prerender: true },

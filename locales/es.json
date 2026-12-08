@@ -49,7 +49,8 @@
       "guidesTitle": "Guías de construcción de mundos",
       "guideStart": "Empieza a crear tu mundo",
       "guideHowMuch": "Cuánta construcción de mundos necesitas",
-      "comparisonNotion": "Kanka vs Notion"
+      "comparisonNotion": "Kanka vs Notion",
+      "freeWorldbuilding": "Webs de worldbuilding gratis"
     },
     "community": {
       "title": "Comunidad",
@@ -1000,6 +1001,10 @@
     "worldbuilding-guides": {
       "title": "Guías de Worldbuilding — Cómo Empezar a Crear tu Mundo",
       "description": "¿No sabes por dónde empezar tu mundo de fantasía o campaña? Lee nuestras guías prácticas sobre cuánto worldbuilding necesitas realmente."
+    },
+    "free-worldbuilding-websites": {
+      "title": "Mejores webs de worldbuilding gratis (2026): comparativa",
+      "description": "Compara las mejores webs de worldbuilding gratis en 2026: Kanka, World Anvil, Obsidian, Notion, Campfire y LegendKeeper."
     }
   },
   "comparisonNotion": {
@@ -1071,5 +1076,78 @@
       "q4": "¿Puedo exportar mis datos de Kanka?",
       "a4": "Sí, puedes exportar toda tu campaña en cualquier momento y en cualquier plan, incluido el gratuito."
     }
+  },
+  "freeWorldbuilding": {
+    "title": "Mejores webs de worldbuilding gratis (2026)",
+    "lead": "Una guía honesta sobre las mejores webs y herramientas de worldbuilding gratuitas para directores de juego, escritores y aficionados. Descubre qué incluye cada plan gratis y dónde empiezan los límites.",
+    "tableTitle": "Comparativa rápida de webs de worldbuilding gratis",
+    "table": {
+      "colTool": "Herramienta",
+      "colFreePlan": "Plan gratuito",
+      "colPrivate": "¿Mundos privados gratis?",
+      "colBestFor": "Ideal para",
+      "kankaFree": "Campañas, entradas y jugadores ilimitados",
+      "kankaPrivate": "Sí (privado por defecto)",
+      "kankaBestFor": "Campañas de rol, wikis y grupos",
+      "waFree": "Mundos y artículos limitados",
+      "waPrivate": "No (requiere plan de pago)",
+      "waBestFor": "Wikis públicos y novelistas",
+      "obsidianFree": "App local gratis (Sync y Publish de pago)",
+      "obsidianPrivate": "Sí (archivos locales)",
+      "obsidianBestFor": "Notas Markdown locales en solitario",
+      "notionFree": "Límite de 5.000 bloques (incluye papelera)",
+      "notionPrivate": "Sí",
+      "notionBestFor": "Bases de datos personalizadas",
+      "campfireFree": "Límites pequeños por módulo",
+      "campfirePrivate": "Sí",
+      "campfireBestFor": "Planificación de novelas",
+      "lkFree": "Solo prueba gratuita corta",
+      "lkPrivate": "No (requiere suscripción)",
+      "lkBestFor": "Atlas visuales con mapas",
+      "fantasiaFree": "App de escritorio gratis (sin conexión)",
+      "fantasiaPrivate": "Sí (archivos locales)",
+      "fantasiaBestFor": "Worldbuilding offline en solitario"
+    },
+    "kankaTitle": "1. Kanka (La mejor web de worldbuilding gratis en general)",
+    "kankaBody1": "Kanka ofrece campañas, entradas y jugadores ilimitados en su plan gratuito. Tus mundos son privados por defecto e incluyen mapas interactivos, calendarios propios, líneas de tiempo, misiones y {'@'}menciones sin necesidad de plugins.",
+    "kankaBody2": "También puedes exportar toda tu campaña en cualquier momento, incluso en el plan gratuito. Los planes de pago opcionales (desde 4,99 $/mes) añaden más espacio de subida y temas personalizados.",
+    "previewAlt": "Panel de Kanka con personajes, lugares y mapas",
+    "previewCaption": "Kanka conecta personajes, lugares, mapas, calendarios y misiones en un espacio gratuito.",
+    "waTitle": "2. World Anvil",
+    "waBody1": "World Anvil ofrece muchísimas plantillas de artículos, líneas de tiempo y funciones para novelistas.",
+    "waBody2": "El principal límite del plan gratuito es la privacidad y los topes: los mundos gratis son públicos por defecto y el número de artículos es limitado.",
+    "waLink": "Lee nuestra comparativa completa Kanka vs World Anvil.",
+    "obsidianTitle": "3. Obsidian",
+    "obsidianBody1": "Obsidian es una app local de Markdown gratuita con excelentes enlaces inversos y vista de grafo.",
+    "obsidianBody2": "Sin embargo, es una app de notas general: añadir mapas o calendarios de rol requiere plugins, y compartir con jugadores sin spoilers exige Obsidian Publish de pago.",
+    "obsidianLink": "Lee nuestra comparativa completa Kanka vs Obsidian.",
+    "notionTitle": "4. Notion",
+    "notionBody1": "Notion es un espacio muy popular para notas y bases de datos mediante plantillas de la comunidad.",
+    "notionBody2": "Sus desventajas son el tiempo de configuración, la falta de mapas o calendarios nativos de rol y el límite de 5.000 bloques en cuentas gratuitas (incluidos los bloques borrados en la papelera).",
+    "notionLink": "Lee nuestra comparativa completa Kanka vs Notion.",
+    "campfireTitle": "5. Campfire Writing",
+    "campfireBody1": "Campfire Writing tiene un diseño modular pensado para escritores de novelas.",
+    "campfireBody2": "Su plan gratuito pone límites pequeños en cada módulo (personajes, lugares, eventos), por lo que los mundos grandes requieren pagar.",
+    "lkTitle": "6. LegendKeeper",
+    "lkBody1": "LegendKeeper es un atlas visual muy cuidado centrado en mapas interactivos y pizarras.",
+    "lkBody2": "No tiene plan gratuito permanente: solo ofrece una prueba corta antes de pedir una suscripción de pago.",
+    "lkLink": "Lee nuestra comparativa completa Kanka vs LegendKeeper.",
+    "howToTitle": "Cómo elegir la herramienta de worldbuilding gratuita adecuada",
+    "howTo1": "Comprueba si los mundos privados son gratis para que tus jugadores no lean notas del máster.",
+    "howTo2": "Busca permisos por jugador integrados para compartir sin spoilers.",
+    "howTo3": "Valora mapas y calendarios nativos frente a plugins que pueden romperse.",
+    "howTo4": "Asegúrate de poder exportar tu mundo gratis en cualquier momento.",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": {
+      "q1": "¿Cuál es la mejor web de worldbuilding gratis ahora mismo?",
+      "a1": "Kanka es la opción gratuita más completa: campañas, entradas y jugadores ilimitados, mundos privados, mapas interactivos, calendarios y permisos.",
+      "q2": "¿Qué webs gratuitas permiten mantener tu mundo privado?",
+      "a2": "Kanka mantiene tus campañas privadas por defecto gratis. Obsidian y Fantasia Archive son privados en local. World Anvil exige pago para mundos privados.",
+      "q3": "¿Cuál es la mejor herramienta gratis para grupos de D&D?",
+      "a3": "Kanka está pensado para grupos de D&D y rol: invita jugadores ilimitados gratis, enlaza PNJs y lugares con {'@'}menciones y oculta secretos del máster.",
+      "q4": "¿Puedo exportar mi mundo de Kanka en el plan gratuito?",
+      "a4": "Sí, cualquier usuario puede exportar toda su campaña gratis en cualquier momento."
+    },
+    "ctaLink": "Empieza a crear tu mundo gratis en Kanka"
   }
 }

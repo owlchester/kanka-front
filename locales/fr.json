@@ -50,7 +50,8 @@
       "guidesTitle": "Guides de création de mondes",
       "guideStart": "Par où commencer pour créer ton monde?",
       "guideHowMuch": "Que préparer avant ta première partie?",
-      "comparisonNotion": "Kanka vs Notion"
+      "comparisonNotion": "Kanka vs Notion",
+      "freeWorldbuilding": "Sites de worldbuilding gratuits"
     },
     "community": {
       "title": "Communauté",
@@ -1065,6 +1066,10 @@
     "kanka-vs-notion": {
       "title": "Kanka vs Notion (2026): alternative dédiée au JDR et au worldbuilding",
       "description": "Compare Kanka et Notion pour tes campagnes D&D et ton worldbuilding. Évite des heures de templates et profite de cartes, calendriers et permissions gratuits."
+    },
+    "free-worldbuilding-websites": {
+      "title": "Meilleurs sites de worldbuilding gratuits (2026): comparatif",
+      "description": "Compare les meilleurs sites de worldbuilding gratuits en 2026: Kanka, World Anvil, Obsidian, Notion, Campfire et LegendKeeper."
     }
   },
   "comparisonNotion": {
@@ -1136,5 +1141,78 @@
       "q4": "Puis-je exporter mes données depuis Kanka ?",
       "a4": "Oui, tu peux exporter l’intégralité de ta campagne à tout moment, même avec un compte gratuit."
     }
+  },
+  "freeWorldbuilding": {
+    "title": "Meilleurs sites de worldbuilding gratuits (2026)",
+    "lead": "Un guide honnête des meilleurs sites et outils de worldbuilding gratuits pour les maîtres du jeu, écrivains et créateurs. Découvre ce que chaque offre gratuite inclut vraiment et où commencent les limites.",
+    "tableTitle": "Comparatif rapide des sites de worldbuilding gratuits",
+    "table": {
+      "colTool": "Outil",
+      "colFreePlan": "Offre gratuite",
+      "colPrivate": "Mondes privés gratuits ?",
+      "colBestFor": "Idéal pour",
+      "kankaFree": "Campagnes, entrées et joueurs illimités",
+      "kankaPrivate": "Oui (privé par défaut)",
+      "kankaBestFor": "Campagnes JDR, wikis et groupes",
+      "waFree": "Mondes et articles limités",
+      "waPrivate": "Non (abonnement requis)",
+      "waBestFor": "Wikis publics et romanciers",
+      "obsidianFree": "App locale gratuite (Sync/Publish payants)",
+      "obsidianPrivate": "Oui (fichiers locaux)",
+      "obsidianBestFor": "Notes Markdown solo hors ligne",
+      "notionFree": "Limite de 5 000 blocs (corbeille incluse)",
+      "notionPrivate": "Oui",
+      "notionBestFor": "Bases de données sur mesure",
+      "campfireFree": "Plafonds par module",
+      "campfirePrivate": "Oui",
+      "campfireBestFor": "Planification de romans",
+      "lkFree": "Court essai gratuit uniquement",
+      "lkPrivate": "Non (abonnement requis)",
+      "lkBestFor": "Atlas visuels de cartes",
+      "fantasiaFree": "App bureau gratuite (hors ligne)",
+      "fantasiaPrivate": "Oui (fichiers locaux)",
+      "fantasiaBestFor": "Worldbuilding solo hors ligne"
+    },
+    "kankaTitle": "1. Kanka (Meilleur site de worldbuilding gratuit)",
+    "kankaBody1": "Kanka t'offre des campagnes, des entrées et des joueurs illimités gratuitement. Tes mondes sont privés par défaut et incluent des cartes interactives, des calendriers personnalisés, des chronologies, des quêtes et des {'@'}mentions sans aucun plugin.",
+    "kankaBody2": "Tu peux aussi exporter toute ta campagne à tout moment, même sur l'offre gratuite. Les abonnements optionnels (dès 4,99 $/mois) ajoutent des fichiers plus volumineux et des thèmes personnalisés.",
+    "previewAlt": "Tableau de bord Kanka avec personnages, lieux et cartes",
+    "previewCaption": "Kanka relie personnages, lieux, cartes, calendriers et quêtes dans un espace gratuit.",
+    "waTitle": "2. World Anvil",
+    "waBody1": "World Anvil propose de nombreux modèles d’articles, des chronologies et des outils pour romanciers.",
+    "waBody2": "La principale limite de l'offre gratuite concerne la confidentialité et les quotas: les mondes gratuits sont publics par défaut et le nombre d'articles est limité.",
+    "waLink": "Lire notre comparatif complet Kanka vs World Anvil.",
+    "obsidianTitle": "3. Obsidian",
+    "obsidianBody1": "Obsidian est une application Markdown locale gratuite qui stocke tes notes sur ton disque dur avec des rétro-liens puissants.",
+    "obsidianBody2": "Cependant, ce n’est pas un outil JDR natif: ajouter des cartes ou calendriers demande des plugins, et partager avec des joueurs sans spoilers demande Obsidian Publish (payant).",
+    "obsidianLink": "Lire notre comparatif complet Kanka vs Obsidian.",
+    "notionTitle": "4. Notion",
+    "notionBody1": "Notion est un espace polyvalent pour notes, wikis et bases de données, souvent utilisé avec des templates de la communauté.",
+    "notionBody2": "Son inconvénient est le temps de configuration, l'absence de cartes ou calendriers JDR natifs, et la limite de 5 000 blocs sur l'offre gratuite (blocs supprimés inclus).",
+    "notionLink": "Lire notre comparatif complet Kanka vs Notion.",
+    "campfireTitle": "5. Campfire Writing",
+    "campfireBody1": "Campfire Writing propose une interface modulaire pensée pour les auteurs de romans.",
+    "campfireBody2": "L'offre gratuite permet de tester l'outil mais impose de petits plafonds par module (personnages, lieux, événements).",
+    "lkTitle": "6. LegendKeeper",
+    "lkBody1": "LegendKeeper est un bel atlas visuel centré sur les cartes interactives et les tableaux blancs.",
+    "lkBody2": "Il n'existe pas d'offre gratuite permanente: seul un court essai gratuit est proposé avant de devoir s'abonner.",
+    "lkLink": "Lire notre comparatif complet Kanka vs LegendKeeper.",
+    "howToTitle": "Comment choisir le bon outil de worldbuilding gratuit",
+    "howTo1": "Vérifie si les mondes privés sont gratuits pour cacher tes notes de MJ aux joueurs.",
+    "howTo2": "Cherche des permissions joueurs intégrées pour partager sans spoilers.",
+    "howTo3": "Privilégie les cartes et calendriers natifs plutôt que des plugins fragiles.",
+    "howTo4": "Assure-toi de pouvoir exporter tes données gratuitement à tout moment.",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "q1": "Quel est le meilleur site de worldbuilding gratuit actuellement ?",
+      "a1": "Kanka est le plus complet gratuitement: campagnes, entrées et joueurs illimités, mondes privés, cartes, calendriers et permissions inclus.",
+      "q2": "Quels sites gratuits permettent de garder un monde privé ?",
+      "a2": "Kanka garde tes campagnes privées par défaut gratuitement. Obsidian et Fantasia Archive sont privés en local. World Anvil demande un abonnement payant pour les mondes privés.",
+      "q3": "Quel est le meilleur outil gratuit pour les groupes D&D ?",
+      "a3": "Kanka est conçu pour D&D et le JDR: invite des joueurs illimités gratuitement, relie PNJ et lieux avec {'@'}mentions et cache les secrets du MJ.",
+      "q4": "Puis-je exporter mon monde depuis Kanka gratuitement ?",
+      "a4": "Oui, tu peux exporter toute ta campagne à tout moment même sur le plan gratuit."
+    },
+    "ctaLink": "Commencer ton monde gratuitement sur Kanka"
   }
 }
