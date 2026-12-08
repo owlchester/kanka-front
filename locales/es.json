@@ -102,7 +102,8 @@
         "f2": "Archivos y mapas de gran tamaño (25 MiB)",
         "f3": "Vota en la hoja de ruta",
         "f4": "Canal privado de Discord",
-        "f5": "Experiencia sin anuncios"
+        "f5": "Experiencia sin anuncios",
+        "f6": "Acceso al servidor MCP"
       },
       "elemental": {
         "f1": "7 campañas premium activas",
@@ -110,7 +111,9 @@
         "f3": "Vota en la hoja de ruta",
         "f4": "Canal privado de Discord",
         "f5": "Experiencia sin anuncios",
-        "f6": "Gran impacto en las funciones futuras (a través de Discord)"
+        "f6": "Gran impacto en las funciones futuras (a través de Discord)",
+        "f7": "Acceso al servidor MCP",
+        "f8": "1 nombre de dominio personalizado"
       }
     },
     "paidFeaturesTable": {
@@ -124,7 +127,9 @@
       "hallOfFame": "Nombre en el {hallOfFame}",
       "apiRequests": "Hasta 90 solicitudes de API por minuto",
       "moreElements": "Más elementos mostrados en cada página",
-      "campaignImporter": "Importador de campañas"
+      "campaignImporter": "Importador de campañas",
+      "mcp": "Acceso al servidor MCP",
+      "customDomain": "Nombres de dominio personalizados"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Campaña estándar",

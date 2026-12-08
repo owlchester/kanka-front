@@ -102,7 +102,8 @@
         "f2": "Huge file and map sizes (25 MiB)",
         "f3": "Vote on the roadmap",
         "f4": "Private Discord channel",
-        "f5": "Ad-free experience"
+        "f5": "Ad-free experience",
+        "f6": "MCP server access"
       },
       "elemental": {
         "f1": "7 active premium campaigns",
@@ -110,7 +111,9 @@
         "f3": "Vote on the roadmap",
         "f4": "Private Discord channel",
         "f5": "Ad-free experience",
-        "f6": "High impact of future features (through Discord)"
+        "f6": "High impact of future features (through Discord)",
+        "f7": "MCP server access",
+        "f8": "1 custom domain name"
       }
     },
     "paidFeaturesTable": {
@@ -124,7 +127,9 @@
       "hallOfFame": "Name in the {hallOfFame}",
       "apiRequests": "Up to 90 API requests per minute",
       "moreElements": "More elements shown on each page",
-      "campaignImporter": "Campaign importer"
+      "campaignImporter": "Campaign importer",
+      "mcp": "MCP server access",
+      "customDomain": "Custom domain names"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Standard campaign",

@@ -103,7 +103,8 @@
           "f2": "Fichiers et cartes jusqu’à 25 MiB",
           "f3": "Vote sur les idées à développer",
           "f4": "Salon Discord privé",
-          "f5": "Sans publicité"
+          "f5": "Sans publicité",
+          "f6": "Accès au serveur MCP"
         },
         "elemental": {
           "f1": "7 campagnes premium actives",
@@ -111,7 +112,9 @@
           "f3": "Vote sur les idées à développer",
           "f4": "Salon Discord privé",
           "f5": "Sans publicité",
-          "f6": "Participe aux choix de développement sur Discord"
+          "f6": "Participe aux choix de développement sur Discord",
+          "f7": "Accès au serveur MCP",
+          "f8": "1 nom de domaine personnalisé"
         }
       },
       "paidFeaturesTable": {
@@ -125,7 +128,9 @@
         "hallOfFame": "Ton nom au {hallOfFame}",
         "apiRequests": "Jusqu’à 90 requêtes API par minute",
         "moreElements": "Plus de résultats par page",
-        "campaignImporter": "Import de campagnes"
+        "campaignImporter": "Import de campagnes",
+        "mcp": "Accès au serveur MCP",
+        "customDomain": "Noms de domaine personnalisés"
       },
       "premiumFeaturesTable": {
         "standardCampaign": "Campagne standard",

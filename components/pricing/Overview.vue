@@ -77,6 +77,9 @@
       <PricingLink
           :access="true"
           :title="$t('pricing.overview.wyvern.f5')" />
+      <PricingLink
+          :access="true"
+          :title="$t('pricing.overview.wyvern.f6')" />
 
       <NuxtLink :to="localePath('/features')" class="text-sm underline text-purple underline-offset-8">
         {{ $t('pricingTier.learnMore') }}
@@ -110,6 +113,12 @@
       <PricingLink
           :access="true"
           :title="$t('pricing.overview.elemental.f6')" />
+      <PricingLink
+          :access="true"
+          :title="$t('pricing.overview.elemental.f7')" />
+      <PricingLink
+          :access="true"
+          :title="$t('pricing.overview.elemental.f8')" />
 
       <NuxtLink :to="localePath('/features')" class="text-sm underline text-purple underline-offset-8">
         {{ $t('pricingTier.learnMore') }}

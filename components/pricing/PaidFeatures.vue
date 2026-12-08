@@ -118,6 +118,25 @@
       <td><IconsCheck css="w-8 h-8" /></td>
       <td><IconsCheck css="w-8 h-8" /></td>
     </tr>
+    <tr>
+      <td>
+        {{ $t('pricing.paidFeaturesTable.mcp') }}
+        <PricingMore url="https://app.kanka.io/mcp" />
+      </td>
+      <td class="text-light">—</td>
+      <td class="text-light">—</td>
+      <td><IconsCheck css="w-8 h-8" /></td>
+      <td><IconsCheck css="w-8 h-8" /></td>
+    </tr>
+    <tr>
+      <td>
+        {{ $t('pricing.paidFeaturesTable.customDomain') }}
+      </td>
+      <td class="text-light">—</td>
+      <td class="text-light">—</td>
+      <td class="text-light">—</td>
+      <td>1</td>
+    </tr>
     </tbody>
   </table>
 </template>
