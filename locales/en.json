@@ -129,7 +129,8 @@
       "moreElements": "More elements shown on each page",
       "campaignImporter": "Campaign importer",
       "mcp": "MCP server access",
-      "customDomain": "Custom domain names"
+      "customDomain": "Custom domain names",
+      "csvMarkdownImporter": "CSV and Markdown importer"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Standard campaign",

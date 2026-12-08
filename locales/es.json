@@ -129,7 +129,8 @@
       "moreElements": "Más elementos mostrados en cada página",
       "campaignImporter": "Importador de campañas",
       "mcp": "Acceso al servidor MCP",
-      "customDomain": "Nombres de dominio personalizados"
+      "customDomain": "Nombres de dominio personalizados",
+      "csvMarkdownImporter": "Importador de CSV y Markdown"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Campaña estándar",

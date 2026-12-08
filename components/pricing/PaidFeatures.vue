@@ -57,6 +57,15 @@
       </td>
     </tr>
     <tr>
+      <td>
+        {{ $t('pricing.paidFeaturesTable.csvMarkdownImporter') }}
+      </td>
+      <td><IconsCheck css="w-8 h-8" /></td>
+      <td><IconsCheck css="w-8 h-8" /></td>
+      <td><IconsCheck css="w-8 h-8" /></td>
+      <td><IconsCheck css="w-8 h-8" /></td>
+    </tr>
+    <tr>
       <td><NuxtLink :to="localePath('/premium')" class="link-blue">{{ $t('pricing.paidFeaturesTable.premiumCampaigns') }}</NuxtLink></td>
       <td class="text-light">—</td>
       <td>1</td>
