@@ -1,7 +1,8 @@
 <template>
   <BaseHero
       :title="$t('freeWorldbuilding.title', 'Best Free Worldbuilding Websites (2026)')"
-      :lead="$t('freeWorldbuilding.lead', 'An honest guide to the best free worldbuilding websites and tools for RPG game masters, writers, and hobbyists. See what each free plan actually includes and where the limits start.')" />
+      :lead="$t('freeWorldbuilding.lead', 'An honest guide to the best free worldbuilding websites and tools for RPG game masters, writers, and hobbyists. See what each free plan actually includes and where the limits start.')"
+      :trailing="$t('freeWorldbuilding.trailing', &quot;Are we biased? Sure, we built Kanka. Still, check the table below and try to tell us we don't have the best free tier.&quot;)" />
 
   <Section align="left">
 

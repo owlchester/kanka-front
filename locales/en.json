@@ -1042,6 +1042,7 @@
       "q4": "Can I export my world from Kanka on the free plan?",
       "a4": "Yes. Every Kanka user can export their entire campaign data anytime on the free plan, with no paywall or lock-in."
     },
-    "ctaLink": "Start building your world free in Kanka"
+    "ctaLink": "Start building your world free in Kanka",
+    "trailing": "Are we biased? Sure, we built Kanka. Still, check the table below and try to tell us we don't have the best free tier."
   }
 }
