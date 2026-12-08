@@ -32,9 +32,6 @@
                     <NuxtLink :to="localePath('/features')" class="">{{ $t('footer.platform.features') }}</NuxtLink>
                     <NuxtLink :to="localePath('/premium')" class="">{{ $t('footer.platform.premiumCampaigns') }}</NuxtLink>
                     <NuxtLink :to="localePath('/pricing')" class="">{{ $t('footer.platform.pricing') }}</NuxtLink>
-                    <NuxtLink :to="localePath('/worldbuilding')" class="">{{ $t('footer.platform.worldbuilding', 'Worldbuilding tool') }}</NuxtLink>
-                    <NuxtLink :to="localePath('/campaign-manager')" class="">{{ $t('footer.platform.campaignManager', 'Campaign manager') }}</NuxtLink>
-                    <NuxtLink :to="localePath('/ttrpg-tools')" class="">{{ $t('footer.platform.ttrpgTools', 'TTRPG tools') }}</NuxtLink>
                     <a href="https://plugins.kanka.io" class="">{{ $t('footer.platform.plugins') }}</a>
 
                     <span class="block text-nav uppercase mt-3">{{ $t('footer.platform.useCases') }}</span>
