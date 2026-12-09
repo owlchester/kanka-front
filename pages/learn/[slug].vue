@@ -2,13 +2,14 @@
 const route = useRoute()
 const slug = route.params.slug as string
 const { locale } = useI18n()
+const contentLocale = locale.value.toLowerCase()
 const localePath = useLocalePath()
 const contentPath = (path: string) => {
-    const prefix = `/${locale.value}`
+    const prefix = `/${contentLocale}`
     return localePath(path.startsWith(`${prefix}/`) ? path.slice(prefix.length) : path)
 }
 
-const path = `/${locale.value}/learn/${slug}`
+const path = `/${contentLocale}/learn/${slug}`
 
 const { data: article } = await useAsyncData(`learn-${slug}-${locale.value}`, () =>
     queryCollection('learn').path(path).first()
@@ -21,7 +22,7 @@ if (!article.value) {
 const { data: related } = await useAsyncData(`learn-related-${slug}-${locale.value}`, () =>
     queryCollection('learn')
         .where('path', '!=', path)
-        .where('path', 'like', `/${locale.value}/learn/%`)
+        .where('path', 'like', `/${contentLocale}/learn/%`)
         .limit(3)
         .all()
 )

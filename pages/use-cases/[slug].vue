@@ -2,13 +2,14 @@
 const route = useRoute()
 const slug = route.params.slug as string
 const { locale } = useI18n()
+const contentLocale = locale.value.toLowerCase()
 const localePath = useLocalePath()
 const contentPath = (path: string) => {
-    const prefix = `/${locale.value}`
+    const prefix = `/${contentLocale}`
     return localePath(path.startsWith(`${prefix}/`) ? path.slice(prefix.length) : path)
 }
 
-const path = `/${locale.value}/use-cases/${slug}`
+const path = `/${contentLocale}/use-cases/${slug}`
 
 const { data: article } = await useAsyncData(`use-case-${slug}-${locale.value}`, () =>
     queryCollection('useCase').path(path).first()
@@ -23,13 +24,13 @@ const registerUrl = useRegisterUrl('use_case_' + (article.value?.tracking ?? '')
 const { data: related } = await useAsyncData(`use-case-related-${slug}-${locale.value}`, () =>
     queryCollection('useCase')
         .where('path', '!=', path)
-        .where('path', 'like', `/${locale.value}/use-cases/%`)
+        .where('path', 'like', `/${contentLocale}/use-cases/%`)
         .limit(3)
         .all()
 )
 
 useSeo({
-    title: article.value?.title + ' - Kanka' ?? 'Use Cases - Kanka',
+    title: article.value ? `${article.value.title} - Kanka` : 'Use Cases - Kanka',
     description: article.value?.description ?? '',
     path: `/use-cases/${slug}`,
     schemas: article.value ? [

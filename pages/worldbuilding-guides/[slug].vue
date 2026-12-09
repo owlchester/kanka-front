@@ -2,13 +2,14 @@
 const route = useRoute()
 const slug = route.params.slug as string
 const { locale } = useI18n()
+const contentLocale = locale.value.toLowerCase()
 const localePath = useLocalePath()
 const contentPath = (path: string) => {
-    const prefix = `/${locale.value}`
+    const prefix = `/${contentLocale}`
     return localePath(path.startsWith(`${prefix}/`) ? path.slice(prefix.length) : path)
 }
 
-const path = `/${locale.value}/worldbuilding-guides/${slug}`
+const path = `/${contentLocale}/worldbuilding-guides/${slug}`
 
 const { data: article } = await useAsyncData(`guide-${slug}-${locale.value}`, () =>
     queryCollection('guides').path(path).first()
@@ -23,7 +24,7 @@ const registerUrl = useRegisterUrl('guide_' + (article.value?.tracking ?? ''))
 const { data: related } = await useAsyncData(`guides-related-${slug}-${locale.value}`, () =>
     queryCollection('guides')
         .where('path', '!=', path)
-        .where('path', 'like', `/${locale.value}/worldbuilding-guides/%`)
+        .where('path', 'like', `/${contentLocale}/worldbuilding-guides/%`)
         .limit(3)
         .all()
 )

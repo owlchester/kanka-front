@@ -1,14 +1,15 @@
 <script setup lang="ts">
 const { locale } = useI18n()
+const contentLocale = locale.value.toLowerCase()
 const localePath = useLocalePath()
 const contentPath = (path: string) => {
-    const prefix = `/${locale.value}`
+    const prefix = `/${contentLocale}`
     return localePath(path.startsWith(`${prefix}/`) ? path.slice(prefix.length) : path)
 }
 
 const { data: articles } = await useAsyncData(`use-cases-${locale.value}`, () =>
     queryCollection('useCase')
-        .where('path', 'like', `/${locale.value}/use-cases/%`)
+        .where('path', 'like', `/${contentLocale}/use-cases/%`)
         .all()
 )
 
