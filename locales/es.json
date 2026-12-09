@@ -12,7 +12,8 @@
     "campaignManager": "Gestor de Campañas D&D",
     "useCases": "Casos de uso",
     "guides": "Guías de Worldbuilding",
-    "learn": "Centro de aprendizaje"
+    "learn": "Centro de aprendizaje",
+    "skipToContent": "Ir al contenido"
   },
   "footer": {
     "tagline1": "Hecho con ❤️ en Ginebra, Suiza",
@@ -193,7 +194,9 @@
       "lead": "Kanka es un sitio web de construcción de mundos impulsado por la comunidad. ¿Estás creando tu propia campaña homebrew de D&D o usando otros sistemas TTRPG? Te ayudamos a gestionar, organizar y llevar el control de tus ideas, tus creaciones y tu mundo.",
       "trailing": "Más de 425,000 directores de juego y constructores de mundos llaman a Kanka su hogar.",
       "cta": "Comienza gratis",
-      "videoCaption": "Mira un breve resumen de Kanka de 45 segundos"
+      "videoCaption": "Mira un breve resumen de Kanka de 45 segundos",
+      "videoTitle": "Kanka - Gestor de campañas de rol y worldbuilding",
+      "dashboardAlt": "Panel de Kanka para gestión de campañas de rol y worldbuilding"
     },
     "pitch": {
       "title": "Todo en un solo lugar. Encuéntralo en segundos, incluso en medio de la sesión",
@@ -476,6 +479,14 @@
       "l7": "Ruso",
       "l8": "Neerlandés",
       "l9": "Eslovaco"
+    },
+    "translationTeam": "Equipo Kanka",
+    "amounts": {
+      "users": "425.000+",
+      "entries": "9 millones +",
+      "campaigns": "350.000+",
+      "dailyApiCalls": "30.000+",
+      "missedPlotHooks": "150.000+"
     }
   },
   "campaigns": {
@@ -489,7 +500,9 @@
     "loading": "Cargando...",
     "noResults": "Ninguna campaña coincide con los filtros seleccionados. Por favor intenta de nuevo con otros diferentes.",
     "previousPage": "Página anterior",
-    "nextPage": "Página siguiente"
+    "nextPage": "Página siguiente",
+    "featuredLabel": "Esta campaña está destacada",
+    "viewSpotlight": "Ver selección"
   },
   "worldbuilding": {
     "title": "Construye un mundo que finalmente se mantenga coherente.",
@@ -1150,5 +1163,21 @@
     },
     "ctaLink": "Empieza a crear tu mundo gratis en Kanka",
     "trailing": "¿Somos parciales? Claro, creamos Kanka. Aun así, mira la tabla de abajo e intenta decirnos que no tenemos el mejor plan gratuito."
+  },
+  "video": {
+    "play": "Reproducir {title}",
+    "defaultTitle": "vídeo"
+  },
+  "article": {
+    "by": "Por",
+    "relatedArticles": "Artículos relacionados",
+    "relatedGuides": "Guías relacionadas",
+    "relatedUseCases": "Casos de uso relacionados",
+    "articleNotFound": "Artículo no encontrado.",
+    "guideNotFound": "Guía no encontrada.",
+    "useCaseNotFound": "Caso de uso no encontrado.",
+    "backToLearn": "Volver al centro de aprendizaje",
+    "backToGuides": "Volver a las guías de worldbuilding",
+    "backToUseCases": "Volver a los casos de uso"
   }
 }

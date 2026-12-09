@@ -12,7 +12,8 @@
     "campaignManager": "D&D Campaign Manager",
     "useCases": "Use Cases",
     "guides": "Worldbuilding Guides",
-    "learn": "Learning Hub"
+    "learn": "Learning Hub",
+    "skipToContent": "Skip to content"
   },
   "footer": {
     "tagline1": "Made with ❤️ in Geneva, Switzerland",
@@ -193,7 +194,9 @@
       "lead": "Kanka is a community driven world building website. Are you making your own D&D homebrew campaign or using other TTRPG systems? We help you manage, organize, and keep track of your ideas, your creations, and your world.",
       "trailing": "425,000+ game masters and worldbuilders call Kanka their home.",
       "cta": "Start for free",
-      "videoCaption": "Watch a short 45 second overview of Kanka"
+      "videoCaption": "Watch a short 45 second overview of Kanka",
+      "videoTitle": "Kanka - Worldbuilding & RPG Campaign Manager",
+      "dashboardAlt": "Kanka tabletop rpg campaign management and worldbuilding dashboard"
     },
     "pitch": {
       "title": "Everything in one place. Find it in seconds, even mid-session",
@@ -476,6 +479,14 @@
       "l7": "Russian",
       "l8": "Dutch",
       "l9": "Slovak"
+    },
+    "translationTeam": "Kanka Team",
+    "amounts": {
+      "users": "425,000+",
+      "entries": "9 million +",
+      "campaigns": "350,000+",
+      "dailyApiCalls": "30,000+",
+      "missedPlotHooks": "150,000+"
     }
   },
   "campaigns": {
@@ -489,7 +500,9 @@
     "loading": "Loading...",
     "noResults": "No campaigns match the selected filters. Please try again with different ones.",
     "previousPage": "Previous page",
-    "nextPage": "Next page"
+    "nextPage": "Next page",
+    "featuredLabel": "This campaign is featured",
+    "viewSpotlight": "View spotlight"
   },
   "worldbuilding": {
     "title": "Build a world that finally stays consistent.",
@@ -1044,5 +1057,21 @@
     },
     "ctaLink": "Start building your world free in Kanka",
     "trailing": "Are we biased? Sure, we built Kanka. Still, check the table below and try to tell us we don't have the best free tier."
+  },
+  "video": {
+    "play": "Play {title}",
+    "defaultTitle": "video"
+  },
+  "article": {
+    "by": "By",
+    "relatedArticles": "Related Articles",
+    "relatedGuides": "Related Guides",
+    "relatedUseCases": "Related Use Cases",
+    "articleNotFound": "Article not found.",
+    "guideNotFound": "Guide not found.",
+    "useCaseNotFound": "Use case not found.",
+    "backToLearn": "Back to Learn",
+    "backToGuides": "Back to Worldbuilding Guides",
+    "backToUseCases": "Back to Use Cases"
   }
 }

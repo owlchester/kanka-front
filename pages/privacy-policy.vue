@@ -166,5 +166,5 @@ useSeo({
   path: '/privacy-policy',
 })
 
-definePageMeta({ nuxtI18n: false })
+defineI18nRoute(false)
 </script>

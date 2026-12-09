@@ -71,6 +71,16 @@ export default defineNuxtConfig({
     "/comparison": { redirect: { to: "/kanka-vs-worldanvil", statusCode: 301 } },
     "/comparison/**": { redirect: { to: "/kanka-vs-worldanvil", statusCode: 301 } },
 
+    // Untranslated legal pages → English canonical
+    "/fr/terms-and-conditions": { redirect: { to: "/terms-and-conditions", statusCode: 301 } },
+    "/de/terms-and-conditions": { redirect: { to: "/terms-and-conditions", statusCode: 301 } },
+    "/es/terms-and-conditions": { redirect: { to: "/terms-and-conditions", statusCode: 301 } },
+    "/pt-BR/terms-and-conditions": { redirect: { to: "/terms-and-conditions", statusCode: 301 } },
+    "/fr/privacy-policy": { redirect: { to: "/privacy-policy", statusCode: 301 } },
+    "/de/privacy-policy": { redirect: { to: "/privacy-policy", statusCode: 301 } },
+    "/es/privacy-policy": { redirect: { to: "/privacy-policy", statusCode: 301 } },
+    "/pt-BR/privacy-policy": { redirect: { to: "/privacy-policy", statusCode: 301 } },
+
     // Old locale paths → /gone (410 served by that page)
     "/it/**": { redirect: { to: "/gone", statusCode: 301 } },
     "/ru/**": { redirect: { to: "/gone", statusCode: 301 } },

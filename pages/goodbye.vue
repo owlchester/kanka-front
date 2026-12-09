@@ -21,5 +21,5 @@ useSeo({
   path: '/goodbye',
 })
 
-definePageMeta({ nuxtI18n: false })
+defineI18nRoute(false)
 </script>
