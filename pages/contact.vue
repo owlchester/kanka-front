@@ -30,7 +30,7 @@
       </div>
       <div>
         <h3 class="font-semibold mb-2 text-purple">{{ $t('contact.passwordTitle') }}</h3>
-        <p v-html="$t('contact.passwordBody', { loginLink: `<a href='https://app.kanka.io/login' class='link'>${$t('contact.loginPageLink')}</a>` })" />
+        <p v-html="$t('contact.passwordBody', { loginLink: `<a href='https://app.kanka.io/login' rel='nofollow' class='link'>${$t('contact.loginPageLink')}</a>` })" />
       </div>
     </div>
   </section>

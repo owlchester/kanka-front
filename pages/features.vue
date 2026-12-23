@@ -365,6 +365,7 @@
         <p>
             <a
                 :href="registerUrl"
+                rel="nofollow"
                 class="btn-round rounded-full"
                 @click="trackRegisterClick('features')"
             >

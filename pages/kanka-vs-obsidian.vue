@@ -86,7 +86,7 @@
 
   <Section>
     <p>
-      <a :href="registerUrl" class="btn-round rounded-full" @click="trackRegisterClick('vs_obsidian')">
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_obsidian')">
           {{ $t('comparisonObsidian.ctaLink', 'Start building your world for free') }}
       </a>
     </p>

@@ -21,5 +21,5 @@ useSeo({
   path: '/goodbye',
 })
 
-defineI18nRoute(false)
+defineI18nRoute({ locales: ['en'] })
 </script>

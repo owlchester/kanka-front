@@ -152,7 +152,7 @@
   <Section id="register">
     <h2 class="text-purple">{{ $t('index.register.title') }}</h2>
     <p>
-      <a :href="bottomRegisterUrl" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_bottom`)">
+      <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_bottom`)">
         {{ $t('index.register.cta') }}
       </a>
     </p>
@@ -162,7 +162,7 @@
     <h2 class="text-purple">{{ $t('index.faq.title') }}</h2>
     <PricingFaq :faqs="faq?.items ?? []" />
     <p>
-      <a :href="bottomRegisterUrl" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_faq`)">
+      <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_faq`)">
         {{ $t('index.register.cta') }}
       </a>
     </p>

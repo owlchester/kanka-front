@@ -19,8 +19,8 @@
       </div>
 
       <div class="gap-2.5 items-center hidden lg:flex">
-        <a :href="`${runtimeConfig.app}/login`" class="btn-login transition-colors duration-200">{{ $t('nav.signin') }}</a>
-        <a :href="navRegisterUrl" class="btn-register transition-colors duration-200" @click="trackRegisterClick('nav')">{{ $t('nav.register') }}</a>
+        <a :href="`${runtimeConfig.app}/login`" rel="nofollow" class="btn-login transition-colors duration-200">{{ $t('nav.signin') }}</a>
+        <a :href="navRegisterUrl" rel="nofollow" class="btn-register transition-colors duration-200" @click="trackRegisterClick('nav')">{{ $t('nav.register') }}</a>
       </div>
 
       <div class="block lg:hidden" @click="toggle()">
@@ -35,8 +35,8 @@
         <div class="px-16 flex flex-col gap-6 items-center">
           <a href="#features" class="link text-nav" @click="closeSidebar()">{{ $t('nav.features') }}</a>
           <a href="#pricing" class="link text-nav" @click="closeSidebar()">{{ $t('nav.pricing') }}</a>
-          <a :href="`${runtimeConfig.app}/login`" class="btn-login transition-colors duration-200">{{ $t('nav.signin') }}</a>
-          <a :href="navMobileRegisterUrl" class="btn-register transition-colors duration-200" @click="trackRegisterClick('nav_mobile')">{{ $t('nav.register') }}</a>
+          <a :href="`${runtimeConfig.app}/login`" rel="nofollow" class="btn-login transition-colors duration-200">{{ $t('nav.signin') }}</a>
+          <a :href="navMobileRegisterUrl" rel="nofollow" class="btn-register transition-colors duration-200" @click="trackRegisterClick('nav_mobile')">{{ $t('nav.register') }}</a>
         </div>
       </div>
     </nav>

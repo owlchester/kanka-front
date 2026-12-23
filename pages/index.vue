@@ -7,7 +7,7 @@
     :video="true"
   >
     <div>
-        <a :href="heroRegisterUrl" class="btn-round rounded-full" @click="trackRegisterClick('hero')">
+        <a :href="heroRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('hero')">
             {{ $t('index.hero.cta') }}
         </a>
     </div>
@@ -255,7 +255,7 @@
   <Section id="register">
     <h2 class="text-purple">{{ $t('index.register.title') }}</h2>
     <p>
-      <a :href="bottomRegisterUrl" class="btn-round rounded-full" @click="trackRegisterClick('index_bottom')">
+      <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('index_bottom')">
          {{ $t('index.register.cta') }}
       </a>
     </p>
@@ -265,7 +265,7 @@
     <h2 class="text-purple">{{ $t('index.faq.title') }}</h2>
     <PricingFaq :faqs="faq?.items ?? []" />
     <p>
-        <a :href="bottomRegisterUrl" class="btn-round rounded-full" @click="trackRegisterClick('index_faq')">
+        <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('index_faq')">
            {{ $t('index.register.cta') }}
         </a></p>
   </Section>

@@ -82,6 +82,7 @@ useSeoMeta({ ogType: 'article' })
                 <a
                     v-if="article.cta"
                     :href="registerUrl"
+                    rel="nofollow"
                     class="btn-round rounded-full"
                     @click="trackRegisterClick('use_case_' + article.tracking)" v-html="article.cta">
                 </a>

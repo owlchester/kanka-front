@@ -113,7 +113,7 @@
 
   <Section>
     <p>
-      <a :href="registerUrl" class="btn-round rounded-full" @click="trackRegisterClick('free_worldbuilding_websites')">
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('free_worldbuilding_websites')">
           {{ $t('freeWorldbuilding.ctaLink', 'Start building your world free in Kanka') }}
       </a>
     </p>

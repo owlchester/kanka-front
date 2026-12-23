@@ -166,5 +166,5 @@ useSeo({
   path: '/privacy-policy',
 })
 
-defineI18nRoute(false)
+defineI18nRoute({ locales: ['en'] })
 </script>

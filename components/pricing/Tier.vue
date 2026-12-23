@@ -31,7 +31,7 @@
         <slot />
       </div>
 
-      <a :href="registerUrl" class="btn btn-primary" @click="trackRegisterClick('pricing')">
+      <a :href="registerUrl" rel="nofollow" class="btn btn-primary" @click="trackRegisterClick('pricing')">
         {{ cta }}
       </a>
     </div>

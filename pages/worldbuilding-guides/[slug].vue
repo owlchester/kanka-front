@@ -86,6 +86,7 @@ useSeoMeta({
                 <a
                     v-if="article.cta"
                     :href="registerUrl"
+                    rel="nofollow"
                     class="btn-round rounded-full"
                     @click="trackRegisterClick('guide_' + article.tracking)" v-html="article.cta">
                 </a>

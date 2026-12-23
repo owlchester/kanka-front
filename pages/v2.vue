@@ -5,7 +5,7 @@
       :big="true"
   >
     <div>
-      <a :href="heroRegisterUrl" class="btn-round rounded-full " @click="trackRegisterClick('hero_v2')">
+      <a :href="heroRegisterUrl" rel="nofollow" class="btn-round rounded-full " @click="trackRegisterClick('hero_v2')">
         Register a free account
       </a>
     </div>
@@ -102,7 +102,7 @@
   <Section id="register">
     <h2 class="text-purple">Like what you see?</h2>
     <p>
-      <a :href="bottomRegisterUrl" class="btn-round rounded-full" @click="trackRegisterClick('index_bottom_v2')">
+      <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('index_bottom_v2')">
         Register a free account now
       </a>
     </p>

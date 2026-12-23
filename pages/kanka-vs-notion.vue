@@ -80,7 +80,7 @@
 
   <Section>
     <p>
-      <a :href="registerUrl" class="btn-round rounded-full" @click="trackRegisterClick('vs_notion')">
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_notion')">
           {{ $t('comparisonNotion.ctaLink', 'Start your free campaign in Kanka') }}
       </a>
     </p>

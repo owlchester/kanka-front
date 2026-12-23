@@ -114,7 +114,7 @@
 
   <Section>
     <p>
-      <a :href="registerUrl" class="btn-round rounded-full" @click="trackRegisterClick('vs_worldanvil')">
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_worldanvil')">
           {{ $t('comparison.ctaLink') }}
       </a>
     </p>

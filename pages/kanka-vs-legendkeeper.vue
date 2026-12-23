@@ -77,7 +77,7 @@
 
   <Section>
     <p>
-      <a :href="registerUrl" class="btn-round rounded-full" @click="trackRegisterClick('vs_legendkeeper')">
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_legendkeeper')">
           {{ $t('comparisonLegendKeeper.ctaLink', 'Start your free campaign in Kanka') }}
       </a>
     </p>

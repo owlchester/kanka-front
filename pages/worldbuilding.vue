@@ -6,7 +6,7 @@
     :video="true"
   >
     <div>
-      <a :href="heroRegisterUrl" class="btn-round rounded-full" @click="trackRegisterClick('worldbuilding_hero')">
+      <a :href="heroRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('worldbuilding_hero')">
         {{ $t('worldbuilding.startFree') }}
       </a>
     </div>

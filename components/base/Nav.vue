@@ -79,11 +79,13 @@
         <div class="gap-2.5 items-center hidden lg:flex shrink-0">
             <a
                 :href="`${runtimeConfig.app}/login`"
+                rel="nofollow"
                 class="btn-login whitespace-nowrap transition-colors duration-200"
                 >{{ $t('nav.signin') }}</a
             >
             <a
                 :href="navRegisterUrl"
+                rel="nofollow"
                 class="btn-register whitespace-nowrap transition-colors duration-200"
                 @click="trackRegisterClick('nav')"
                 >{{ $t('nav.register') }}</a
@@ -164,11 +166,13 @@
 
                 <a
                     :href="`${runtimeConfig.app}/login`"
+                    rel="nofollow"
                     class="btn-login transition-colors duration-200"
                     >{{ $t('nav.signin') }}</a
                 >
                 <a
                     :href="navMobileRegisterUrl"
+                    rel="nofollow"
                     class="btn-register transition-colors duration-200"
                     @click="trackRegisterClick('nav_mobile')"
                     >{{ $t('nav.register') }}</a
