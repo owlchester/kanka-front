@@ -5,7 +5,7 @@
         :key="faq.id"
         :id="faq.id"
         :q="faq.q"
-        :open="false">
+    >
       <span v-html="faq.a" />
     </FaqQA>
   </div>

@@ -61,15 +61,15 @@
     </div>
   </Section>
 
-  <Section id="register">
-    <h2 class="text-purple">{{ $t('showcase.ctaTitle', 'Inspired? Build your own world for free') }}</h2>
+  <RegistrationBanner id="register">
+    <h2>{{ $t('showcase.ctaTitle', 'Inspired? Build your own world for free') }}</h2>
     <p class="lg:max-w-xl lg:mx-auto">{{ $t('showcase.ctaBody', 'Create unlimited characters, maps, timelines, and lore — private for your table or public for the world.') }}</p>
     <p>
       <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('showcase_bottom')">
         {{ $t('index.register.cta') }}
       </a>
     </p>
-  </Section>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

@@ -92,7 +92,7 @@ function onClickRegister() {
 }
 
 function boxCss() {
-  let classes = 'flex flex-col gap-8 p-8 border rounded-md text-left grow'
+  let classes = 'flex flex-col gap-8 p-8 bg-white border rounded-md text-left grow'
   if (props.best) {
     classes += ' border-dark'
   } else if (props.popular) {

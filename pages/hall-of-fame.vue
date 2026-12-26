@@ -8,7 +8,7 @@
   <Section v-if="pending">{{ $t('hallOfFame.fetching') }}</Section>
   <div v-else-if="subscribers">
     <Section>
-      <div class="flex flex-col gap-4 sticky top-0 bg-white justify-center">
+      <div class="flex flex-col gap-4 sticky top-16 bg-white justify-center">
         <NuxtPicture class="inline-block rounded-full mx-auto" src="images/tiers/elemental.png" alt="Elemental" width="150" height="150" />
         <h2 class="text-purple">Elemental</h2>
       </div>
@@ -21,7 +21,7 @@
     </Section>
 
     <Section>
-      <div class="flex flex-col gap-4 mb-5 sticky top-0 pt-2 bg-white">
+      <div class="flex flex-col gap-4 mb-5 sticky top-16 pt-2 bg-white">
         <NuxtPicture class="inline-block rounded-full mx-auto" src="images/tiers/wyvern.png" alt="Wyvern" width="125" height="125" />
         <h2 class="text-purple">
           Wyvern
@@ -39,7 +39,7 @@
     </Section>
 
     <Section>
-      <div class="flex flex-col gap-4 mb-5 sticky top-0 pt-2 bg-white">
+      <div class="flex flex-col gap-4 mb-5 sticky top-16 pt-2 bg-white">
 
         <NuxtPicture class="inline-block rounded-full mx-auto" src="images/tiers/owlbear.png" alt="Owlbear" width="100" height="100" />
         <h2 class="text-purple">
@@ -77,6 +77,8 @@
       </div>
     </Section>
   </div>
+
+  <RegistrationBanner id="register" source="hall_of_fame_bottom" />
 </template>
 
 <script setup lang="ts">

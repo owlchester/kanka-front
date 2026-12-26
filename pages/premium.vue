@@ -9,20 +9,15 @@
     </div>
   </BaseHero>
 
-  <Section>
-    <h2 class="text-purple">{{ $t('premiumPage.card1Title') }}</h2>
-    <p>
-      {{ $t('premiumPage.card1Body') }}
-    </p>
-
+  <Section id="perks">
     <PremiumCards />
   </Section>
 
-  <Section id="plugins-showcase">
+  <Section id="plugins-showcase" tinted>
     <PluginShowcase :show-premium-link="false" />
   </Section>
 
-  <Section>
+  <Section id="comparison">
     <h2 class="text-purple">{{ $t('premiumPage.tableTitle') }}</h2>
     <p>
       {{ $t('premiumPage.tableBody') }}
@@ -31,8 +26,8 @@
     <PricingPremiumFeatures />
   </Section>
 
-  <Section>
-    <h2 class="text-purple">{{ $t('premiumPage.ctaTitle') }}</h2>
+  <RegistrationBanner>
+    <h2>{{ $t('premiumPage.ctaTitle') }}</h2>
     <p>
       {{ $t('premiumPage.ctaBody') }}
     </p>
@@ -41,7 +36,7 @@
         {{ $t('premiumPage.ctaButton') }}
       </a>
     </div>
-  </Section>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

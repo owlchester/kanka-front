@@ -96,15 +96,15 @@
     </div>
   </Section>
 
-  <Section id="register">
-    <h2 class="text-purple">{{ $t('campaigns.ctaTitle', 'Build your own world in Kanka') }}</h2>
+  <RegistrationBanner id="register">
+    <h2>{{ $t('campaigns.ctaTitle', 'Build your own world in Kanka') }}</h2>
     <p class="lg:max-w-xl lg:mx-auto">{{ $t('campaigns.ctaBody', 'Keep your campaign private for your players or publish it for the community — unlimited entries, free forever.') }}</p>
     <p>
       <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('campaigns_bottom')">
         {{ $t('index.register.cta') }}
       </a>
     </p>
-  </Section>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

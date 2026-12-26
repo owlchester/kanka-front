@@ -23,6 +23,8 @@
 
     <Preview
         url="images/screenshots/thaelia-dashboard.png"
+        :width="2820"
+        :height="1674"
         :alt="$t('comparisonLegendKeeper.preview1Alt', 'Kanka campaign dashboard showing structured worldbuilding categories and widgets')"
         asset
         >
@@ -34,6 +36,8 @@
 
     <Preview
         url="images/screenshots/timelines.png"
+        :width="1341"
+        :height="840"
         :alt="$t('comparisonLegendKeeper.preview2Alt', 'Kanka interactive timeline organized by eras and linked events')"
         asset
         >
@@ -42,6 +46,8 @@
 
     <Preview
         url="images/screenshots/maps.png"
+        :width="1341"
+        :height="840"
         :alt="$t('comparisonLegendKeeper.preview3Alt', 'Kanka interactive map with layers and permission-controlled pins')"
         asset
         >
@@ -85,15 +91,7 @@
     <PricingFaq :faqs="faqs" />
   </Section>
 
-  <Section>
-    <p>
-      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_legendkeeper')">
-          {{ $t('comparisonLegendKeeper.ctaLink', 'Start your free campaign in Kanka') }}
-      </a>
-    </p>
-  </Section>
-
-  <Section>
+  <Section tinted>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
       <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
@@ -110,6 +108,13 @@
       </NuxtLink>
     </div>
   </Section>
+
+  <RegistrationBanner id="register">
+    <h2>{{ $t('index.register.title') }}</h2>
+    <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_legendkeeper')">
+      {{ $t('comparisonLegendKeeper.ctaLink', 'Start your free campaign in Kanka') }}
+    </a>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

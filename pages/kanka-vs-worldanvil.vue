@@ -21,6 +21,8 @@
 
     <Preview
         url="images/screenshots/thaelia-dashboard.png"
+        :width="2820"
+        :height="1674"
         :alt="$t('comparison.preview1Alt')"
         asset
         >
@@ -35,6 +37,8 @@
 
     <Preview
         url="images/screenshots/ratyn-web.png"
+        :width="3360"
+        :height="1876"
         :alt="$t('comparison.preview2Alt')"
         asset
         >
@@ -48,6 +52,8 @@
 
     <Preview
         url="images/screenshots/quest-brothers.png"
+        :width="3360"
+        :height="1876"
         :alt="$t('comparison.preview3Alt')"
         asset
         >
@@ -105,6 +111,8 @@
 
       <Preview
           url="images/screenshots/dashboard-nightprowler.png"
+          :width="3360"
+          :height="1876"
           :alt="$t('comparison.preview4Alt')"
           asset
           >
@@ -117,15 +125,7 @@
     <PricingFaq :faqs="comparisonFaqs" />
   </Section>
 
-  <Section>
-    <p>
-      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_worldanvil')">
-          {{ $t('comparison.ctaLink') }}
-      </a>
-    </p>
-  </Section>
-
-  <Section>
+  <Section tinted>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
       <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link underline underline-offset-4">
@@ -142,6 +142,13 @@
       </NuxtLink>
     </div>
   </Section>
+
+  <RegistrationBanner id="register">
+    <h2>{{ $t('index.register.title') }}</h2>
+    <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_worldanvil')">
+      {{ $t('comparison.ctaLink') }}
+    </a>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

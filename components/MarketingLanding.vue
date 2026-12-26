@@ -21,7 +21,7 @@
     />
   </Section>
 
-  <Section id="features">
+  <Section id="features" tinted>
     <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4 text-dark mb-4">
       <Feature
         v-for="(item, idx) in tailored.features"
@@ -73,7 +73,7 @@
     </div>
   </Section>
 
-  <Section id="trust">
+  <Section id="trust" tinted>
     <h2 class="text-purple">{{ $t('index.trust.title') }}</h2>
     <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4 text-dark mb-4">
       <Feature
@@ -109,7 +109,7 @@
     <PricingOverview :currency="country" :period="yearly" :source="`${slug}_pricing`" />
   </Section>
 
-  <Section id="team">
+  <Section id="team" tinted>
     <h2 class="text-purple">{{ $t('index.team.title') }}</h2>
     <div class="flex items-center gap-12 justify-center">
       <LazyNuxtImg src="/images/members/jay.png" class="rounded-full w-40 h-40" alt="Jay" />
@@ -154,29 +154,25 @@
         />
       </div>
     </div>
-    <div class="text-center">
+    <div class="flex flex-wrap items-center justify-center gap-4">
       <NuxtLink :to="localePath('/campaigns')" class="block-btn btn">{{ $t('index.featured.cta') }}</NuxtLink>
-    </div>
-  </Section>
-
-  <Section id="register">
-    <h2 class="text-purple">{{ $t('index.register.title') }}</h2>
-    <p>
       <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_bottom`)">
         {{ $t('index.register.cta') }}
       </a>
-    </p>
+    </div>
   </Section>
 
-  <Section id="faq">
+  <Section id="faq" tinted>
     <h2 class="text-purple">{{ $t('index.faq.title') }}</h2>
     <PricingFaq :faqs="faq?.items ?? []" />
-    <p>
-      <a :href="faqRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_faq`)">
-        {{ $t('index.register.cta') }}
-      </a>
-    </p>
   </Section>
+
+  <RegistrationBanner id="register">
+    <h2>{{ $t('index.register.title') }}</h2>
+    <a :href="faqRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_faq`)">
+      {{ $t('index.register.cta') }}
+    </a>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">
@@ -202,8 +198,8 @@ const tailored = computed(() => {
       pitchBody: t('marketing.campaignManager.pitchBody', 'Keep NPCs, quests, session journals, and private GM secrets connected in one clean dashboard. Reveal lore to players as they discover it—and find any plot thread in seconds mid-session.'),
       previewUrl: 'images/screenshots/thaelia-dashboard.png',
       previewAlt: t('marketing.campaignManager.previewAlt', 'Kanka campaign manager dashboard organizing NPCs, quests, and session prep'),
-      previewWidth: undefined,
-      previewHeight: undefined,
+      previewWidth: 2820,
+      previewHeight: 1674,
       features: [
         {
           icon: 'fa-regular fa-eye-slash',
@@ -235,8 +231,8 @@ const tailored = computed(() => {
       pitchBody: t('marketing.ttrpgTools.pitchBody', 'Stop duct-taping note apps and fragile plugins together. Kanka gives you interactive maps, custom fantasy calendars, era timelines, inventories, abilities, and free CSV/Markdown import in one unified workspace.'),
       previewUrl: 'images/screenshots/maps.png',
       previewAlt: t('marketing.ttrpgTools.previewAlt', 'Kanka interactive TTRPG map with custom pins and layers'),
-      previewWidth: undefined,
-      previewHeight: undefined,
+      previewWidth: 1341,
+      previewHeight: 840,
       features: [
         {
           icon: 'fa-regular fa-map',

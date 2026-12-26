@@ -19,6 +19,11 @@
     "language": "Changer de langue",
     "mcp": "Serveur MCP"
   },
+  "preview": {
+    "zoom": "Agrandir l’image",
+    "close": "Fermer l’image",
+    "copyLink": "Copier le lien vers la question"
+  },
   "footer": {
     "tagline1": "Fait avec ❤️ à Genève, en Suisse.",
     "tagline2": "Merci à toutes les personnes qui soutiennent Kanka.",
@@ -569,60 +574,56 @@
   },
   "premiumPage": {
     "title": "Campagnes premium",
-    "lead": "Personnalise ta campagne et donne à tout ton groupe plus de place pour les images et les fichiers. Une campagne premium s’affiche sans publicité pour tous ses membres.",
+    "lead": "Personnalise ta campagne, ajoute des cartes plus détaillées et joue sans publicité.",
     "startingAt": "À partir de {currency}",
     "perMonth": "par mois",
-    "card1Title": "Ce que le premium change pour ta campagne",
-    "card1Body": "Quand tu passes une campagne en premium, tout le groupe en profite.",
     "tableTitle": "Comparer une campagne standard et une campagne premium",
     "tableBody": "Chaque abonnement permet de passer au moins une campagne en premium. Quand ta campagne se termine, tu peux transférer ses avantages à une autre. Les données liées au premium sont conservées et restent masquées jusqu’à ce que tu réactives le premium sur la campagne.",
     "ctaTitle": "Passer ta campagne en premium",
     "ctaBody": "Choisis un abonnement, puis active le premium sur les campagnes de ton choix.",
     "ctaButton": "Voir les abonnements",
-    "cards": {
-      "c1": {
-        "title": "L’apparence de ta campagne",
-        "body": "Réorganise le menu pour retrouver ce que tu utilises le plus. Adapte le style avec ton propre CSS ou installe un thème de la <a href=\"https://plugins.kanka.io\" class=\"link-light\">bibliothèque de plugins</a>."
+    "perks": {
+      "title": "Ce que le premium change pour ta campagne",
+      "lead": "Quand tu passes une campagne en premium, tout ton groupe en profite.",
+      "compare": "Comparer toutes les fonctionnalités",
+      "entries": {
+        "title": "Fiches de personnages",
+        "body": "Ajoute une bannière, une infobulle et plus de fichiers. Avec un alias, ton groupe peut retrouver et mentionner un personnage par son surnom.",
+        "alt": "La fiche de Ratyn Caine avec son portrait et une bannière illustrée"
       },
-      "c2": {
-        "title": "Des entrées plus faciles à retrouver",
-        "body": "Ajoute des surnoms à un personnage pour le retrouver dans la recherche et les mentions. Tu peux aussi personnaliser les images d’en-tête et les infobulles, et joindre davantage de fichiers à chaque entrée."
+      "maps": {
+        "title": "Cartes et chronologies",
+        "body": "Distingue une ruine d’une capitale ou d’un champ de bataille grâce aux couleurs et aux icônes de {fontAwesome} et de {rpgAwesome}.",
+        "alt": "Une carte avec des marqueurs distincts pour les villes et les lieux remarquables"
       },
-      "c3": {
-        "title": "Récupération des entrées",
-        "body": "Si tu effaces une entrée par erreur, tu as 30 jours pour la récupérer."
+      "relations": {
+        "title": "Réseau de relations",
+        "body": "Pars d’un personnage et suis les liens qui le relient à ses alliés, à ses adversaires et aux différentes factions. Qui fait le lien entre deux groupes?",
+        "alt": "Les portraits des personnages liés à Ratyn Caine dans le réseau de relations"
       },
-      "c4": {
-        "title": "De la place pour tout ton groupe",
-        "body": "Invite autant de membres que tu veux. Tu peux aussi créer autant de rôles et de favoris que nécessaire."
+      "members": {
+        "title": "Membres, rôles et favoris illimités",
+        "body": "Invite tout ton groupe et choisis ce que chaque membre peut consulter. La campagne s’affiche sans publicité pour tout le monde."
       },
-      "c5": {
-        "title": "Images par défaut",
-        "body": "Choisis une image par défaut pour chaque catégorie. Elle s’affiche sur les entrées auxquelles tu n’as pas encore ajouté d’illustration."
+      "gallery": {
+        "title": "Dès 3 Gio de stockage et de plus gros fichiers",
+        "body": "Chaque membre peut ajouter de plus gros fichiers. Garde tes cartes et tes portraits en haute résolution dans la galerie pour les réutiliser dans plusieurs entrées."
       },
-      "c6": {
-        "title": "Fichiers plus volumineux",
-        "body": "Les membres peuvent ajouter des fichiers plus volumineux, par exemple des illustrations en haute résolution. La campagne s’affiche sans publicité pour tout le groupe."
+      "history": {
+        "title": "30 jours d’historique et de récupération",
+        "body": "Tu as jusqu’à 30 jours pour retrouver qui a modifié le passé d’un personnage ou récupérer une entrée effacée par erreur."
       },
-      "c7": {
-        "title": "Des repères sur tes cartes et chronologies",
-        "body": "Distingue une ville d’une ruine ou un couronnement d’une bataille avec des couleurs et des icônes. Tu peux choisir parmi des milliers d’icônes de <a href=\"https://fontawesome.com/search\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">Font Awesome</a> et de <a href=\"https://nagoshiashumari.github.io/Rpg-Awesome/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">RPG Awesome</a>."
+      "themes": {
+        "title": "Thèmes et menu personnalisés",
+        "body": "Réorganise le menu, adapte le style avec ton propre CSS ou installe un thème de la {library}."
       },
-      "c8": {
-        "title": "Les relations en un coup d’œil",
-        "body": "Pars d’un personnage ou d’un lieu et remonte le fil de ses relations dans une vue en réseau."
+      "defaults": {
+        "title": "Images par défaut par catégorie",
+        "body": "Choisis une image par catégorie pour distinguer un lieu d’un personnage avant même de lui ajouter une illustration."
       },
-      "c9": {
-        "title": "Galerie de campagne",
-        "body": "Ajoute tes images à la galerie pour les retrouver et les réutiliser dans plusieurs entrées de ta campagne."
-      },
-      "c10": {
-        "title": "Succès",
+      "achievements": {
+        "title": "Succès de ta campagne",
         "body": "Retrouve les étapes franchies par ton groupe, comme le nombre de lieux créés ou de marqueurs posés sur une carte."
-      },
-      "c11": {
-        "title": "Historique des modifications",
-        "body": "Tu as changé la famille d’un personnage et oublié l’ancienne? L’historique des entrées conserve les modifications des 30 derniers jours."
       }
     }
   },
@@ -1016,7 +1017,7 @@
     "machineReadableBody": "Le fichier llms.txt répertorie les pages publiques de Kanka et la documentation de l’API.",
     "llmsLink": "Lire llms.txt",
     "baseUrlTitle": "URL de base de l'API",
-    "mcpTitle": "Serveur MCP officiel (lecture, création, édition et suppression)",
+    "mcpTitle": "Serveur MCP officiel",
     "mcpBody": "Connecte Claude, ChatGPT, Cursor ou tes agents IA directement à tes campagnes Kanka via le Model Context Protocol. Inclus avec Wyvern et Elemental.",
     "mcpLearnMore": "Découvrir le serveur MCP Kanka",
     "mcpAppLink": "Guide de configuration"

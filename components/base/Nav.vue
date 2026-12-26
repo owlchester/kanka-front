@@ -37,78 +37,66 @@
             <NuxtLink :to="localePath('/about')" class="link text-nav whitespace-nowrap" @click="closeSidebar()">
                 {{ $t('nav.about') }}
             </NuxtLink>
-            <div class="relative group">
-                <button type="button" class="link text-nav whitespace-nowrap flex items-center gap-1.5 py-2">
-                    {{ $t('nav.resources', 'Resources') }}
-                    <i class="fa-regular fa-chevron-down text-xs"></i>
-                </button>
-                <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full w-64 rounded-xl bg-white shadow-lg border border-light/40 p-3 z-50">
-                    <div class="flex flex-col gap-1.5 text-sm">
-                        <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('comparisonCommon.vsWorldAnvil', 'Kanka vs World Anvil') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/kanka-vs-notion')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
-                        </NuxtLink>
-                        <hr class="my-1 border-light/40" />
-                        <NuxtLink :to="localePath('/mcp')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('nav.mcp', 'MCP Server') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/learn')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('footer.resources.learn') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/worldbuilding-guides')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('footer.resources.guidesTitle') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/use-cases')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('nav.useCases', 'Use Cases') }}
-                        </NuxtLink>
-                        <NuxtLink :to="localePath('/kb')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('footer.resources.kb') }}
-                        </NuxtLink>
-                        <a href="https://blog.kanka.io" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
-                            {{ $t('footer.resources.blog') }}
-                        </a>
-                    </div>
-                </div>
-            </div>
+            <BaseNavDropdown button-class="text-nav gap-1.5" panel-class="left-0 w-64 p-3 gap-1.5">
+                <template #trigger>{{ $t('nav.resources', 'Resources') }}</template>
+                <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('comparisonCommon.vsWorldAnvil', 'Kanka vs World Anvil') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/kanka-vs-notion')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
+                </NuxtLink>
+                <hr class="my-1 border-light/40" />
+                <NuxtLink :to="localePath('/mcp')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('nav.mcp', 'MCP Server') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/learn')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('footer.resources.learn') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/worldbuilding-guides')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('footer.resources.guidesTitle') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/use-cases')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('nav.useCases', 'Use Cases') }}
+                </NuxtLink>
+                <NuxtLink :to="localePath('/kb')" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('footer.resources.kb') }}
+                </NuxtLink>
+                <a href="https://blog.kanka.io" class="link px-3 py-1.5 rounded hover:bg-purple/5">
+                    {{ $t('footer.resources.blog') }}
+                </a>
+            </BaseNavDropdown>
         </div>
 
         <div class="gap-2.5 items-center hidden min-[1200px]:flex shrink-0">
-            <div class="relative group mr-1">
-                <button
-                    type="button"
-                    class="link text-sm font-medium uppercase whitespace-nowrap flex items-center gap-1 px-2 py-2"
-                    :aria-label="$t('nav.language', 'Change language')"
-                >
+            <BaseNavDropdown
+                class="mr-1"
+                button-class="text-sm font-medium uppercase gap-1 px-2"
+                panel-class="right-0 w-44 p-2 gap-1"
+                :label="$t('nav.language', 'Change language')"
+            >
+                <template #trigger>
                     <i class="fa-solid fa-globe text-base" aria-hidden="true"></i>
                     <span>{{ locale }}</span>
-                    <i class="fa-regular fa-chevron-down text-xs" aria-hidden="true"></i>
-                </button>
-                <div class="hidden group-hover:block group-focus-within:block absolute right-0 top-full w-44 rounded-xl bg-white shadow-lg border border-light/40 p-2 z-50">
-                    <div class="flex flex-col gap-1 text-sm">
-                        <NuxtLink
-                            v-for="loc in localeObjects"
-                            :key="loc.code"
-                            :to="localeSwitchTarget(loc.code)"
-                            class="link px-3 py-1.5 rounded hover:bg-purple/5 flex items-center justify-between"
-                            :class="loc.code === locale ? 'font-bold text-purple bg-purple/5' : ''"
-                            @click="closeSidebar()"
-                        >
-                            <span>{{ loc.name }}</span>
-                        </NuxtLink>
-                    </div>
-                </div>
-            </div>
+                </template>
+                <NuxtLink
+                    v-for="loc in localeObjects"
+                    :key="loc.code"
+                    :to="localeSwitchTarget(loc.code)"
+                    class="link px-3 py-1.5 rounded hover:bg-purple/5 flex items-center justify-between"
+                    :class="loc.code === locale ? 'font-bold text-purple bg-purple/5' : ''"
+                >
+                    <span>{{ loc.name }}</span>
+                </NuxtLink>
+            </BaseNavDropdown>
             <a
                 :href="`${runtimeConfig.app}/login`"
                 rel="nofollow"
@@ -126,7 +114,7 @@
         <a
             :href="navMobileRegisterUrl"
             rel="nofollow"
-            class="btn-register ml-auto hidden sm:block min-[1200px]:hidden"
+            class="btn-register mobile-register ml-auto min-[1200px]:hidden"
             @click="trackRegisterClick('nav_mobile')"
         >{{ $t('nav.register') }}</a>
         <button

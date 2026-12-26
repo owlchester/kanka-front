@@ -1,26 +1,14 @@
+<script setup lang="ts">
+defineProps<{ id?: string, css?: string, align?: string, tinted?: boolean }>()
+</script>
+
 <template>
-  <section v-bind:class="sectionCss()" v-bind:id="id">
-    <slot />
+  <section :id="id" :class="{ 'bg-indigo-50/60': tinted }">
+    <div
+      class="mx-auto flex max-w-7xl flex-col gap-10 px-5 py-12 text-dark lg:py-16"
+      :class="[align === 'left' ? 'text-left' : 'text-center', css]"
+    >
+      <slot />
+    </div>
   </section>
 </template>
-
-<script>
-export default {
-  props: {
-    id: String,
-    css: String,
-    align: String,
-  },
-  methods: {
-    sectionCss() {
-      let base = 'lg:max-w-7xl mx-auto flex flex-col gap-10 lg:gap-10 py-10 lg:py-12 px-4 xl:px-0 text-dark ';
-      if (this.align === 'left') {
-        base += 'text-left ';
-      } else {
-        base += 'text-center ';
-      }
-      return base + (this.css ?? '');
-    }
-  }
-}
-</script>

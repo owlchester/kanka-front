@@ -26,6 +26,8 @@
 
     <Preview
         url="images/screenshots/thaelia-dashboard.png"
+        :width="2820"
+        :height="1674"
         :alt="$t('freeWorldbuilding.previewAlt', 'Kanka worldbuilding dashboard showing characters, locations, and maps')"
         asset
         >
@@ -87,15 +89,7 @@
     <PricingFaq :faqs="faqs" />
   </Section>
 
-  <Section>
-    <p>
-      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('free_worldbuilding_websites')">
-          {{ $t('freeWorldbuilding.ctaLink', 'Start building your world free in Kanka') }}
-      </a>
-    </p>
-  </Section>
-
-  <Section>
+  <Section tinted>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
       <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
@@ -115,6 +109,13 @@
       </NuxtLink>
     </div>
   </Section>
+
+  <RegistrationBanner id="register">
+    <h2>{{ $t('index.register.title') }}</h2>
+    <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('free_worldbuilding_websites')">
+      {{ $t('freeWorldbuilding.ctaLink', 'Start building your world free in Kanka') }}
+    </a>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

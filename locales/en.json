@@ -19,6 +19,11 @@
     "language": "Change language",
     "mcp": "MCP Server"
   },
+  "preview": {
+    "zoom": "Enlarge image",
+    "close": "Close image",
+    "copyLink": "Copy link to question"
+  },
   "footer": {
     "tagline1": "Made with ❤️ in Geneva, Switzerland",
     "tagline2": "Only possible thanks to our subscribers.",
@@ -533,60 +538,56 @@
   },
   "premiumPage": {
     "title": "Premium campaigns",
-    "lead": "Unlock advanced features for your Kanka campaigns for a small monthly fee. Customise the look and feel of a campaign, make the campaign ad-free, enjoy larger file uploads for all campaign members, and much more.",
+    "lead": "Give your campaign its own look, upload larger maps and play without ads.",
     "startingAt": "Starting at {currency}",
     "perMonth": "per month",
-    "card1Title": "Everything you love about Kanka, with the limits lifted",
-    "card1Body": "When a campaign goes premium, the following improvements gets unlocked for all members of the campaign.",
-    "tableTitle": "Everything we just said, but in a table",
+    "tableTitle": "Standard and premium campaigns compared",
     "tableBody": "All of our subscriptions allow you to unlock premium features for at least one campaign. Doing so unlocks the following benefits for a campaign. A campaign can be downgraded and upgraded at any time. For example if a campaign is over, you can downgrade it and upgrade another campaign instead. Downgrading a campaign doesn't delete any data related to premium features, but simply hides them until the campaign is upgraded again.",
     "ctaTitle": "Ok, take my money",
     "ctaBody": "Convinced and ready to go premium with your campaigns? Subscribe to Kanka to unlock premium campaigns!",
     "ctaButton": "Take me to the subscription page",
-    "cards": {
-      "c1": {
-        "title": "Look & feel",
-        "body": "Customise the campaign's sidebar, change the campaign's design via custom CSS, and install amazing and beautiful plugins from the <a href=\"https://plugins.kanka.io\" class=\"link-light\">Plugins library</a>."
+    "perks": {
+      "title": "What changes with Premium?",
+      "lead": "Upgrade one campaign and everyone in it gets these perks.",
+      "compare": "Compare all features",
+      "entries": {
+        "title": "Character pages",
+        "body": "Add a banner, a custom tooltip and more attachments. Give characters aliases so players can find and mention them by nickname.",
+        "alt": "Ratyn Caine’s character page with a portrait and an illustrated banner"
       },
-      "c2": {
-        "title": "Better entries",
-        "body": "Set header images for entries, write custom tooltips, give them aliases for search and mentions, and upload more assets on each entry."
+      "maps": {
+        "title": "Maps and timelines",
+        "body": "Mark a ruined keep, a capital or a battle with distinct colours and icons from {fontAwesome} and {rpgAwesome}.",
+        "alt": "A world map with different markers for cities and landmarks"
       },
-      "c3": {
-        "title": "Peace of mind",
-        "body": "Deleted an entry and changed your mind? No problem! Recover deleted entries for up to 30 days."
-      },
-      "c4": {
-        "title": "Unlimited",
-        "body": "Get rid of limits to the number of members, roles, and bookmarks in the campaign."
-      },
-      "c5": {
-        "title": "Better defaults",
-        "body": "Tired and confused by boring grey circles for entries with no image? Set default custom images for each entry type instead."
-      },
-      "c6": {
-        "title": "One for the gang",
-        "body": "All members of the campaign get to enjoy it ad free, and also get access to larger file uploads."
-      },
-      "c7": {
-        "title": "Icons for maps and timelines",
-        "body": "Make maps and timelines pop with access to custom colours and thousands of icons through <a href=\"https://fontawesome.com/search\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">FontAwesome</a> and <a href=\"https://nagoshiashumari.github.io/Rpg-Awesome/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">RPGAwesome</a>."
-      },
-      "c8": {
+      "relations": {
         "title": "Web of connections",
-        "body": "Visually explore the web of relations and connections of a world's content."
+        "body": "Start with one character and follow their ties to allies, rivals and factions. See who connects two groups at a glance.",
+        "alt": "A network of portraits showing Ratyn Caine’s connections"
       },
-      "c9": {
-        "title": "Storage",
-        "body": "Massive storage space to hold all the images of your world."
+      "members": {
+        "title": "Unlimited members, roles and bookmarks",
+        "body": "Invite your whole group and give each player the access they need. Everyone in the campaign can play without ads."
       },
-      "c10": {
-        "title": "Achievements",
-        "body": "Need an extra nudge to create content for your world? The campaign achievements system might trick you into being productive!"
+      "gallery": {
+        "title": "Larger uploads and at least 3 GiB of storage",
+        "body": "Every member can upload larger files. Keep high-resolution maps and portraits in the campaign gallery and reuse them across entries."
       },
-      "c11": {
-        "title": "Eyes everywhere",
-        "body": "Full logs of changes made to entries available for up to 30 days. Changed a character's family but forgot the old one? This feature will remember for you."
+      "history": {
+        "title": "30 days of history and recovery",
+        "body": "Check who changed a character’s backstory or recover a deleted entry. You have up to 30 days to do either."
+      },
+      "themes": {
+        "title": "Custom themes and sidebar",
+        "body": "Rearrange your sidebar, write your own CSS or install a ready-made theme from the {library}."
+      },
+      "defaults": {
+        "title": "Default images by category",
+        "body": "Choose a different image for each category so players can tell a location from a character even before you add artwork."
+      },
+      "achievements": {
+        "title": "Campaign achievements",
+        "body": "Track milestones as your group creates locations, places map markers and builds out the world."
       }
     }
   },
@@ -980,7 +981,7 @@
     "machineReadableBody": "Use llms.txt as a concise index of Kanka's public resources and developer documentation.",
     "llmsLink": "Read llms.txt",
     "baseUrlTitle": "API base URL",
-    "mcpTitle": "Official MCP Server (Read, Create, Edit & Delete)",
+    "mcpTitle": "Official MCP Server",
     "mcpBody": "Connect Claude, ChatGPT, Cursor, or custom AI agents directly to your Kanka campaigns through the Model Context Protocol. Included with Wyvern and Elemental subscriptions.",
     "mcpLearnMore": "Explore Kanka MCP Server",
     "mcpAppLink": "Setup guide"

@@ -55,7 +55,7 @@
     </div>
   </Section>
 
-  <Section id="how-it-works">
+  <Section id="how-it-works" tinted>
     <div class="mx-auto lg:max-w-4xl flex flex-col gap-4">
       <h2 class="text-purple">{{ $t('mcpPage.howTitle', 'Connect in minutes') }}</h2>
       <p>{{ $t('mcpPage.howLead', 'Point your MCP client to Kanka’s remote MCP server and sign in with OAuth. No API tokens to copy and no separate MCP settings to configure.') }}</p>
@@ -112,13 +112,13 @@
     </div>
   </Section>
 
-  <Section id="faq">
+  <Section id="faq" tinted>
     <h2 class="text-purple">{{ $t('mcpPage.faqTitle', 'Frequently asked questions') }}</h2>
     <PricingFaq :faqs="faqs" />
   </Section>
 
-  <Section id="cta">
-    <h2 class="text-purple">{{ $t('mcpPage.ctaTitle', 'Ready to connect your world to MCP?') }}</h2>
+  <RegistrationBanner id="cta">
+    <h2>{{ $t('mcpPage.ctaTitle', 'Ready to connect your world to MCP?') }}</h2>
     <p class="lg:max-w-xl lg:mx-auto">{{ $t('mcpPage.ctaBody', 'Start free on Kobold, or choose Wyvern to unlock the MCP server, 3 premium campaigns, and 50 MiB uploads.') }}</p>
     <div class="flex flex-wrap items-center justify-center gap-4">
       <a
@@ -133,7 +133,7 @@
         {{ $t('mcpPage.seePricing', 'View all plans & pricing') }}
       </NuxtLink>
     </div>
-  </Section>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

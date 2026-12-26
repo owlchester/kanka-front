@@ -36,6 +36,8 @@
 
     <Preview
         url="images/screenshots/thaelia-dashboard.png"
+        :width="2820"
+        :height="1674"
         :alt="$t('vttCompanion.preview1Alt', 'Kanka campaign dashboard organizing NPCs, locations, and session prep alongside a VTT')"
         asset
     >
@@ -53,6 +55,8 @@
 
     <Preview
         url="images/screenshots/article-visibility.png"
+        :width="502"
+        :height="431"
         :alt="$t('vttCompanion.preview2Alt', 'Kanka granular permissions keeping GM secrets safe from players')"
         asset
     >
@@ -73,15 +77,7 @@
     <PricingFaq :faqs="faqs" />
   </Section>
 
-  <Section>
-    <p>
-      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vtt_companion')">
-        {{ $t('vttCompanion.ctaLink', 'Create your free VTT companion world') }}
-      </a>
-    </p>
-  </Section>
-
-  <Section>
+  <Section tinted>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
       <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
@@ -98,6 +94,13 @@
       </NuxtLink>
     </div>
   </Section>
+
+  <RegistrationBanner id="register">
+    <h2>{{ $t('index.register.title') }}</h2>
+    <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vtt_companion')">
+      {{ $t('vttCompanion.ctaLink', 'Create your free VTT companion world') }}
+    </a>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

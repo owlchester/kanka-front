@@ -14,7 +14,6 @@
             :key="faq.slug"
             :id="faq.slug"
             :q="faq.question"
-            :open="isOpen(faq.slug)"
         >
           <div v-html="faq.html" class="flex flex-col gap-3 kb-answer"></div>
         </FaqQA>
@@ -23,19 +22,19 @@
   </div>
 
   <Section>
-    <div class="max-w-2xl mx-auto flex flex-col gap-6">
+    <div class="mx-auto flex w-full max-w-3xl flex-col gap-6">
 
       <h2 class="text-purple">{{ $t('kb.notFoundTitle') }}</h2>
-      <div class="flex gap-5 justify-center items-center align-center">
-        <a href="https://kanka.io/go/discord" class="btn-round">
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="https://kanka.io/go/discord" class="btn-round rounded-full">
           <i class="fa-brands fa-discord" aria-hidden="true"></i>
           {{ $t('kb.joinDiscord') }}
         </a>
-        <a href="//docs.kanka.io" class="btn-round">
+        <a href="//docs.kanka.io" class="btn-round rounded-full">
           <i class="fa-solid fa-books" aria-hidden="true"></i>
           {{ $t('kb.checkDocs') }}
         </a>
-        <a href="mailto:hello@kanka.io" class="btn-round">
+        <a href="mailto:hello@kanka.io" class="btn-round rounded-full">
           <i class="fa-solid fa-at" aria-hidden="true"></i>
           {{ $t('kb.sendEmail') }}
         </a>
@@ -58,7 +57,6 @@ import { marked } from 'marked'
 const title = 'Kanka Help Center - FAQ & Worldbuilding Guides'
 const lead = 'Quick answers to common questions about campaigns, permissions, maps, calendars, pricing, and more.'
 
-const route = useRoute()
 
 const { kbFaqCollection } = useLocaleData()
 const { locale } = useI18n()
@@ -119,7 +117,4 @@ useHead({
   }],
 })
 
-function isOpen(slug: string) {
-  return slug === route.hash.substring(1)
-}
 </script>

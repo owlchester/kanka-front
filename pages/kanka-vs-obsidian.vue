@@ -19,6 +19,8 @@
 
     <Preview
         url="images/screenshots/mentions.png"
+        :width="802"
+        :height="324"
         :alt="$t('comparisonObsidian.preview1Alt', 'Kanka mentions linking characters, locations, and lore automatically')"
         asset
         >
@@ -31,6 +33,8 @@
 
     <Preview
         url="images/screenshots/article-visibility.png"
+        :width="502"
+        :height="431"
         :alt="$t('comparisonObsidian.preview2Alt', 'Kanka granular permissions and visibility controls for players')"
         asset
         >
@@ -42,6 +46,8 @@
 
     <Preview
         url="images/screenshots/maps.png"
+        :width="1341"
+        :height="840"
         :alt="$t('comparisonObsidian.preview3Alt', 'Kanka interactive map with custom pins and layers')"
         asset
         >
@@ -50,6 +56,8 @@
 
     <Preview
         url="images/screenshots/calendars.png"
+        :width="1341"
+        :height="840"
         :alt="$t('comparisonObsidian.preview4Alt', 'Kanka custom worldbuilding calendar with moons and events')"
         asset
         >
@@ -94,15 +102,7 @@
     <PricingFaq :faqs="faqs" />
   </Section>
 
-  <Section>
-    <p>
-      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_obsidian')">
-          {{ $t('comparisonObsidian.ctaLink', 'Start building your world for free') }}
-      </a>
-    </p>
-  </Section>
-
-  <Section>
+  <Section tinted>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
       <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
@@ -119,6 +119,13 @@
       </NuxtLink>
     </div>
   </Section>
+
+  <RegistrationBanner id="register">
+    <h2>{{ $t('index.register.title') }}</h2>
+    <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_obsidian')">
+      {{ $t('comparisonObsidian.ctaLink', 'Start building your world for free') }}
+    </a>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

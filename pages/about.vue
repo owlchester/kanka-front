@@ -20,7 +20,7 @@
   </Section>
 
 
-  <Section>
+  <Section tinted>
 
     <p>{{ $t('about.communityBody') }}</p>
 
@@ -44,7 +44,7 @@
     <AboutHistory />
   </Section>
 
-  <Section>
+  <Section tinted>
     <h2 class="text-purple">{{ $t('about.translationsTitle') }}</h2>
 
     <p class="max-w-lg mx-auto">{{ $t('about.translationsBody') }}</p>
@@ -61,9 +61,7 @@
     </div>
   </Section>
 
-
-
-
+  <RegistrationBanner id="register" source="about_bottom" />
 </template>
 
 <script setup lang="ts">

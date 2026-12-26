@@ -13,6 +13,8 @@
       <p class="text-light">{{ $t('roadmap.devLogsBody') }}</p>
     </div>
   </Section>
+
+  <RegistrationBanner id="register" source="roadmap_bottom" />
 </template>
 
 <script setup lang="ts">

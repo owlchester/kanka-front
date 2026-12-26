@@ -19,6 +19,11 @@
     "language": "Sprache ändern",
     "mcp": "MCP-Server"
   },
+  "preview": {
+    "zoom": "Bild vergrössern",
+    "close": "Bild schliessen",
+    "copyLink": "Link zur Frage kopieren"
+  },
   "footer": {
     "tagline1": "Mit ❤️ aus Genf.",
     "tagline2": "Danke an alle, die Kanka unterstützen.",
@@ -569,60 +574,56 @@
   },
   "premiumPage": {
     "title": "Premium-Kampagnen",
-    "lead": "Deine Gruppe braucht mehr Platz für Karten und Bilder? Mit Premium kann jedes Mitglied grössere Dateien hochladen und die Kampagne ohne Werbung nutzen. Ausserdem kannst du ihr Aussehen selbst gestalten.",
+    "lead": "Gestalte deine Kampagne nach deinem Geschmack, lade grössere Karten hoch und spiele ohne Werbung.",
     "startingAt": "Ab {currency}",
     "perMonth": "pro Monat",
-    "card1Title": "Was deine Gruppe mit Premium bekommt",
-    "card1Body": "Aktivierst du Premium für eine Kampagne, gelten diese Vorteile für alle Mitglieder.",
     "tableTitle": "Standard und Premium im Vergleich",
     "tableBody": "Mit jedem Abo kannst du Premium für mindestens eine Kampagne aktivieren. Du kannst Premium jederzeit auf eine andere Kampagne übertragen. Die Daten zu den Premium-Funktionen bleiben gespeichert. Sobald du Premium für die ursprüngliche Kampagne wieder aktivierst, sind sie dort erneut verfügbar.",
     "ctaTitle": "Premium für deine Kampagne aktivieren",
     "ctaBody": "Wähle ein Abo und entscheide, welche Kampagnen du damit auf Premium umstellst.",
     "ctaButton": "Abos ansehen",
-    "cards": {
-      "c1": {
-        "title": "Deine Kampagne gestalten",
-        "body": "Ordne die Seitenleiste so an, dass du häufig genutzte Einträge schnell findest. Passe das Design mit eigenem CSS an oder installiere eines aus der <a href=\"https://plugins.kanka.io\" class=\"link-light\">Plugin-Bibliothek</a>."
+    "perks": {
+      "title": "Was bringt Premium deiner Gruppe?",
+      "lead": "Wenn du eine Kampagne auf Premium umstellst, profitiert die ganze Gruppe.",
+      "compare": "Alle Funktionen vergleichen",
+      "entries": {
+        "title": "Charakterseiten",
+        "body": "Ergänze Titelbilder, Kurzinfos und mehr Anhänge. Mit einem Alias findet und erwähnt deine Gruppe einen Charakter auch unter seinem Spitznamen.",
+        "alt": "Ratyn Caines Charakterseite mit Porträt und illustriertem Titelbild"
       },
-      "c2": {
-        "title": "Einträge leichter wiederfinden",
-        "body": "Gib einem Charakter einen Alias, damit deine Gruppe ihn auch unter seinem Spitznamen findet und in Texten erwähnen kann. Du kannst Einträge ausserdem mit eigenen Kurzinfos, Kopfzeilenbildern und mehr Anhängen versehen."
+      "maps": {
+        "title": "Karten und Zeitstrahlen",
+        "body": "Kennzeichne Ruinen, Hauptstädte und Schlachten mit eigenen Farben und Symbolen aus {fontAwesome} und {rpgAwesome}.",
+        "alt": "Eine Weltkarte mit verschiedenen Markern für Städte und besondere Orte"
       },
-      "c3": {
-        "title": "Gelöschte Einträge wiederherstellen",
-        "body": "Hast du einen Eintrag aus Versehen gelöscht? Du kannst ihn innerhalb von 30 Tagen wiederherstellen."
+      "relations": {
+        "title": "Beziehungsnetz",
+        "body": "Folge den Verbindungen eines Charakters zu Verbündeten, Rivalen und Fraktionen. So siehst du sofort, wer zwei Gruppen verbindet.",
+        "alt": "Ein Netz aus Porträts zeigt Ratyn Caines Beziehungen"
       },
-      "c4": {
-        "title": "Platz für alle Mitspielenden",
-        "body": "Lade so viele Mitglieder ein, wie du brauchst. Auch bei Rollen und Lesezeichen gibt es keine Obergrenze."
+      "members": {
+        "title": "Unbegrenzt Mitglieder, Rollen und Lesezeichen",
+        "body": "Lade deine ganze Gruppe ein und lege fest, wer was sehen darf. Alle spielen ohne Werbung."
       },
-      "c5": {
-        "title": "Eigene Standardbilder",
-        "body": "Wähle für jede Kategorie ein Standardbild. Kanka zeigt es bei Einträgen an, denen du noch kein eigenes Bild gegeben hast."
+      "gallery": {
+        "title": "Grössere Dateien und mindestens 3 GiB Speicher",
+        "body": "Alle Mitglieder können grössere Dateien hochladen. In der Galerie bewahrst du hochauflösende Karten und Porträts auf und verwendest sie für mehrere Einträge."
       },
-      "c6": {
-        "title": "Grössere Dateien für die ganze Gruppe",
-        "body": "Jedes Mitglied kann grössere Dateien hochladen, etwa hochauflösende Bilder. Die Kampagne ist für alle Mitglieder werbefrei."
+      "history": {
+        "title": "30 Tage Verlauf und Wiederherstellung",
+        "body": "Du hast bis zu 30 Tage Zeit, um nachzusehen, wer die Vorgeschichte eines Charakters geändert hat, oder um einen gelöschten Eintrag wiederherzustellen."
       },
-      "c7": {
-        "title": "Symbole für Karten und Zeitstrahlen",
-        "body": "Unterscheide auf deiner Karte eine Stadt von einer Ruine oder auf dem Zeitstrahl eine Krönung von einer Schlacht. Dafür kannst du eigene Farben und Tausende Symbole aus <a href=\"https://fontawesome.com/search\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">Font Awesome</a> und <a href=\"https://nagoshiashumari.github.io/Rpg-Awesome/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">RPG Awesome</a> verwenden."
+      "themes": {
+        "title": "Eigene Designs und Seitenleiste",
+        "body": "Ordne die Seitenleiste neu an, gestalte deine Kampagne mit eigenem CSS oder installiere ein Design aus der {library}."
       },
-      "c8": {
-        "title": "Beziehungen auf einen Blick",
-        "body": "Öffne das Beziehungsnetz eines Charakters oder Ortes. Dort siehst du, welche Einträge damit verbunden sind."
+      "defaults": {
+        "title": "Standardbilder für jede Kategorie",
+        "body": "Wähle für jede Kategorie ein Bild. So erkennt deine Gruppe auch ohne eigene Illustration, ob ein Eintrag einen Ort oder einen Charakter beschreibt."
       },
-      "c9": {
-        "title": "Galerie für deine Kampagne",
-        "body": "Lade Bilder in die Galerie, damit du sie später wiederfindest und in mehreren Einträgen verwenden kannst."
-      },
-      "c10": {
+      "achievements": {
         "title": "Erfolge deiner Kampagne",
-        "body": "Sieh, was deine Gruppe schon angelegt hat, etwa wie viele Orte ihr erstellt oder wie viele Marker ihr auf euren Karten gesetzt habt."
-      },
-      "c11": {
-        "title": "Änderungsverlauf",
-        "body": "Hast du die Familie eines Charakters geändert und willst wissen, welcher er vorher angehörte? Im Verlauf kannst du Änderungen an Einträgen bis zu 30 Tage lang nachschlagen."
+        "body": "Sieh, was deine Gruppe schon angelegt hat, etwa wie viele Orte ihr erstellt oder wie viele Marker ihr auf Karten gesetzt habt."
       }
     }
   },
@@ -1016,7 +1017,7 @@
     "machineReadableBody": "Die Datei llms.txt listet öffentliche Kanka-Seiten und die Entwicklerdokumentation auf.",
     "llmsLink": "llms.txt lesen",
     "baseUrlTitle": "API-Basis-URL",
-    "mcpTitle": "Offizieller MCP-Server (Lesen, Erstellen, Bearbeiten & Löschen)",
+    "mcpTitle": "Offizieller MCP-Server",
     "mcpBody": "Verbinde Claude, ChatGPT, Cursor oder eigene KI-Agenten über das Model Context Protocol direkt mit deinen Kanka-Kampagnen. In Wyvern und Elemental enthalten.",
     "mcpLearnMore": "Kanka MCP-Server entdecken",
     "mcpAppLink": "Einrichtungsanleitung"

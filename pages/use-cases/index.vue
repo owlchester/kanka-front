@@ -36,7 +36,7 @@ useSeo({
         :title="$t('useCasesIndex.title')"
         :lead="$t('useCasesIndex.lead')" />
 
-    <Section>
+    <Section tinted>
         <div v-if="articles?.length" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
             <ArticleCard
                 v-for="article in articles"
@@ -50,12 +50,12 @@ useSeo({
         <p v-else>{{ $t('useCasesIndex.noResults') }}</p>
     </Section>
 
-    <Section id="register">
-        <h2 class="text-purple">{{ $t('index.register.title') }}</h2>
+    <RegistrationBanner id="register">
+        <h2>{{ $t('index.register.title') }}</h2>
         <p>
             <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('use_cases_index')">
                 {{ $t('index.register.cta') }}
             </a>
         </p>
-    </Section>
+    </RegistrationBanner>
 </template>

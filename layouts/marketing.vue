@@ -3,8 +3,8 @@
   <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-black">
     {{ $t('nav.skipToContent', 'Skip to content') }}
   </a>
-  <header role="banner">
-    <nav class="flex items-center justify-between gap-16 xl:gap-20 h-20 md:h-24 px-5 max-w-7xl mx-auto">
+  <BaseHeader>
+    <nav class="flex items-center justify-between gap-4 lg:gap-16 xl:gap-20 h-20 md:h-24 px-5 max-w-7xl mx-auto">
       <img
         src="https://th.kanka.io/d4ZF6X-TrBX2HwsAYM_fNo8W2PA=/103x103/smart/src/app/logos/logo.png"
         title="Kanka logo"
@@ -24,6 +24,12 @@
         <a :href="navRegisterUrl" rel="nofollow" class="btn-register transition-colors duration-200" @click="trackRegisterClick(`${pageSlug}_nav`)">{{ $t('nav.register') }}</a>
       </div>
 
+      <a
+        :href="navMobileRegisterUrl"
+        rel="nofollow"
+        class="btn-register mobile-register ml-auto lg:hidden"
+        @click="trackRegisterClick(`${pageSlug}_nav_mobile`)"
+      >{{ $t('nav.register') }}</a>
       <button type="button" class="h-11 w-11 lg:hidden" :aria-label="$t('nav.menu')" :aria-expanded="open" @click="toggle()">
         <i class="fa-regular fa-bars text-3xl text-purple cursor-pointer" v-if="!open"></i>
         <i class="fa-regular fa-times text-3xl text-purple cursor-pointer" v-else></i>
@@ -43,7 +49,7 @@
         </div>
       </div>
     </nav>
-  </header>
+  </BaseHeader>
   <main id="main-content">
     <slot />
   </main>

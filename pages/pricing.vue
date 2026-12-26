@@ -25,7 +25,7 @@
     </div>
   </Section>
 
-  <Section id="features">
+  <Section id="features" tinted>
     <div class="lg:max-w-xl lg:mx-auto flex flex-col gap-4">
       <h2 class="text-purple">{{ $t('pricing.paidFeatures.title') }}</h2>
       <p>{{ $t('pricing.paidFeatures.lead') }}</p>
@@ -43,11 +43,13 @@
     <PricingPremiumFeatures />
   </Section>
 
-  <Section id="faq">
+  <Section id="faq" tinted>
     <h2 class="text-purple">{{ $t('pricing.faqTitle') }}</h2>
 
     <PricingFaq :faqs="faq?.items ?? []" />
   </Section>
+
+  <RegistrationBanner id="register" source="pricing_bottom" />
 </template>
 
 <script setup lang="ts">

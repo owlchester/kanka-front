@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 280" preserveAspectRatio="none" fill="#fff">
+  <defs>
+    <path id="star" d="M0-6 1.3-1.3 6 0 1.3 1.3 0 6-1.3 1.3-6 0-1.3-1.3Z"/>
+    <path id="fir" d="M0-56 8-34 5-35 12-19 8-20 16-2 2-4 2 1-2 1-2-4-16-2-8-20-12-19-5-35-8-34Z"/>
+  </defs>
+  <g opacity=".75">
+    <use href="#star" x="113" y="65"/><use href="#star" x="315" y="152"/>
+    <use href="#star" x="1101" y="89"/><use href="#star" x="1412" y="54"/>
+    <circle cx="46" cy="103" r="2"/><circle cx="220" cy="43" r="1.6"/><circle cx="269" cy="122" r="2"/>
+    <circle cx="380" cy="81" r="1.5"/><circle cx="489" cy="196" r="2"/><circle cx="970" cy="200" r="1.5"/>
+    <circle cx="1212" cy="105" r="2"/><circle cx="1055" cy="147" r="1.6"/><circle cx="1346" cy="83" r="1.8"/>
+    <path d="M1290 53a29 29 0 1 0 33 38 32 32 0 0 1-33-38"/>
+  </g>
+  <path fill="#b0a6fa" opacity=".35" d="M0 147 39 122 91 166 180 81 247 161 272 150 365 218 400 202 530 280H0ZM1440 99 1334 186 1220 135 1188 171 1161 152 1055 234 1018 221 900 280H1440Z"/>
+  <path fill="#dedcff" opacity=".42" d="M111 147 180 81 230 141 190 111 185 127 170 111 144 137 150 122ZM1110 191 1161 152 1188 171 1220 135 1253 150 1222 145 1214 159 1209 154 1192 182 1161 168Z"/>
+  <path fill="#323985" d="M0 112 110 193 146 177 292 251 336 236 508 280H0ZM1440 140 1390 166 1361 154 1299 207 1256 192 1120 260 1097 248 977 280H1440Z"/>
+  <g fill="#192e6c">
+    <path d="M0 188Q185 253 402 280H0ZM1440 202Q1270 238 1190 280H1440Z"/>
+    <use href="#fir" transform="translate(17 203) scale(1.5)"/><use href="#fir" x="43" y="210"/>
+    <use href="#fir" transform="translate(75 218) scale(1.4)"/><use href="#fir" x="104" y="226"/>
+    <use href="#fir" transform="translate(124 229) scale(.65)"/><use href="#fir" x="168" y="242"/>
+    <use href="#fir" transform="translate(192 245) scale(.65)"/><use href="#fir" transform="translate(233 258) scale(.5)"/>
+    <use href="#fir" transform="translate(1306 244) scale(.7)"/><use href="#fir" x="1332" y="239"/>
+    <use href="#fir" transform="translate(1362 226) scale(1.4)"/><use href="#fir" x="1392" y="220"/>
+    <use href="#fir" transform="translate(1424 213) scale(1.75)"/>
+  </g>
+</svg>

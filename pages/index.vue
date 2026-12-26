@@ -35,7 +35,7 @@
     />
   </Section>
 
-  <Section id="features">
+  <Section id="features" tinted>
     <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4 text-dark mb-4">
       <Feature
         icon="fa-regular fa-sack"
@@ -96,7 +96,7 @@
       </div>
   </Section>
 
-  <Section id="team">
+  <Section id="team" tinted>
       <h2 class="text-purple">{{ $t('index.team.title') }}</h2>
 
       <div class="flex items-center gap-12 justify-center">
@@ -142,7 +142,7 @@
   </Section>
 
 
-  <Section id="pricing">
+  <Section id="pricing" tinted>
     <h2 class="text-purple">{{ $t('index.pricing.title') }}</h2>
     <PricingControls
       v-model:yearly="yearly"
@@ -239,10 +239,6 @@
         </div>
       </div>
     </div>
-  </Section>
-
-  <Section id="register">
-    <h2 class="text-purple">{{ $t('index.register.title') }}</h2>
     <p>
       <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('index_bottom')">
          {{ $t('index.register.cta') }}
@@ -250,14 +246,12 @@
     </p>
   </Section>
 
-  <Section id="faq">
+  <Section id="faq" tinted>
     <h2 class="text-purple">{{ $t('index.faq.title') }}</h2>
     <PricingFaq :faqs="faq?.items ?? []" />
-    <p>
-        <a :href="faqRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('index_faq')">
-           {{ $t('index.register.cta') }}
-        </a></p>
   </Section>
+
+  <RegistrationBanner id="register" source="index_faq" />
 
 </template>
 <script setup lang="ts">
@@ -276,7 +270,6 @@ const stripHtml = (html: string) => html.replace(/<[^>]*>/g, '')
 const localePath = useLocalePath()
 const heroRegisterUrl = useRegisterUrl('hero')
 const bottomRegisterUrl = useRegisterUrl('index_bottom')
-const faqRegisterUrl = useRegisterUrl('index_faq')
 
 useSeo({
   title: 'Kanka — Worldbuilding & RPG Campaign Manager',

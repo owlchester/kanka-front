@@ -19,6 +19,11 @@
     "language": "Cambiar idioma",
     "mcp": "Servidor MCP"
   },
+  "preview": {
+    "zoom": "Ampliar imagen",
+    "close": "Cerrar imagen",
+    "copyLink": "Copiar enlace a la pregunta"
+  },
   "footer": {
     "tagline1": "Hecho con ❤️ en Ginebra, Suiza",
     "tagline2": "Solo posible gracias a nuestros suscriptores.",
@@ -533,60 +538,56 @@
   },
   "premiumPage": {
     "title": "Campañas premium",
-    "lead": "Desbloquea funciones avanzadas para tus campañas de Kanka por una pequeña tarifa mensual. Personaliza el aspecto de una campaña, hazla sin anuncios, disfruta de cargas de archivos más grandes para todos los miembros de la campaña y mucho más.",
+    "lead": "Personaliza tu campaña, sube mapas más grandes y juega sin anuncios.",
     "startingAt": "Desde {currency}",
     "perMonth": "por mes",
-    "card1Title": "Todo lo que amas de Kanka, sin las limitaciones",
-    "card1Body": "Cuando una campaña se vuelve premium, las siguientes mejoras se desbloquean para todos los miembros de la campaña.",
-    "tableTitle": "Todo lo que acabamos de decir, pero en una tabla",
+    "tableTitle": "Comparación entre campañas estándar y premium",
     "tableBody": "Todas nuestras suscripciones te permiten desbloquear funciones premium para al menos una campaña. Hacerlo desbloquea los siguientes beneficios para una campaña. Una campaña puede degradarse y actualizarse en cualquier momento. Por ejemplo, si una campaña termina, puedes degradarla y actualizar otra en su lugar. Degradar una campaña no elimina ningún dato relacionado con las funciones premium, sino que simplemente los oculta hasta que la campaña vuelva a actualizarse.",
     "ctaTitle": "Ok, toma mi dinero",
     "ctaBody": "¿Convencido y listo para ir premium con tus campañas? ¡Suscríbete a Kanka para desbloquear campañas premium!",
     "ctaButton": "Llévame a la página de suscripción",
-    "cards": {
-      "c1": {
-        "title": "Aspecto y estilo",
-        "body": "Personaliza la barra lateral de la campaña, cambia el diseño de la campaña con CSS personalizado e instala plugins increíbles y hermosos desde la <a href=\"https://plugins.kanka.io\" class=\"link-light\">Plugins library</a>."
+    "perks": {
+      "title": "¿Qué cambia con Premium?",
+      "lead": "Cuando pasas una campaña a Premium, todo el grupo disfruta de estas ventajas.",
+      "compare": "Comparar todas las funciones",
+      "entries": {
+        "title": "Fichas de personajes",
+        "body": "Añade una cabecera, texto emergente y más archivos. Con los alias, tu grupo puede buscar y mencionar a un personaje por su apodo.",
+        "alt": "Ficha de Ratyn Caine con su retrato y una cabecera ilustrada"
       },
-      "c2": {
-        "title": "Mejores entradas",
-        "body": "Establece imágenes de encabezado para las entradas, escribe tooltips personalizados, dales alias para la búsqueda y las menciones, y sube más activos en cada entidad."
+      "maps": {
+        "title": "Mapas y líneas de tiempo",
+        "body": "Distingue ruinas, capitales y batallas con colores personalizados e iconos de {fontAwesome} y {rpgAwesome}.",
+        "alt": "Mapa con distintos marcadores para ciudades y lugares de interés"
       },
-      "c3": {
-        "title": "Tranquilidad",
-        "body": "¿Eliminaste una entidad y cambiaste de opinión? ¡Sin problema! Recupera entradas eliminadas por hasta 30 días."
+      "relations": {
+        "title": "Red de relaciones",
+        "body": "Sigue los vínculos de un personaje con sus aliados, rivales y facciones. Descubre de un vistazo quién conecta a dos grupos.",
+        "alt": "Red de retratos que muestra las relaciones de Ratyn Caine"
       },
-      "c4": {
-        "title": "Ilimitado",
-        "body": "Elimina los límites en el número de miembros, roles y marcadores en la campaña."
+      "members": {
+        "title": "Miembros, roles y marcadores ilimitados",
+        "body": "Invita a todo tu grupo y decide qué puede ver cada persona. Todos los miembros disfrutan de la campaña sin anuncios."
       },
-      "c5": {
-        "title": "Mejores valores predeterminados",
-        "body": "¿Cansado y confundido por los aburridos círculos grises para las entradas sin imagen? Establece imágenes personalizadas predeterminadas para cada tipo de entidad."
+      "gallery": {
+        "title": "Archivos más grandes y al menos 3 GiB de espacio",
+        "body": "Todos los miembros pueden subir archivos más grandes. Guarda mapas y retratos en alta resolución en la galería para usarlos en varias entradas."
       },
-      "c6": {
-        "title": "Para toda la banda",
-        "body": "Todos los miembros de la campaña pueden disfrutarla sin anuncios y también tienen acceso a cargas de archivos más grandes."
+      "history": {
+        "title": "30 días de historial y recuperación",
+        "body": "Tienes hasta 30 días para consultar quién cambió el pasado de un personaje o recuperar una entrada eliminada."
       },
-      "c7": {
-        "title": "Íconos para mapas y líneas de tiempo",
-        "body": "Dale vida a tus mapas y líneas de tiempo con acceso a colores personalizados y miles de íconos a través de <a href=\"https://fontawesome.com/search\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">FontAwesome</a> y <a href=\"https://nagoshiashumari.github.io/Rpg-Awesome/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"link-light\">RPGAwesome</a>."
+      "themes": {
+        "title": "Temas y barra lateral personalizados",
+        "body": "Reorganiza la barra lateral, escribe tu propio CSS o instala un tema de la {library}."
       },
-      "c8": {
-        "title": "Red de conexiones",
-        "body": "Explora visualmente la red de relaciones y conexiones de una entidad de campaña."
+      "defaults": {
+        "title": "Imágenes predeterminadas por categoría",
+        "body": "Elige una imagen por categoría para que tu grupo distinga un lugar de un personaje antes de que añadas ilustraciones."
       },
-      "c9": {
-        "title": "Galería de campaña",
-        "body": "Gestiona las imágenes de la campaña en una galería, en lugar de subir imágenes individualmente a cada entidad."
-      },
-      "c10": {
-        "title": "Logros",
-        "body": "¿Necesitas un empujón extra para crear contenido para tu mundo? ¡El sistema de logros de campaña podría engañarte para que seas productivo!"
-      },
-      "c11": {
-        "title": "Ojos en todas partes",
-        "body": "Registros completos de los cambios realizados en las entradas disponibles por hasta 30 días. ¿Cambiaste la familia de un personaje y olvidaste la antigua? Esta función lo recordará por ti."
+      "achievements": {
+        "title": "Logros de la campaña",
+        "body": "Sigue el progreso de tu grupo a medida que crea lugares y añade marcadores al mapa."
       }
     }
   },
@@ -980,7 +981,7 @@
     "machineReadableBody": "Usa llms.txt como índice conciso de los recursos públicos y la documentación para desarrolladores de Kanka.",
     "llmsLink": "Leer llms.txt",
     "baseUrlTitle": "URL base de la API",
-    "mcpTitle": "Servidor MCP oficial (lectura, creación, edición y borrado)",
+    "mcpTitle": "Servidor MCP oficial",
     "mcpBody": "Conecta Claude, ChatGPT, Cursor o agentes de IA directo a tus campañas de Kanka mediante Model Context Protocol. Incluido en Wyvern y Elemental.",
     "mcpLearnMore": "Explorar el servidor MCP de Kanka",
     "mcpAppLink": "Guía de configuración"

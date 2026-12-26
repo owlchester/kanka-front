@@ -16,6 +16,8 @@
     </div>
   </div>
 </Section>
+
+  <RegistrationBanner id="register" source="partners_bottom" />
 </template>
 
 <script setup lang="ts">

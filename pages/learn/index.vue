@@ -34,7 +34,7 @@ useSeo({
 <template>
     <BaseHero :title="$t('learnIndex.title')" :lead="$t('learnIndex.lead')" />
 
-    <Section>
+    <Section tinted>
         <div v-if="articles?.length" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
             <ArticleCard
                 v-for="article in articles"
@@ -48,13 +48,13 @@ useSeo({
         <p v-else>{{ $t('learnIndex.noResults') }}</p>
     </Section>
 
-    <Section id="register">
-        <h2 class="text-purple">{{ $t('learnCta.title', 'Put this into practice in Kanka') }}</h2>
+    <RegistrationBanner id="register">
+        <h2>{{ $t('learnCta.title', 'Put this into practice in Kanka') }}</h2>
         <p class="lg:max-w-xl lg:mx-auto">{{ $t('learnCta.body', 'Create unlimited characters, locations, maps, timelines, and private GM notes — free forever, no credit card required.') }}</p>
         <p>
             <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('learn_index')">
                 {{ $t('index.register.cta') }}
             </a>
         </p>
-    </Section>
+    </RegistrationBanner>
 </template>

@@ -34,7 +34,7 @@
 }
 
 .block-btn {
-  @apply border border-purple text-purple px-8 py-4 transition-colors duration-200;
+  @apply inline-block rounded-full border border-purple text-purple px-6 py-3 transition-colors duration-200;
 }
 .block-btn:hover,
 .block-btn:focus {
@@ -93,4 +93,48 @@ table tbody tr td:first-of-type {
 }
 .faq .qa:last-of-type {
   @apply border-b-0;
+}
+
+/* Leave room for the compact header on fragment links and keyboard focus. */
+html {
+  scroll-padding-top: 5rem;
+}
+
+.mobile-register {
+  @apply px-3 text-center text-sm sm:px-4;
+}
+
+.action-arrow,
+.registration .btn-round::after {
+  display: inline-block;
+  margin-inline-start: .35em;
+}
+
+.registration .btn-round::after {
+  content: '→';
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .interactive-card,
+  .btn-round,
+  .block-btn,
+  .btn-register,
+  .action-arrow,
+  .registration .btn-round::after {
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+  }
+
+  .interactive-card:is(:hover, :focus-visible) {
+    transform: translateY(-3px);
+  }
+
+  :is(.btn-round, .block-btn, .btn-register):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px #112b6b24;
+  }
+
+  .interactive-card:is(:hover, :focus-visible) .action-arrow,
+  .registration .btn-round:is(:hover, :focus-visible)::after {
+    transform: translateX(.25em);
+  }
 }

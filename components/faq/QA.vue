@@ -1,45 +1,49 @@
-<template>
-  <div v-bind:id="id" class="flex flex-col gap-5 text-dark qa">
-    <div class="flex items-center gap-2 cursor-pointer" @click="toggle()">
-      <p class="grow text-nav">{{ q }}</p>
-      <IconsClose v-if="expanded()" css="w-8 h-8" />
-      <IconsPlus v-else css="w-8 h-8" />
-    </div>
-    <div class="flex gap-2 " v-show="expanded()">
-      <span class="fa-solid fa-link mt-1 cursor-pointer" aria-hidden="true" @click="copy(id)" title="Copy link to question to the clipboard" />
-      <p class="grow">
-        <slot />
-      </p>
-    </div>
-  </div>
-</template>
+<script setup lang="ts">
+const props = defineProps<{ id: string, q: string }>()
+const expanded = ref(false)
+const copied = ref(false)
 
-<script>
-export default {
-  props: {
-    id: String,
-    q: String,
-    open: Boolean,
-  },
-  data() {
-    return {
-      isOpen: false,
-    }
-  },
-  methods: {
-    expanded() {
-      return this.isOpen;
-    },
-    toggle() {
-      this.isOpen = !this.isOpen;
-    },
-    copy(id) {
-      let link = 'https://' + window.location.host + this.$route.path + '#' + id;
-      navigator.clipboard.writeText(link)
-    }
-  },
-  mounted() {
-    this.isOpen = this.open;
+const route = useRoute()
+function openLinkedQuestion() {
+  if (route.hash === '#' + props.id) expanded.value = true
+}
+onMounted(openLinkedQuestion)
+watch(() => route.hash, openLinkedQuestion)
+
+async function copyLink() {
+  const url = new URL(window.location.href)
+  url.hash = props.id
+  url.search = ''
+  try {
+    await navigator.clipboard.writeText(url.href)
+    copied.value = true
+  } catch {
+    // Leave the permalink in the address bar if clipboard access is unavailable.
+    window.location.hash = props.id
   }
 }
 </script>
+
+<template>
+  <div :id="id" class="qa text-dark">
+    <button
+      type="button"
+      class="flex w-full items-center justify-between gap-4 text-left text-nav hover:text-purple"
+      :aria-expanded="expanded"
+      @click="expanded = !expanded; copied = false"
+    >
+      {{ q }}
+      <IconsPlus aria-hidden="true" class="shrink-0 text-purple motion-safe:transition-transform" :class="{ 'rotate-45': expanded }" css="size-8" />
+    </button>
+    <div class="grid motion-safe:transition-[grid-template-rows] motion-safe:duration-200" :class="expanded ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'" :inert="!expanded">
+      <div class="overflow-hidden">
+        <div class="flex items-start gap-3 pt-4 leading-relaxed">
+          <button type="button" class="shrink-0 text-purple" :aria-label="$t('preview.copyLink')" @click="copyLink">
+            <i class="fa-solid" :class="copied ? 'fa-check' : 'fa-link'" aria-hidden="true" />
+          </button>
+          <div class="min-w-0 grow break-words"><slot /></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

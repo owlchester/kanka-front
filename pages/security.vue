@@ -34,6 +34,8 @@
 
     <p>{{ $t('security.breachBody') }}</p>
   </Section>
+
+  <RegistrationBanner id="register" source="security_bottom" />
 </template>
 
 <script setup lang="ts">

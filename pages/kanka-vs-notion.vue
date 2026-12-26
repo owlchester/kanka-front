@@ -19,6 +19,8 @@
 
     <Preview
         url="images/screenshots/thaelia-dashboard.png"
+        :width="2820"
+        :height="1674"
         :alt="$t('comparisonNotion.preview1Alt', 'Kanka campaign dashboard with structured RPG categories and quick links')"
         asset
         >
@@ -31,6 +33,8 @@
 
     <Preview
         url="images/screenshots/maps.png"
+        :width="1341"
+        :height="840"
         :alt="$t('comparisonNotion.preview2Alt', 'Kanka interactive map with layers, polygons, and custom pins')"
         asset
         >
@@ -39,6 +43,8 @@
 
     <Preview
         url="images/screenshots/timelines.png"
+        :width="1341"
+        :height="840"
         :alt="$t('comparisonNotion.preview3Alt', 'Kanka interactive timeline organized by eras and linked entries')"
         asset
         >
@@ -83,15 +89,7 @@
     <PricingFaq :faqs="faqs" />
   </Section>
 
-  <Section>
-    <p>
-      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_notion')">
-          {{ $t('comparisonNotion.ctaLink', 'Start your free campaign in Kanka') }}
-      </a>
-    </p>
-  </Section>
-
-  <Section>
+  <Section tinted>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
       <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
@@ -108,6 +106,13 @@
       </NuxtLink>
     </div>
   </Section>
+
+  <RegistrationBanner id="register">
+    <h2>{{ $t('index.register.title') }}</h2>
+    <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_notion')">
+      {{ $t('comparisonNotion.ctaLink', 'Start your free campaign in Kanka') }}
+    </a>
+  </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

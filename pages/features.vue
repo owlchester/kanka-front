@@ -47,7 +47,7 @@
         </div>
     </Section>
 
-    <Section>
+    <Section tinted>
         <h2 class="text-purple">{{ $t('features.general.title') }}</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10 text-left">
             <div id="free" class="flex flex-col gap-5">
@@ -81,6 +81,8 @@
 
             <Preview
                 url="images/screenshots/dashboard-attalayan.png"
+                :width="1080"
+                :height="942"
                 :alt="$t('features.general.dashboardsCaption')"
                 asset
             >
@@ -90,17 +92,19 @@
     </Section>
 
     <Section>
-        <h2 class="text-purple bg-white top-0 sticky py-2 z-10" id="rpgs">
+        <h2 class="text-purple py-2" id="rpgs">
             {{ $t('features.rpgs.title') }}
             <a href="#top" class="link-blue"
                 ><i class="fa-regular fa-arrow-up" aria-hidden="true"
             /></a>
         </h2>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-left">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-left md:[&>div]:grid md:[&>div]:row-span-2 md:[&>div]:grid-rows-subgrid">
             <div class="flex flex-col gap-8">
                 <Preview
                     url="images/screenshots/character-vala.png"
+                    :width="1080"
+                    :height="1134"
                     :alt="$t('features.rpgs.entriesCaption')"
                     asset
                 >
@@ -115,6 +119,8 @@
             <div class="flex flex-col gap-8">
                 <Preview
                     url="images/screenshots/character-vala-inventory.png"
+                    :width="1080"
+                    :height="1198"
                     :alt="$t('features.rpgs.inventoryCaption')"
                     asset
                 >
@@ -139,6 +145,8 @@
             <div class="flex flex-col gap-8">
                 <Preview
                     url="images/screenshots/abilities.png"
+                    :width="1059"
+                    :height="828"
                     :alt="$t('features.rpgs.abilitiesCaption')"
                     asset
                 >
@@ -162,6 +170,8 @@
             <div class="flex flex-col gap-8">
                 <Preview
                     url="images/screenshots/character-journey-attributes.png"
+                    :width="1341"
+                    :height="840"
                     :alt="$t('features.rpgs.propertiesCaption')"
                     asset
                 >
@@ -185,6 +195,8 @@
             <div class="flex flex-col gap-8">
                 <Preview
                     url="images/screenshots/journals.png"
+                    :width="1341"
+                    :height="840"
                     :alt="$t('features.rpgs.journalsCaption')"
                     asset
                 >
@@ -199,6 +211,8 @@
             <div class="flex flex-col gap-8">
                 <Preview
                     url="images/screenshots/quest-elements.png"
+                    :width="1064"
+                    :height="797"
                     :alt="$t('features.rpgs.questsCaption')"
                     asset
                 >
@@ -212,8 +226,8 @@
         </div>
     </Section>
 
-    <Section>
-        <h2 class="text-purple bg-white top-0 sticky py-2 z-10" id="worldbuilding">
+    <Section tinted>
+        <h2 class="text-purple py-2" id="worldbuilding">
             {{ $t('features.worldbuilding.title') }}
             <a href="#top" class="link-blue"
                 ><i class="fa-regular fa-arrow-up" aria-hidden="true"
@@ -223,6 +237,8 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left" id="relations">
             <Preview
                 url="images/screenshots/character-kylon-relations-table.png"
+                :width="1080"
+                :height="750"
                 :alt="$t('features.worldbuilding.relationsCaption1')"
                 asset
             >
@@ -243,6 +259,8 @@
             </div>
             <Preview
                 url="images/screenshots/ratyn-web.png"
+                :width="3360"
+                :height="1876"
                 :alt="$t('features.worldbuilding.relationsCaption2')"
                 asset
             >
@@ -253,6 +271,8 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left" id="timelines">
             <Preview
                 url="images/screenshots/timelines.png"
+                :width="1341"
+                :height="840"
                 :alt="$t('features.worldbuilding.timelinesCaption')"
                 asset
             >
@@ -272,10 +292,12 @@
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left md:[&>div]:grid md:[&>div]:row-span-4 md:[&>div]:grid-rows-subgrid">
             <div id="calendars" class="flex flex-col gap-5">
                 <Preview
                     url="images/screenshots/calendars.png"
+                    :width="1341"
+                    :height="840"
                     :alt="$t('features.worldbuilding.calendarsCaption')"
                     asset
                 >
@@ -296,6 +318,8 @@
             <div id="maps" class="flex flex-col gap-5">
                 <Preview
                     url="images/screenshots/maps.png"
+                    :width="1341"
+                    :height="840"
                     :alt="$t('features.worldbuilding.mapsCaption')"
                     asset>
                     {{ $t('features.worldbuilding.mapsCaption') }}
@@ -315,6 +339,8 @@
             <div id="editor" class="flex flex-col gap-5">
                 <Preview
                     url="images/screenshots/mentions.png"
+                    :width="802"
+                    :height="324"
                     :alt="$t('features.worldbuilding.editorCaption')"
                 asset>
                     {{ $t('features.worldbuilding.editorCaption') }}
@@ -326,7 +352,7 @@
     </Section>
 
     <Section>
-        <h2 class="text-purple bg-white top-0 sticky py-2 z-10" id="premium">
+        <h2 class="text-purple py-2" id="premium">
             {{ $t('features.premium.title') }}
             <a href="#top" class="link-blue"
                 ><i class="fa-regular fa-arrow-up" aria-hidden="true"
@@ -374,12 +400,12 @@
         </div>
     </Section>
 
-    <Section id="plugins-showcase">
+    <Section id="plugins-showcase" tinted>
         <PluginShowcase />
     </Section>
 
-    <Section>
-        <h2 class="text-purple">
+    <RegistrationBanner>
+        <h2>
             {{ $t('features.cta.title') }}
         </h2>
         <p>
@@ -399,7 +425,7 @@
         >
             {{ $t('features.cta.comparison') }}
         </NuxtLink>
-    </Section>
+    </RegistrationBanner>
 </template>
 
 <script setup lang="ts">

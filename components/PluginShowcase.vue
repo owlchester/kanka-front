@@ -15,7 +15,7 @@
         :href="item.href"
         target="_blank"
         rel="noopener noreferrer"
-        class="rounded-xl border border-light/40 bg-white hover:border-purple/50 hover:shadow-md transition-all p-6 flex flex-col gap-3 group"
+        class="interactive-card rounded-xl border border-light/40 bg-white hover:border-purple/50 hover:shadow-md p-6 flex flex-col gap-3 group"
       >
         <div class="flex items-center justify-between gap-2">
           <span class="inline-block rounded-full bg-purple/10 text-purple text-xs font-semibold px-2.5 py-0.5">
