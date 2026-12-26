@@ -39,7 +39,7 @@ Kanka is built by Jay and Jon, two passionate worldbuilders and TTRPG knucklehea
 ## Developer resources
 
 - [Developer resources](https://kanka.io/developers): Overview of Kanka's REST API, MCP server, authentication, API base URL, and machine-readable resources
-- [Kanka MCP Server](https://kanka.io/mcp): Read, create, edit, and delete Kanka entities from MCP-compatible AI assistants (configure in app at https://app.kanka.io/mcp)
+- [Kanka MCP Server](https://kanka.io/mcp): Read, create, edit, and delete Kanka entities from MCP-compatible AI assistants (connect and view setup guide at https://app.kanka.io/mcp)
 - [Kanka API documentation](https://app.kanka.io/api-docs/1.0/overview): REST API endpoint reference
 - [API setup and authentication](https://app.kanka.io/api-docs/1.0/setup): API key creation, Bearer token authentication, endpoints, and rate limits
 - [Kanka API base URL](https://api.kanka.io/1.0): Base URL for API requests

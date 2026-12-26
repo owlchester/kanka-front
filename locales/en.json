@@ -983,7 +983,7 @@
     "mcpTitle": "Official MCP Server (Read, Create, Edit & Delete)",
     "mcpBody": "Connect Claude, ChatGPT, Cursor, or custom AI agents directly to your Kanka campaigns through the Model Context Protocol. Included with Wyvern and Elemental subscriptions.",
     "mcpLearnMore": "Explore Kanka MCP Server",
-    "mcpAppLink": "Configure in app"
+    "mcpAppLink": "Setup guide"
   },
   "comparisonNotion": {
     "title": "Kanka vs Notion for D&D & Worldbuilding",

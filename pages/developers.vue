@@ -57,8 +57,8 @@ useSeo({
           <NuxtLink :to="localePath('/mcp')" class="btn-round rounded-full">
             {{ $t('developerResources.mcpLearnMore', 'Explore Kanka MCP Server') }}
           </NuxtLink>
-          <a :href="appMcpUrl" rel="nofollow" class="btn rounded-full">
-            {{ $t('developerResources.mcpAppLink', 'Configure in app') }}
+          <a :href="appMcpUrl" class="btn rounded-full">
+            {{ $t('developerResources.mcpAppLink', 'Setup guide') }}
           </a>
         </div>
       </article>
