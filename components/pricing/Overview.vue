@@ -2,9 +2,13 @@
   <div class="grid gap-5 md:grid-cols-2 xl:grid-cols-4 lg:gap-8">
     <PricingTier
         tier="Kobold"
+        plan="kobold"
         thumbnail="images/tiers/kobold.png"
         monthly="Free"
         yearly="Free"
+        :currency="normalizedCurrency"
+        :discounted="discounted"
+        :source="source"
         :cta="$t('pricingTier.startFree')"
     >
       <PricingLink :access="true" :title="$t('pricing.overview.kobold.f1')" />
@@ -17,16 +21,17 @@
       </NuxtLink>
     </PricingTier>
 
-
     <PricingTier
         tier="Owlbear"
+        plan="owlbear"
         thumbnail="images/tiers/owlbear.png"
-        monthly="4.99"
-        yearly="49.90"
+        :monthly="meta.prices.owlbear.monthly"
+        :yearly="meta.prices.owlbear.yearly"
         :popular="true"
-        :discounted="discounted()"
-        :currency="currencySymbol()"
-        :cta="$t('pricingTier.startFree')"
+        :discounted="discounted"
+        :currency="normalizedCurrency"
+        :source="source"
+        :cta="$t('pricingTier.startWithPlan', { tier: 'Owlbear' }, 'Start free with Owlbear')"
     >
       <PricingLink :to="localePath('/premium')"
                   :access="true"
@@ -49,19 +54,18 @@
       </NuxtLink>
     </PricingTier>
 
-
-
     <PricingTier
         tier="Wyvern"
+        plan="wyvern"
         thumbnail="images/tiers/wyvern.png"
-        monthly="9.99"
-        yearly="99.90"
+        :monthly="meta.prices.wyvern.monthly"
+        :yearly="meta.prices.wyvern.yearly"
         :best="true"
-        :discounted="discounted()"
-        :currency="currencySymbol()"
-        :cta="$t('pricingTier.startFree')"
+        :discounted="discounted"
+        :currency="normalizedCurrency"
+        :source="source"
+        :cta="$t('pricingTier.startWithPlan', { tier: 'Wyvern' }, 'Start free with Wyvern')"
     >
-
       <PricingLink :to="localePath('/premium')"
                    :access="true"
                    :title="$t('pricing.overview.wyvern.f1')" />
@@ -88,12 +92,14 @@
 
     <PricingTier
         tier="Elemental"
+        plan="elemental"
         thumbnail="images/tiers/elemental.png"
-        monthly="24.99"
-        yearly="249.90"
-        :discounted="discounted()"
-        :currency="currencySymbol()"
-        :cta="$t('pricingTier.startFree')"
+        :monthly="meta.prices.elemental.monthly"
+        :yearly="meta.prices.elemental.yearly"
+        :discounted="discounted"
+        :currency="normalizedCurrency"
+        :source="source"
+        :cta="$t('pricingTier.startWithPlan', { tier: 'Elemental' }, 'Start free with Elemental')"
     >
       <PricingLink :to="localePath('/premium')"
                    :access="true"
@@ -128,20 +134,20 @@
 </template>
 
 <script setup lang="ts">
+import { CURRENCY_META, normalizeCurrency } from '~/composables/currency'
+
 const props = withDefaults(defineProps<{
   currency?: string
   period?: boolean
+  source?: string
 }>(), {
-  currency: 'usd',
+  currency: 'USD',
   period: true,
+  source: 'pricing',
 })
 
 const localePath = useLocalePath()
-
-function currencySymbol() {
-  return props.currency === 'eur' ? '€' : '$'
-}
-function discounted() {
-  return props.period
-}
+const normalizedCurrency = computed(() => normalizeCurrency(props.currency))
+const meta = computed(() => CURRENCY_META[normalizedCurrency.value])
+const discounted = computed(() => props.period)
 </script>

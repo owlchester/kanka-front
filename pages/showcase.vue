@@ -15,18 +15,18 @@
     </div>
     <div class="flex gap-6 flex-col md:flex-row text-left">
       <div v-if="pending" class="p-5">
-        <div class=" flex gap-2 items-center">
+        <div class="flex gap-2 items-center">
           <i class="fa-solid fa-spinner fa-spin fa-2x" aria-hidden="true"></i>
           {{ $t('showcase.loading') }}
         </div>
       </div>
-      <div class="flex flex-col gap-6" v-else>
-        <p v-if="campaigns.campaigns.length === 0" class="text-light text-sm">
+      <div class="flex flex-col gap-6 w-full" v-else>
+        <p v-if="!campaigns?.campaigns?.length" class="text-light text-sm">
           {{ $t('showcase.noResults') }}
         </p>
-        <div class="flex flex-wrap gap-4 md:gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           <Campaign
-              v-for="campaign in campaigns.campaigns"
+              v-for="campaign in campaigns?.campaigns"
               :key="campaign.id"
               :img="campaign.thumb"
               :id="campaign.id"
@@ -41,18 +41,18 @@
           </Campaign>
         </div>
         <div v-if="hasPages()" class="flex items-center justify-center gap-5">
-          <span class="link cursor-pointer" @click="previous()" v-if="campaigns.pagination.previous">
+          <button type="button" class="link cursor-pointer" @click="previous()" v-if="campaigns?.pagination?.previous">
             <i class="fa-solid fa-chevron-left" aria-hidden="true" /> {{ $t('showcase.previousPage') }}
-          </span>
-          <span v-else>
+          </button>
+          <span v-else class="opacity-50">
             <i class="fa-solid fa-chevron-left" aria-hidden="true" /> {{ $t('showcase.previousPage') }}
           </span>
 
-          <span class="link cursor-pointer" @click="next()" v-if="campaigns.pagination.next">
+          <button type="button" class="link cursor-pointer" @click="next()" v-if="campaigns?.pagination?.next">
             {{ $t('showcase.nextPage') }}
             <i class="fa-solid fa-chevron-right" aria-hidden="true" />
-          </span>
-          <span v-else>
+          </button>
+          <span v-else class="opacity-50">
             {{ $t('showcase.nextPage') }}
             <i class="fa-solid fa-chevron-right" aria-hidden="true" />
           </span>
@@ -60,15 +60,29 @@
       </div>
     </div>
   </Section>
+
+  <Section id="register">
+    <h2 class="text-purple">{{ $t('showcase.ctaTitle', 'Inspired? Build your own world for free') }}</h2>
+    <p class="lg:max-w-xl lg:mx-auto">{{ $t('showcase.ctaBody', 'Create unlimited characters, maps, timelines, and lore — private for your table or public for the world.') }}</p>
+    <p>
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('showcase_bottom')">
+        {{ $t('index.register.cta') }}
+      </a>
+    </p>
+  </Section>
 </template>
 
 <script setup lang="ts">
+interface ShowcaseData {
+  campaigns: { thumb: string; id: number; justify: string; link: string; name: string; entities: string; followers: string; locale: string; system: string }[]
+  pagination: { has_pages: boolean; current_page: number; previous: string | null; next: string | null }
+}
 
 const runtimeConfig = useRuntimeConfig()
+const registerUrl = useRegisterUrl('showcase_bottom')
+const api = ref(runtimeConfig.public.api + 'showcase')
 
-const api = ref(runtimeConfig.public.api + 'showcase');
-
-const { data: campaigns, pending, error } = await useFetch(() => api.value);
+const { data: campaigns, pending } = await useFetch<ShowcaseData>(() => api.value)
 
 const title = 'Showcase'
 const lead = 'Our showcase highlights a curated selection of campaigns built with Kanka. Each Spotlight features a closer look at how a world was created, what drives it, and the stories that emerge at the table.'
@@ -91,15 +105,18 @@ useSeo({
 })
 
 function hasPages() {
-  return campaigns.value.pagination.has_pages;
+  return Boolean(campaigns.value?.pagination?.has_pages)
+}
+function goToPage(page: number) {
+  if (page < 1) return
+  api.value = `${runtimeConfig.public.api}showcase?page=${page}`
 }
 function previous() {
-  let page = campaigns.value.pagination.current_page-1;
-  filter(page);
+  const page = (campaigns.value?.pagination?.current_page ?? 1) - 1
+  goToPage(page)
 }
 function next() {
-  let page = campaigns.value.pagination.current_page+1;
-  filter(page);
+  const page = (campaigns.value?.pagination?.current_page ?? 1) + 1
+  goToPage(page)
 }
-
 </script>

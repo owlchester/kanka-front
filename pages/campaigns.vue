@@ -32,7 +32,7 @@
       <p class="lg:max-w-xl lg:mx-auto">{{ $t('campaigns.publicBody') }}</p>
     </div>
     <div class="flex gap-6 flex-col md:flex-row text-left">
-      <div class="w-90">
+      <div class="w-full md:w-72 shrink-0">
         <div class="flex flex-col gap-8" v-if="!pendingSetup">
           <div class="flex gap-3 flex-wrap">
             <span class="rounded-full flex items-center gap-2 border px-4 py-1 cursor-pointer" @click="removeFilter(filterKey)" v-for="(activeFilter, filterKey) in activeFilters">
@@ -95,6 +95,16 @@
       </div>
     </div>
   </Section>
+
+  <Section id="register">
+    <h2 class="text-purple">{{ $t('campaigns.ctaTitle', 'Build your own world in Kanka') }}</h2>
+    <p class="lg:max-w-xl lg:mx-auto">{{ $t('campaigns.ctaBody', 'Keep your campaign private for your players or publish it for the community — unlimited entries, free forever.') }}</p>
+    <p>
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('campaigns_bottom')">
+        {{ $t('index.register.cta') }}
+      </a>
+    </p>
+  </Section>
 </template>
 
 <script setup lang="ts">
@@ -112,6 +122,7 @@ interface CampaignsData {
 const runtimeConfig = useRuntimeConfig()
 const localePath = useLocalePath()
 const { t } = useI18n()
+const registerUrl = useRegisterUrl('campaigns_bottom')
 
 const filterUrl = ref(runtimeConfig.public.api + 'campaigns');
 
@@ -185,7 +196,6 @@ async function filter(pagination?: number) {
     filters += 'page=' + pagination;
   }
   filterUrl.value = runtimeConfig.public.api + 'campaigns?' + filters;
-  console.log(filterUrl.value);
 }
 
 function hasPages() {

@@ -19,6 +19,8 @@ if (!article.value) {
   setResponseStatus(useRequestEvent()!, 404)
 }
 
+const registerUrl = useRegisterUrl('learn_' + (article.value?.tracking ?? slug))
+
 const { data: related } = await useAsyncData(`learn-related-${slug}-${locale.value}`, () =>
     queryCollection('learn')
         .where('path', '!=', path)
@@ -76,6 +78,19 @@ useSeoMeta({ ogType: 'article' })
               <time v-if="article.datePublished" :datetime="article.datePublished">{{ new Date(article.datePublished).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}</time>
             </p>
             <ContentRenderer :value="article" />
+
+            <div class="not-prose mt-10 rounded-xl border border-purple/20 bg-purple/5 p-6 flex flex-col gap-4 items-start">
+              <h2 class="text-purple text-xl font-bold">{{ $t('learnCta.title', 'Put this into practice in Kanka') }}</h2>
+              <p class="text-dark text-sm sm:text-base">{{ $t('learnCta.body', 'Create unlimited characters, locations, maps, timelines, and private GM notes — free forever, no credit card required.') }}</p>
+              <a
+                :href="registerUrl"
+                rel="nofollow"
+                class="btn-round rounded-full"
+                @click="trackRegisterClick('learn_' + (article.tracking ?? slug))"
+              >
+                {{ article.cta || $t('learnCta.button', 'Start your free campaign') }}
+              </a>
+            </div>
           </div>
         </Section>
 

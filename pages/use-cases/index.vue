@@ -2,6 +2,7 @@
 const { locale } = useI18n()
 const contentLocale = locale.value.toLowerCase()
 const localePath = useLocalePath()
+const registerUrl = useRegisterUrl('use_cases_index')
 const contentPath = (path: string) => {
     const prefix = `/${contentLocale}`
     return localePath(path.startsWith(`${prefix}/`) ? path.slice(prefix.length) : path)
@@ -50,5 +51,14 @@ useSeo({
             </div>
         </div>
         <p v-else>{{ $t('useCasesIndex.noResults') }}</p>
+    </Section>
+
+    <Section id="register">
+        <h2 class="text-purple">{{ $t('index.register.title') }}</h2>
+        <p>
+            <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('use_cases_index')">
+                {{ $t('index.register.cta') }}
+            </a>
+        </p>
     </Section>
 </template>

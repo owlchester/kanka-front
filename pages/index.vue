@@ -160,9 +160,14 @@
   </Section>
 
 
-  <Section>
+  <Section id="pricing">
     <h2 class="text-purple">{{ $t('index.pricing.title') }}</h2>
-    <PricingOverview />
+    <PricingControls
+      v-model:yearly="yearly"
+      :currency="country"
+      @update:currency="setCurrency"
+    />
+    <PricingOverview :currency="country" :period="yearly" source="index_pricing" />
   </Section>
 
 
@@ -236,7 +241,7 @@
           <NuxtLink :to="localePath('/worldbuilding-guides/how-much-worldbuilding-do-you-really-need')" class="link">{{ $t('footer.resources.guideHowMuch') }}</NuxtLink>
           <NuxtLink :to="localePath('/free-worldbuilding-websites')" class="link">{{ $t('footer.resources.freeWorldbuilding', 'Free worldbuilding websites') }}</NuxtLink>
           <NuxtLink :to="localePath('/learn')" class="link">{{ $t('footer.resources.learn') }}</NuxtLink>
-          <NuxtLink :to="localePath('/learn/characters')" class="link">{{ $t('nav.learn', 'Learning Hub') }}</NuxtLink>
+          <NuxtLink :to="localePath('/learn/characters')" class="link">{{ $t('index.explore.learnCharacters', 'Characters & NPCs guide') }}</NuxtLink>
         </div>
       </div>
 
@@ -265,7 +270,7 @@
     <h2 class="text-purple">{{ $t('index.faq.title') }}</h2>
     <PricingFaq :faqs="faq?.items ?? []" />
     <p>
-        <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('index_faq')">
+        <a :href="faqRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('index_faq')">
            {{ $t('index.register.cta') }}
         </a></p>
   </Section>
@@ -280,10 +285,14 @@ const { data: faq } = await useAsyncData(`home-faq-${locale.value}`, () =>
     queryCollection(homeFaqCollection()).first()
 )
 
+const { country, setCurrency } = asyncCurrency()
+const yearly = ref(true)
+const stripHtml = (html: string) => html.replace(/<[^>]*>/g, '')
+
 const localePath = useLocalePath()
-const runtimeConfig = useRuntimeConfig().public
 const heroRegisterUrl = useRegisterUrl('hero')
 const bottomRegisterUrl = useRegisterUrl('index_bottom')
+const faqRegisterUrl = useRegisterUrl('index_faq')
 
 useSeo({
   title: 'Kanka — Worldbuilding & RPG Campaign Manager',
@@ -309,6 +318,15 @@ useSeo({
       "uploadDate": "2023-08-04T10:00:01-07:00",
       "publisher": { "@type": "Organization", "name": "Kanka", "url": "https://kanka.io" }
     },
+    ...(faq.value?.items?.length ? [{
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faq.value.items.map(item => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": stripHtml(item.a) },
+      })),
+    }] : []),
   ],
 })
 

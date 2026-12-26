@@ -2,6 +2,7 @@
 const { locale } = useI18n()
 const contentLocale = locale.value.toLowerCase()
 const localePath = useLocalePath()
+const registerUrl = useRegisterUrl('guides_index')
 const contentPath = (path: string) => {
     const prefix = `/${contentLocale}`
     return localePath(path.startsWith(`${prefix}/`) ? path.slice(prefix.length) : path)
@@ -48,5 +49,15 @@ useSeo({
             </div>
         </div>
         <p v-else>{{ $t('guidesIndex.noResults') }}</p>
+    </Section>
+
+    <Section id="register">
+        <h2 class="text-purple">{{ $t('guidesIndex.ctaTitle', 'Ready to build your world?') }}</h2>
+        <p class="lg:max-w-xl lg:mx-auto">{{ $t('guidesIndex.ctaBody', 'Organize your characters, locations, timelines, and maps in one free workspace.') }}</p>
+        <p>
+            <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('guides_index')">
+                {{ $t('index.register.cta') }}
+            </a>
+        </p>
     </Section>
 </template>

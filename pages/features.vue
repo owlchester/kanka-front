@@ -5,7 +5,7 @@
     />
 
     <Section>
-        <div class="grid grid-cols-4 gap-5 text-left lg:max-w-4xl lg:mx-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5 text-left lg:max-w-4xl lg:mx-auto">
             <div class="flex flex-col gap-2">
                 <span class="text-nav">{{ $t('features.toc.general') }}</span>
                 <a href="#free" class="text-purple">{{ $t('features.toc.free') }}</a>
@@ -47,7 +47,7 @@
 
     <Section>
         <h2 class="text-purple">{{ $t('features.general.title') }}</h2>
-        <div class="grid grid-cols-2 gap-8 mb-10 text-left">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10 text-left">
             <div id="free" class="flex flex-col gap-5">
                 <h3 class="">{{ $t('features.general.freeTitle') }}</h3>
                 <p v-html="$t('features.general.freeBody', { bonuses: `<a href='${localePath('/pricing')}#features' class='link'>${$t('features.general.freeBonuses')}</a>` })" />
@@ -83,7 +83,7 @@
     </Section>
 
     <Section>
-        <h2 class="text-purple bg-white top-0 sticky py-2" id="rpgs">
+        <h2 class="text-purple bg-white top-0 sticky py-2 z-10" id="rpgs">
             {{ $t('features.rpgs.title') }}
             <a href="#top" class="link-blue"
                 ><i class="fa-regular fa-arrow-up" aria-hidden="true"
@@ -206,14 +206,14 @@
     </Section>
 
     <Section>
-        <h2 class="text-purple bg-white top-0 sticky py-2" id="worldbuilding">
+        <h2 class="text-purple bg-white top-0 sticky py-2 z-10" id="worldbuilding">
             {{ $t('features.worldbuilding.title') }}
             <a href="#top" class="link-blue"
                 ><i class="fa-regular fa-arrow-up" aria-hidden="true"
             /></a>
         </h2>
 
-        <div class="grid grid-cols-3 gap-8 text-left" id="relations">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left" id="relations">
             <Preview
                 url="images/screenshots/character-kylon-relations-table.png"
                 :alt="$t('features.worldbuilding.relationsCaption1')"
@@ -243,7 +243,7 @@
             </Preview>
         </div>
 
-        <div class="grid grid-cols-2 gap-8 text-left" id="timelines">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left" id="timelines">
             <Preview
                 url="images/screenshots/timelines.png"
                 :alt="$t('features.worldbuilding.timelinesCaption')"
@@ -265,7 +265,7 @@
             </div>
         </div>
 
-        <div class="grid grid-cols-3 gap-8 text-left">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
             <div id="calendars" class="flex flex-col gap-5">
                 <Preview
                     url="images/screenshots/calendars.png"
@@ -319,15 +319,15 @@
     </Section>
 
     <Section>
-        <h2 class="text-purple bg-white top-0 sticky py-2" id="premium">
+        <h2 class="text-purple bg-white top-0 sticky py-2 z-10" id="premium">
             {{ $t('features.premium.title') }}
             <a href="#top" class="link-blue"
                 ><i class="fa-regular fa-arrow-up" aria-hidden="true"
             /></a>
         </h2>
 
-        <div class="grid grid-cols-2 xl:grid-cols-5 gap-8 mb-10 text-left">
-            <div id="" class="flex flex-col gap-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-8 mb-10 text-left">
+            <div id="premium-campaigns" class="flex flex-col gap-5">
                 <h3>{{ $t('features.premium.premiumCampaignsTitle') }}</h3>
                 <p>{{ $t('features.premium.premiumCampaignsBody') }}</p>
 

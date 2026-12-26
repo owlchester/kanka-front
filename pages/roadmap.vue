@@ -4,11 +4,11 @@
       :lead="$t('roadmap.lead')" />
 
   <Section align="left">
-    <div class="grid grid-cols-2 gap-10">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
       <h2 class="text-purple"><a href="https://app.kanka.io/roadmap" class="link">{{ $t('roadmap.roadmapTitle') }}</a></h2>
       <p class="text-light">{{ $t('roadmap.roadmapBody') }}</p>
     </div>
-    <div class="grid grid-cols-2 gap-10">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
       <h2 class="text-purple"><a href="https://blog.kanka.io/category/dev-blogs/" class="link">{{ $t('roadmap.devLogsTitle') }}</a></h2>
       <p class="text-light">{{ $t('roadmap.devLogsBody') }}</p>
     </div>

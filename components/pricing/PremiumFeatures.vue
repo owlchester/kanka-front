@@ -1,5 +1,6 @@
 <template>
-  <table>
+  <div class="overflow-x-auto w-full">
+  <table class="w-full">
     <thead class="">
     <tr>
       <th></th>
@@ -319,6 +320,7 @@
     </tr>
     </tbody>
   </table>
+  </div>
 
   <p>
     {{ $t('pricing.premiumFeaturesTable.tierPerks') }}

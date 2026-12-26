@@ -13,7 +13,8 @@
     "campaignManager": "Gestionnaire de campagne D&D",
     "useCases": "Cas d'utilisation",
     "guides": "Guides de worldbuilding",
-    "learn": "Centre d'apprentissage"
+    "learn": "Centre d'apprentissage",
+    "language": "Changer de langue"
   },
   "footer": {
     "tagline1": "Fait avec ❤️ à Genève, en Suisse.",
@@ -69,7 +70,8 @@
       "terms": "Conditions",
       "security": "Sécurité",
       "pressKit": "Kit de presse"
-    }
+    },
+    "languages": "Langues"
   },
   "pricing": {
     "hero": {
@@ -79,11 +81,14 @@
     "periodToggle": {
       "monthly": "Mensuel",
       "yearly": "Annuel",
-      "savePercent": "−17 %"
+      "savePercent": "−17 %",
+      "label": "Période de facturation"
     },
     "currencyToggle": {
       "usd": "USD",
-      "eur": "EUR"
+      "eur": "EUR",
+      "label": "Devise",
+      "brl": "BRL"
     },
     "comparePlans": "Comparer les offres",
     "paidFeatures": {
@@ -186,7 +191,8 @@
     "popular": "Populaire",
     "bestValue": "Meilleur rapport qualité-prix",
     "learnMore": "En savoir plus",
-    "startFree": "Créer un compte gratuit"
+    "startFree": "Créer un compte gratuit",
+    "startWithPlan": "Commencer gratuitement ({tier})"
   },
   "index": {
     "hero": {
@@ -282,7 +288,8 @@
       "campaignManager": "Gestionnaire de campagne D&D",
       "ttrpgTools": "Outils pour maîtres du jeu",
       "useCasesTitle": "Cas d'utilisation",
-      "guidesTitle": "Guides et comparatifs"
+      "guidesTitle": "Guides et comparatifs",
+      "learnCharacters": "Guide personnages et PNJ"
     }
   },
   "features": {
@@ -538,7 +545,9 @@
       "superhero": "Super-héros",
       "urban-fantasy": "Fantasy urbaine",
       "western": "Western"
-    }
+    },
+    "ctaTitle": "Crée ton propre monde dans Kanka",
+    "ctaBody": "Garde ta campagne privée pour ton groupe ou publie-la pour la communauté — entrées illimitées, gratuit pour toujours."
   },
   "worldbuilding": {
     "title": "Retrouve le fil de ton monde",
@@ -856,7 +865,9 @@
     "loading": "Chargement…",
     "noResults": "La sélection est vide pour le moment. Tu peux proposer ta campagne.",
     "previousPage": "Page précédente",
-    "nextPage": "Page suivante"
+    "nextPage": "Page suivante",
+    "ctaTitle": "Inspiré? Crée ton monde gratuitement",
+    "ctaBody": "Crée des personnages, cartes, chronologies et récits en illimité — en privé pour ta table ou en public pour tous."
   },
   "roadmap": {
     "title": "Feuille de route",
@@ -928,7 +939,9 @@
     "title": "Guides de création de mondes",
     "lead": "Par où commencer? Que préparer avant la première partie? Ces guides t’aident à avancer dans ton projet.",
     "readGuide": "Lire le guide",
-    "noResults": "Il n’y a pas encore de guides."
+    "noResults": "Il n’y a pas encore de guides.",
+    "ctaTitle": "Prêt à bâtir ton monde?",
+    "ctaBody": "Organise tes personnages, lieux, chronologies et cartes dans un seul espace gratuit."
   },
   "learnIndex": {
     "title": "Guides Kanka",
@@ -1215,5 +1228,10 @@
     },
     "ctaLink": "Commencer ton monde gratuitement sur Kanka",
     "trailing": "Sommes-nous partiaux ? Bien sûr, nous avons créé Kanka. Regarde quand même le tableau ci-dessous et essaie de nous dire que nous n'avons pas la meilleure offre gratuite."
+  },
+  "learnCta": {
+    "title": "Mets ça en pratique dans Kanka",
+    "body": "Crée des personnages, lieux, cartes, chronologies et notes privées de MJ en illimité — gratuit pour toujours, sans carte bancaire.",
+    "button": "Créer ta campagne gratuite"
   }
 }

@@ -71,7 +71,7 @@ export default {
   methods: {
     previewClass() {
       let base = 'max-w-3xl mx-auto p-2 flex flex-col gap-3 overflow-hidden justify-center items-center align-center';
-      return base + this.css;
+      return this.css ? base + ' ' + this.css : base;
     },
 
     imageSource() {
@@ -95,7 +95,7 @@ export default {
       }
     }
   },
-  beforeDestroy() {
+  beforeUnmount() {
     window.removeEventListener('keydown', this.handleEscKey);
     document.body.style.overflow = '';
   }

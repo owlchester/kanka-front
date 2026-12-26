@@ -2,6 +2,7 @@
 const { locale } = useI18n()
 const contentLocale = locale.value.toLowerCase()
 const localePath = useLocalePath()
+const registerUrl = useRegisterUrl('learn_index')
 const contentPath = (path: string) => {
     const prefix = `/${contentLocale}`
     return localePath(path.startsWith(`${prefix}/`) ? path.slice(prefix.length) : path)
@@ -48,5 +49,15 @@ useSeo({
             </div>
         </div>
         <p v-else>{{ $t('learnIndex.noResults') }}</p>
+    </Section>
+
+    <Section id="register">
+        <h2 class="text-purple">{{ $t('learnCta.title', 'Put this into practice in Kanka') }}</h2>
+        <p class="lg:max-w-xl lg:mx-auto">{{ $t('learnCta.body', 'Create unlimited characters, locations, maps, timelines, and private GM notes — free forever, no credit card required.') }}</p>
+        <p>
+            <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('learn_index')">
+                {{ $t('index.register.cta') }}
+            </a>
+        </p>
     </Section>
 </template>

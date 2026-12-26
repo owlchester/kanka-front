@@ -6,29 +6,17 @@
   </BaseHero>
 
   <Section>
-    <div class="flex gap-10 items-center justify-center">
-      <div class="rounded-full text-black btn flex items-center bg-switcher">
-        <a @click="switchPeriod()" v-bind:class="monthlyCss()">
-          <span>{{ $t('pricing.periodToggle.monthly') }}</span>
-        </a>
-        <a @click="switchPeriod()" v-bind:class="yearlyCss()">
-          <p>{{ $t('pricing.periodToggle.yearly') }}</p>
-          <p class="text-sm">{{ $t('pricing.periodToggle.savePercent') }}</p>
-        </a>
-      </div>
+    <PricingControls
+      v-model:yearly="yearly"
+      :currency="country"
+      @update:currency="setCurrency"
+    />
 
-      <div class="rounded-full text-black btn flex items-center bg-switcher">
-        <a @click="switchCurrency()" v-bind:class="usdCss()">
-          <span>{{ $t('pricing.currencyToggle.usd') }}</span>
-        </a>
-        <a @click="switchCurrency()" v-bind:class="eurCss()">
-          <p>{{ $t('pricing.currencyToggle.eur') }}</p>
-        </a>
-      </div>
-    </div>
-
-    <PricingOverview :currency="currency"
-                     :period="yearly" />
+    <PricingOverview
+      :currency="country"
+      :period="yearly"
+      source="pricing"
+    />
 
     <div class="text-center">
       <a href="#features" class="btn btn-round rounded-full">
@@ -43,8 +31,7 @@
       <p>{{ $t('pricing.paidFeatures.lead') }}</p>
     </div>
 
-    <PricingPaidFeatures :currency="currency" />
-
+    <PricingPaidFeatures :currency="country" :period="yearly" />
   </Section>
 
   <Section id="premium">
@@ -54,20 +41,17 @@
     </div>
 
     <PricingPremiumFeatures />
-
   </Section>
 
   <Section id="faq">
     <h2 class="text-purple">{{ $t('pricing.faqTitle') }}</h2>
 
     <PricingFaq :faqs="faq?.items ?? []" />
-
   </Section>
-
 </template>
 
 <script setup lang="ts">
-const runtimeConfig = useRuntimeConfig();
+import { SOFTWARE_APP_SCHEMA } from '~/composables/useSeo'
 
 const { pricingFaqCollection } = useLocaleData()
 const { locale } = useI18n()
@@ -76,47 +60,11 @@ const { data: faq } = await useAsyncData(`pricing-faq-${locale.value}`, () =>
 )
 
 const stripHtml = (html: string) => html.replace(/<[^>]*>/g, '')
-const { country } = asyncCurrency();
-const currency = ref(defaultCurrency());
-const monthly = ref(false);
-const yearly = ref(true);
-
-function defaultCurrency() {
-  if (country.value == 'EUR') {
-    return 'eur';
-  }
-  return 'usd';
-}
-function switchPeriod() {
-  monthly.value = !monthly.value;
-  yearly.value = !yearly.value;
-}
-function switchCurrency() {
-  currency.value = currency.value === 'usd' ? 'eur' : 'usd';
-  country.value = currency.value.toUpperCase();
-}
-function monthlyCss() {
-  let css = 'rounded-full h-16 w-32 flex  justify-center items-center cursor-pointer  transition-colors duration-200';
-  return monthly.value ? css + ' bg-purple text-white' : css;
-}
-function yearlyCss() {
-  let css = 'rounded-full h-16 w-32 flex justify-center flex-col cursor-pointer transition-colors duration-200';
-  return yearly.value ? css + ' bg-purple text-white' : css;
-}
-
-function eurCss() {
-  let css = 'rounded-full h-16 w-32 flex  justify-center items-center cursor-pointer  transition-colors duration-200';
-  return currency.value === 'eur' ? css + ' bg-purple text-white' : css;
-}
-function usdCss() {
-  let css = 'rounded-full h-16 w-32 flex justify-center flex-col cursor-pointer transition-colors duration-200';
-  return currency.value == 'usd' ? css + ' bg-purple text-white' : css;
-}
-
-import { SOFTWARE_APP_SCHEMA } from '~/composables/useSeo'
+const { country, setCurrency } = asyncCurrency()
+const yearly = ref(true)
 
 useSeo({
-  title: 'Kanka Plans & Pricing - Worldbuilding Tool Subscriptions ',
+  title: 'Kanka Plans & Pricing - Worldbuilding Tool Subscriptions',
   description: 'Choose from Kanka\'s free Kobold plan or paid tiers from $4.99/month. Unlock premium campaigns, larger file sizes, and an ad-free worldbuilding experience.',
   path: '/pricing',
   schemas: [

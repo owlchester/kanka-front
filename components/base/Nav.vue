@@ -77,6 +77,31 @@
         </div>
 
         <div class="gap-2.5 items-center hidden lg:flex shrink-0">
+            <div class="relative group mr-1">
+                <button
+                    type="button"
+                    class="link text-sm font-medium uppercase whitespace-nowrap flex items-center gap-1 px-2 py-2"
+                    :aria-label="$t('nav.language', 'Change language')"
+                >
+                    <i class="fa-solid fa-globe text-base" aria-hidden="true"></i>
+                    <span>{{ locale }}</span>
+                    <i class="fa-regular fa-chevron-down text-xs" aria-hidden="true"></i>
+                </button>
+                <div class="hidden group-hover:block group-focus-within:block absolute right-0 top-full w-44 rounded-xl bg-white shadow-lg border border-light/40 p-2 z-50">
+                    <div class="flex flex-col gap-1 text-sm">
+                        <NuxtLink
+                            v-for="loc in localeObjects"
+                            :key="loc.code"
+                            :to="localeSwitchTarget(loc.code)"
+                            class="link px-3 py-1.5 rounded hover:bg-purple/5 flex items-center justify-between"
+                            :class="loc.code === locale ? 'font-bold text-purple bg-purple/5' : ''"
+                            @click="closeSidebar()"
+                        >
+                            <span>{{ loc.name }}</span>
+                        </NuxtLink>
+                    </div>
+                </div>
+            </div>
             <a
                 :href="`${runtimeConfig.app}/login`"
                 rel="nofollow"
@@ -102,7 +127,7 @@
             ></i>
         </div>
         <div
-            class="fixed top-0 bottom-0 left-0 right-0 px-5 w-full bg-white"
+            class="fixed top-0 bottom-0 left-0 right-0 px-5 w-full bg-white overflow-y-auto z-50"
             v-if="open"
         >
             <div class="h-32 flex justify-end items-center" @click="toggle()">
@@ -164,6 +189,19 @@
                     {{ $t('nav.learn', 'Learning Hub') }}
                 </NuxtLink>
 
+                <div class="flex flex-wrap justify-center gap-2 pt-2">
+                    <NuxtLink
+                        v-for="loc in localeObjects"
+                        :key="loc.code"
+                        :to="localeSwitchTarget(loc.code)"
+                        class="px-3 py-1 rounded-full text-sm border"
+                        :class="loc.code === locale ? 'bg-purple text-white border-purple' : 'border-light/50 text-dark'"
+                        @click="closeSidebar()"
+                    >
+                        {{ loc.name }}
+                    </NuxtLink>
+                </div>
+
                 <a
                     :href="`${runtimeConfig.app}/login`"
                     rel="nofollow"
@@ -181,8 +219,24 @@
         </div>
     </nav>
 </template>
-<script setup type="ts">
+<script setup lang="ts">
+const { locale, locales } = useI18n()
+const route = useRoute()
 const localePath = useLocalePath()
+const switchLocalePath = useSwitchLocalePath()
+const UNTRANSLATED_PATHS = new Set(['/privacy-policy', '/terms-and-conditions'])
+const localeSwitchTarget = (code: string) => {
+  if (UNTRANSLATED_PATHS.has(route.path)) {
+    return localePath('/', code as any)
+  }
+  return switchLocalePath(code as any) || localePath('/', code as any)
+}
+const localeObjects = computed(() =>
+  (locales.value as Array<{ code: string; name?: string }>).map(l => ({
+    code: l.code,
+    name: l.name ?? l.code,
+  }))
+)
 const runtimeConfig = useRuntimeConfig().public
 const navRegisterUrl = useRegisterUrl('nav')
 const navMobileRegisterUrl = useRegisterUrl('nav_mobile')

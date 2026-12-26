@@ -13,7 +13,8 @@
     "useCases": "Use Cases",
     "guides": "Worldbuilding Guides",
     "learn": "Learning Hub",
-    "skipToContent": "Skip to content"
+    "skipToContent": "Skip to content",
+    "language": "Change language"
   },
   "footer": {
     "tagline1": "Made with ❤️ in Geneva, Switzerland",
@@ -69,7 +70,8 @@
       "terms": "Terms",
       "security": "Security",
       "pressKit": "Press kit"
-    }
+    },
+    "languages": "Languages"
   },
   "pricing": {
     "hero": {
@@ -79,11 +81,14 @@
     "periodToggle": {
       "monthly": "Monthly",
       "yearly": "Yearly",
-      "savePercent": "save 17%"
+      "savePercent": "save 17%",
+      "label": "Billing period"
     },
     "currencyToggle": {
       "usd": "USD",
-      "eur": "EUR"
+      "eur": "EUR",
+      "label": "Currency",
+      "brl": "BRL"
     },
     "comparePlans": "Compare plans",
     "paidFeatures": {
@@ -186,7 +191,8 @@
     "popular": "Popular",
     "bestValue": "Best value",
     "learnMore": "Learn more",
-    "startFree": "Start for free"
+    "startFree": "Start for free",
+    "startWithPlan": "Start free with {tier}"
   },
   "index": {
     "hero": {
@@ -282,7 +288,8 @@
       "campaignManager": "D&D Campaign Manager",
       "ttrpgTools": "TTRPG Tools for GMs",
       "useCasesTitle": "Use Cases",
-      "guidesTitle": "Guides & Comparisons"
+      "guidesTitle": "Guides & Comparisons",
+      "learnCharacters": "Characters & NPCs guide"
     }
   },
   "features": {
@@ -502,7 +509,9 @@
     "previousPage": "Previous page",
     "nextPage": "Next page",
     "featuredLabel": "This campaign is featured",
-    "viewSpotlight": "View spotlight"
+    "viewSpotlight": "View spotlight",
+    "ctaTitle": "Build your own world in Kanka",
+    "ctaBody": "Keep your campaign private for your players or publish it for the community — unlimited entries, free forever."
   },
   "worldbuilding": {
     "title": "Build a world that finally stays consistent.",
@@ -820,7 +829,9 @@
     "loading": "Loading...",
     "noResults": "No featured campaigns yet. Apply to have your shows up here!",
     "previousPage": "Previous page",
-    "nextPage": "Next page"
+    "nextPage": "Next page",
+    "ctaTitle": "Inspired? Build your own world for free",
+    "ctaBody": "Create unlimited characters, maps, timelines, and lore — private for your table or public for the world."
   },
   "roadmap": {
     "title": "Roadmap",
@@ -892,7 +903,9 @@
     "title": "Worldbuilding Guides",
     "lead": "Guides to help you start and grow your worldbuilding projects.",
     "readGuide": "Read guide",
-    "noResults": "No worldbuilding guides yet. Check back soon!"
+    "noResults": "No worldbuilding guides yet. Check back soon!",
+    "ctaTitle": "Ready to build your world?",
+    "ctaBody": "Organize your characters, locations, timelines, and maps in one free workspace."
   },
   "learnIndex": {
     "title": "Learn",
@@ -1073,5 +1086,10 @@
     "backToLearn": "Back to Learn",
     "backToGuides": "Back to Worldbuilding Guides",
     "backToUseCases": "Back to Use Cases"
+  },
+  "learnCta": {
+    "title": "Put this into practice in Kanka",
+    "body": "Create unlimited characters, locations, maps, timelines, and private GM notes — free forever, no credit card required.",
+    "button": "Start your free campaign"
   }
 }

@@ -98,11 +98,42 @@
                     <p>{{ $t('footer.copyright') }}</p>
                 </div>
             </div>
+
+            <div class="border-t border-light/20 pt-6 flex flex-wrap items-center justify-center lg:justify-between gap-4 text-sm">
+                <span class="text-xs opacity-80">{{ $t('footer.languages', 'Languages') }}:</span>
+                <div class="flex flex-wrap items-center justify-center gap-3">
+                    <NuxtLink
+                        v-for="loc in localeObjects"
+                        :key="loc.code"
+                        :to="localeSwitchTarget(loc.code)"
+                        class="hover:underline transition-opacity"
+                        :class="loc.code === locale ? 'text-white font-semibold underline' : 'opacity-80 hover:opacity-100'"
+                    >
+                        {{ loc.name }}
+                    </NuxtLink>
+                </div>
+            </div>
         </div>
     </footer>
 </template>
 
-<script setup type="ts">
+<script setup lang="ts">
 const runtimeConfig = useRuntimeConfig().public
+const route = useRoute()
 const localePath = useLocalePath()
+const switchLocalePath = useSwitchLocalePath()
+const { locale, locales } = useI18n()
+const UNTRANSLATED_PATHS = new Set(['/privacy-policy', '/terms-and-conditions'])
+const localeSwitchTarget = (code: string) => {
+  if (UNTRANSLATED_PATHS.has(route.path)) {
+    return localePath('/', code as any)
+  }
+  return switchLocalePath(code as any) || localePath('/', code as any)
+}
+const localeObjects = computed(() =>
+  (locales.value as Array<{ code: string; name?: string }>).map(l => ({
+    code: l.code,
+    name: l.name ?? l.code,
+  }))
+)
 </script>

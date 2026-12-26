@@ -96,7 +96,12 @@
 
   <Section id="pricing">
     <h2 class="text-purple">{{ $t('index.pricing.title') }}</h2>
-    <PricingOverview currency="usd" :period="true" />
+    <PricingControls
+      v-model:yearly="yearly"
+      :currency="country"
+      @update:currency="setCurrency"
+    />
+    <PricingOverview :currency="country" :period="yearly" :source="`${slug}_pricing`" />
   </Section>
 
   <Section id="team">
@@ -180,4 +185,6 @@ const { data: faq } = await useAsyncData(`${props.slug}-faq-${locale.value}`, ()
 )
 
 const bottomRegisterUrl = useRegisterUrl(`${props.slug}_bottom`)
+const { country, setCurrency } = asyncCurrency()
+const yearly = ref(true)
 </script>

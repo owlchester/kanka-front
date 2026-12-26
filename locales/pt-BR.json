@@ -13,7 +13,8 @@
     "useCases": "Casos de uso",
     "guides": "Guias de Worldbuilding",
     "learn": "Central de aprendizado",
-    "skipToContent": "Ir para o conteúdo"
+    "skipToContent": "Ir para o conteúdo",
+    "language": "Mudar idioma"
   },
   "footer": {
     "tagline1": "Feito com ❤️ em Genebra, Suíça",
@@ -69,7 +70,8 @@
       "terms": "Termos",
       "security": "Segurança",
       "pressKit": "Kit de imprensa"
-    }
+    },
+    "languages": "Idiomas"
   },
   "pricing": {
     "hero": {
@@ -79,11 +81,14 @@
     "periodToggle": {
       "monthly": "Mensal",
       "yearly": "Anual",
-      "savePercent": "economize 17%"
+      "savePercent": "economize 17%",
+      "label": "Período de cobrança"
     },
     "currencyToggle": {
       "usd": "USD",
-      "eur": "EUR"
+      "eur": "EUR",
+      "label": "Moeda",
+      "brl": "BRL"
     },
     "comparePlans": "Comparar planos",
     "paidFeatures": {
@@ -186,7 +191,8 @@
     "popular": "Popular",
     "bestValue": "Melhor custo-benefício",
     "learnMore": "Saiba mais",
-    "startFree": "Comece grátis"
+    "startFree": "Comece grátis",
+    "startWithPlan": "Comece grátis com {tier}"
   },
   "index": {
     "hero": {
@@ -282,7 +288,8 @@
       "campaignManager": "Gerenciador de Campanhas D&D",
       "ttrpgTools": "Ferramentas para Mestres",
       "useCasesTitle": "Casos de uso",
-      "guidesTitle": "Guias e comparativos"
+      "guidesTitle": "Guias e comparativos",
+      "learnCharacters": "Guia de personagens e NPCs"
     }
   },
   "features": {
@@ -502,7 +509,9 @@
     "previousPage": "Página anterior",
     "nextPage": "Próxima página",
     "featuredLabel": "Esta campanha está em destaque",
-    "viewSpotlight": "Ver vitrine"
+    "viewSpotlight": "Ver vitrine",
+    "ctaTitle": "Cria teu próprio mundo no Kanka",
+    "ctaBody": "Mantém tua campanha privada para tua mesa ou publica para a comunidade — entradas ilimitadas, grátis para sempre."
   },
   "worldbuilding": {
     "title": "Construa um mundo que finalmente se mantém consistente.",
@@ -820,7 +829,9 @@
     "loading": "Carregando...",
     "noResults": "Nenhuma campanha em destaque ainda. Candidata-se para aparecer aqui!",
     "previousPage": "Página anterior",
-    "nextPage": "Próxima página"
+    "nextPage": "Próxima página",
+    "ctaTitle": "Inspirado? Cria teu mundo de graça",
+    "ctaBody": "Cria personagens, mapas, linhas do tempo e lore sem limite — privado para teu grupo ou público para todos."
   },
   "roadmap": {
     "title": "Roadmap",
@@ -892,7 +903,9 @@
     "title": "Guias de worldbuilding",
     "lead": "Guias para te ajudar a iniciar e desenvolver os teus projetos de worldbuilding.",
     "readGuide": "Ler guia",
-    "noResults": "Nenhum guia de worldbuilding ainda. Volte em breve!"
+    "noResults": "Nenhum guia de worldbuilding ainda. Volte em breve!",
+    "ctaTitle": "Pronto para criar teu mundo?",
+    "ctaBody": "Organiza teus personagens, locais, linhas do tempo e mapas em um único espaço gratuito."
   },
   "learnIndex": {
     "title": "Aprender",
@@ -1179,5 +1192,10 @@
     "backToLearn": "Voltar ao centro de aprendizado",
     "backToGuides": "Voltar aos guias de worldbuilding",
     "backToUseCases": "Voltar aos casos de uso"
+  },
+  "learnCta": {
+    "title": "Coloca isso em prática no Kanka",
+    "body": "Cria personagens, locais, mapas, linhas do tempo e notas privadas de mestre sem limite — grátis para sempre, sem cartão de crédito.",
+    "button": "Começa tua campanha grátis"
   }
 }

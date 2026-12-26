@@ -1,4 +1,4 @@
-Sitemap: https://kanka.io/sitemap.xml
+Sitemap: https://kanka.io/sitemap_index.xml
 
 User-agent: *
 Allow: /

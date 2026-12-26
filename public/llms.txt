@@ -22,6 +22,12 @@ Kanka is available at https://kanka.io. The web app is at https://app.kanka.io.
 
 - [Start Creating Your World](https://kanka.io/worldbuilding-guides/start-creating-your-world)
 - [How Much Worldbuilding Do You Really Need?](https://kanka.io/worldbuilding-guides/how-much-worldbuilding-do-you-really-need)
+- [How to Organize a D&D 5e Campaign](https://kanka.io/worldbuilding-guides/dnd-5e-campaign-manager-guide)
+- [Running a Pathfinder 2e Campaign](https://kanka.io/worldbuilding-guides/pathfinder-2e-campaign-manager-guide)
+- [Session 0 Checklist & Free Template](https://kanka.io/worldbuilding-guides/session-0-checklist-and-template)
+- [Free RPG NPC Template](https://kanka.io/worldbuilding-guides/npc-character-sheet-template)
+- [Worldbuilding Bible Template](https://kanka.io/worldbuilding-guides/worldbuilding-bible-template)
+- [Fantasy Calendar Worldbuilding Guide](https://kanka.io/worldbuilding-guides/fantasy-calendar-worldbuilding-guide)
 - [All guides](https://kanka.io/worldbuilding-guides)
 
 ## About

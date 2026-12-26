@@ -13,7 +13,8 @@
     "campaignManager": "D&D Kampagnen-Manager",
     "useCases": "Anwendungsfälle",
     "guides": "Worldbuilding-Guides",
-    "learn": "Lernzentrum"
+    "learn": "Lernzentrum",
+    "language": "Sprache ändern"
   },
   "footer": {
     "tagline1": "Mit ❤️ aus Genf.",
@@ -69,7 +70,8 @@
       "terms": "Nutzungsbedingungen",
       "security": "Sicherheit",
       "pressKit": "Pressemappe"
-    }
+    },
+    "languages": "Sprachen"
   },
   "pricing": {
     "hero": {
@@ -79,11 +81,14 @@
     "periodToggle": {
       "monthly": "Monatlich",
       "yearly": "Jährlich",
-      "savePercent": "−17 %"
+      "savePercent": "−17 %",
+      "label": "Abrechnungszeitraum"
     },
     "currencyToggle": {
       "usd": "USD",
-      "eur": "EUR"
+      "eur": "EUR",
+      "label": "Währung",
+      "brl": "BRL"
     },
     "comparePlans": "Tarife vergleichen",
     "paidFeatures": {
@@ -186,7 +191,8 @@
     "popular": "Beliebt",
     "bestValue": "Bestes Preis-Leistungs-Verhältnis",
     "learnMore": "Mehr erfahren",
-    "startFree": "Kostenlos registrieren"
+    "startFree": "Kostenlos registrieren",
+    "startWithPlan": "Kostenlos starten ({tier})"
   },
   "index": {
     "hero": {
@@ -282,7 +288,8 @@
       "campaignManager": "D&D Kampagnen-Manager",
       "ttrpgTools": "TTRPG-Tools für SLs",
       "useCasesTitle": "Anwendungsfälle",
-      "guidesTitle": "Guides & Vergleiche"
+      "guidesTitle": "Guides & Vergleiche",
+      "learnCharacters": "Leitfaden für Charaktere & NSCs"
     }
   },
   "features": {
@@ -538,7 +545,9 @@
       "superhero": "Superhelden",
       "urban-fantasy": "Urban Fantasy",
       "western": "Western"
-    }
+    },
+    "ctaTitle": "Erstelle deine eigene Welt in Kanka",
+    "ctaBody": "Halte deine Kampagne privat für deine Gruppe oder teile sie mit der Community — unbegrenzte Einträge, für immer kostenlos."
   },
   "worldbuilding": {
     "title": "Behalte den Überblick über deine Welt",
@@ -856,7 +865,9 @@
     "loading": "Kampagnen werden geladen …",
     "noResults": "Hier sind noch keine Kampagnen zu sehen. Du kannst deine eigene vorschlagen.",
     "previousPage": "Vorherige Seite",
-    "nextPage": "Nächste Seite"
+    "nextPage": "Nächste Seite",
+    "ctaTitle": "Inspiriert? Baue deine Welt kostenlos",
+    "ctaBody": "Erstelle unbegrenzt Charaktere, Karten, Zeitlinien und Lore — privat für deinen Spieltisch oder öffentlich für alle."
   },
   "roadmap": {
     "title": "Roadmap",
@@ -928,7 +939,9 @@
     "title": "Leitfäden zum Weltenbau",
     "lead": "Wie fängst du mit deiner Welt an und was brauchst du für die erste Runde? Hier findest du Beispiele für beides.",
     "readGuide": "Leitfaden lesen",
-    "noResults": "Hier gibt es noch keine Leitfäden."
+    "noResults": "Hier gibt es noch keine Leitfäden.",
+    "ctaTitle": "Bereit, deine Welt zu bauen?",
+    "ctaBody": "Organisiere deine Charaktere, Orte, Zeitlinien und Karten in einem kostenlosen Arbeitsbereich."
   },
   "learnIndex": {
     "title": "Anleitungen für Kanka",
@@ -1215,5 +1228,10 @@
     },
     "ctaLink": "Starte deine Welt kostenlos in Kanka",
     "trailing": "Sind wir voreingenommen? Klar, wir haben Kanka gebaut. Schau dir trotzdem die Tabelle unten an und versuch uns zu sagen, dass wir nicht den besten kostenlosen Tarif haben."
+  },
+  "learnCta": {
+    "title": "Setze es direkt in Kanka um",
+    "body": "Erstelle unbegrenzt Charaktere, Orte, Karten, Zeitlinien und private SL-Notizen — für immer kostenlos, ohne Kreditkarte.",
+    "button": "Kostenlose Kampagne starten"
   }
 }
