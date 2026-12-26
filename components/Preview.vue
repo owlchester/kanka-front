@@ -10,7 +10,7 @@
           :preload="preload"
           :width="width"
           :height="height"
-          class="rounded cursor-pointer overflow-hidden"
+          class="max-w-full rounded-lg cursor-pointer overflow-hidden"
           @click="showFullscreen = true"
       />
       <img
@@ -21,7 +21,7 @@
           class="max-h-96 mx-auto rounded shadow-lg cursor-pointer"
           @click="showFullscreen = true"
       />
-      <figcaption class="text-light text-sm text-center">
+      <figcaption class="text-slate-600 text-sm text-center">
         <slot />
       </figcaption>
     </figure>
@@ -70,7 +70,7 @@ export default {
   },
   methods: {
     previewClass() {
-      let base = 'max-w-3xl mx-auto p-2 flex flex-col gap-3 overflow-hidden justify-center items-center align-center';
+      let base = 'w-full max-w-3xl mx-auto p-2 flex flex-col gap-3 overflow-hidden justify-center items-center align-center';
       return this.css ? base + ' ' + this.css : base;
     },
 

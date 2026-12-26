@@ -4,8 +4,7 @@
       :lead="$t('comparison.lead')" />
 
 
-  <Section align="left">
-
+  <article class="reading comparison">
     <h2 class="text-purple">{{ $t('comparison.tableTitle', 'At a glance: Kanka vs World Anvil') }}</h2>
     <ComparisonTable competitor="World Anvil" :rows="comparisonRows" />
 
@@ -92,7 +91,7 @@
     <h2 class="text-purple">{{ $t('comparison.conclusionTitle') }}</h2>
       <p>{{ $t('comparison.conclusionBody') }}</p>
 
-  </Section>
+  </article>
 
   <Section>
       <Testimonial
@@ -129,16 +128,16 @@
   <Section>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
-      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-notion')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
       </NuxtLink>
     </div>

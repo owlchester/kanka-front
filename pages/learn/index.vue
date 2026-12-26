@@ -35,18 +35,15 @@ useSeo({
     <BaseHero :title="$t('learnIndex.title')" :lead="$t('learnIndex.lead')" />
 
     <Section>
-        <div v-if="articles?.length" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10">
-            <div
+        <div v-if="articles?.length" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+            <ArticleCard
                 v-for="article in articles"
                 :key="article.path"
-                class="rounded border flex flex-col gap-3 p-4"
-            >
-                <NuxtLink :to="contentPath(article.path)" class="link">
-                    <h2 class="text-purple">{{ article.title }}</h2>
-                </NuxtLink>
-                <p class="grow">{{ article.description }}</p>
-                <NuxtLink :to="contentPath(article.path)" class="btn-round rounded-full">{{ $t('learnIndex.readArticle') }}</NuxtLink>
-            </div>
+                :to="contentPath(article.path)"
+                :title="article.title"
+                :description="article.description"
+                :label="$t('learnIndex.readArticle')"
+            />
         </div>
         <p v-else>{{ $t('learnIndex.noResults') }}</p>
     </Section>

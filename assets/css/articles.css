@@ -1,0 +1,118 @@
+/* Shared rhythm for Markdown and hand-written comparisons. */
+.reading {
+  @apply text-slate-800;
+  font-size: clamp(1rem, .94rem + .25vw, 1.125rem);
+  line-height: 1.78;
+  overflow-wrap: anywhere;
+}
+
+.reading :is(p, li) {
+  line-height: inherit;
+}
+
+.reading > :is(p, ul, ol, blockquote, figure, hr, pre, div) {
+  margin-block: 1.1em;
+}
+
+.reading > h2 {
+  @apply text-purple;
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  line-height: 1.25;
+  margin-block: 1.6em .5em;
+}
+
+.reading > h3,
+.reading > div > h3 {
+  @apply font-bold text-dark;
+  font-size: clamp(1.2rem, 1.1rem + .5vw, 1.5rem);
+  line-height: 1.35;
+  margin-block: 1.4em .5em;
+}
+
+.reading :is(h2, h3, h4) a {
+  font-weight: inherit;
+}
+
+.reading > :first-child,
+.reading > :is(h2, h3, h4) + *,
+.reading div > h3:first-child {
+  margin-top: 0;
+}
+
+.reading > :last-child {
+  margin-bottom: 0;
+}
+
+.reading :is(p, li) a {
+  @apply font-medium text-indigo-700 underline decoration-indigo-300 underline-offset-4 hover:decoration-current;
+}
+
+.reading :is(ul, ol) {
+  margin-inline-start: 0;
+  padding-inline-start: 1.4em;
+}
+
+.reading li::marker {
+  @apply text-purple;
+}
+
+.reading :not(pre) > code {
+  @apply rounded bg-indigo-50 px-1 py-0.5 text-purple;
+}
+
+.reading blockquote {
+  @apply border-l-4 border-purple/60 bg-indigo-50/60 px-5 py-3 font-normal not-italic;
+}
+
+.reading blockquote p {
+  margin-block: .5em;
+}
+
+.reading figure :is(img, picture, p) {
+  margin: 0;
+}
+
+.reading figcaption {
+  @apply text-sm text-slate-600;
+}
+
+.reading.prose table {
+  @apply block overflow-x-auto text-base;
+  overflow-wrap: normal;
+}
+
+.reading.prose table :is(td, th) {
+  @apply min-w-32 p-3 align-top;
+}
+
+.reading.prose th,
+.comparison-table thead th {
+  @apply bg-indigo-50 text-dark;
+}
+
+/* Keep text narrow while giving comparison tables room for their columns. */
+.comparison {
+  @apply mx-auto max-w-5xl px-5 py-10 md:py-14;
+}
+
+.comparison > :not(.comparison-table, .fixed) {
+  max-width: 45.5rem;
+  margin-inline: auto;
+}
+
+.comparison > h2:has(+ .comparison-table) {
+  max-width: none;
+}
+
+.comparison > .comparison-table {
+  @apply overflow-x-auto rounded-xl border border-light/50;
+  overflow-wrap: anywhere;
+}
+
+.comparison-table table :is(th, td) {
+  @apply px-4 py-3 text-left align-top;
+}
+
+.comparison-table tbody {
+  @apply text-base leading-relaxed text-slate-800;
+}

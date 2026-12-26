@@ -1,6 +1,6 @@
 <template>
-  <div class="my-8 rounded-xl border border-purple/25 bg-purple/5 p-6 sm:p-8 flex flex-col gap-4 text-left">
-    <div class="flex flex-wrap items-center gap-2">
+  <div class="rounded-xl border border-purple/25 bg-purple/5 p-6 sm:p-8 flex flex-col gap-4 text-left">
+    <div class="flex flex-col items-start gap-2">
       <span class="inline-block rounded-full bg-purple text-white text-xs font-semibold uppercase tracking-wide px-3 py-1">
         {{ $t('switcherCallout.badge', 'Free importer included') }}
       </span>

@@ -40,6 +40,7 @@ export default defineNuxtConfig({
   css: [
     "~/assets/css/colors.css",
     "~/assets/css/fonts.css",
+    "~/assets/css/articles.css",
     "~/assets/fontawesome/css/fontawesome.css",
     "~/assets/fontawesome/css/solid.css",
   ],

@@ -18,7 +18,7 @@ export default {
   },
   methods: {
     iconCss() {
-      return this.icon + ' text-lg ';
+      return this.icon + ' text-4xl ';
     }
   }
 }

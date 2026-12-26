@@ -1,5 +1,7 @@
 {
   "nav": {
+    "menu": "Menü",
+    "closeMenu": "Menü schliessen",
     "features": "Funktionen",
     "pricing": "Preise",
     "campaigns": "Öffentliche Kampagnen",
@@ -39,6 +41,7 @@
     },
     "resources": {
       "title": "Ressourcen",
+      "compare": "Vergleiche",
       "comparison": "Kanka und World Anvil im Vergleich",
       "comparisonObsidian": "Kanka und Obsidian im Vergleich",
       "comparisonLegendKeeper": "Kanka und LegendKeeper im Vergleich",
@@ -131,7 +134,7 @@
         "f3": "Über neue Funktionen abstimmen",
         "f4": "Privater Discord-Kanal",
         "f5": "Ohne Werbung",
-        "f6": "Bei neuen Funktionen auf Discord mitreden",
+        "f6": "Eine Idee ganz nach oben auf die Roadmap heben",
         "f7": "Zugang zum MCP-Server",
         "f8": "1 eigener Domainname"
       }
@@ -150,7 +153,8 @@
       "campaignImporter": "Kampagnen importieren",
       "mcp": "Zugang zum MCP-Server",
       "customDomain": "Eigene Domainnamen",
-      "csvMarkdownImporter": "CSV- und Markdown-Import"
+      "csvMarkdownImporter": "CSV- und Markdown-Import",
+      "roadmapChampion": "Eine Idee ganz nach oben auf die Roadmap heben"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Standardkampagne",
@@ -1379,7 +1383,7 @@
       "a4": "Nein. Kanka trainiert niemals KI-Modelle mit deinen Inhalten und zwingt dir keine KI-Funktionen auf. MCP ist zu 100% Opt-in."
     },
     "ctaTitle": "Bereit, deine Welt per MCP zu verbinden?",
-    "ctaBody": "Starte kostenlos mit Kobold oder wähle direkt Wyvern für vollen Lese-/Schreib-MCP-Server, 3 Premium-Kampagnen und 25 MiB Uploads.",
+    "ctaBody": "Starte kostenlos mit Kobold oder wähle direkt Wyvern für vollen Lese-/Schreib-MCP-Server, 3 Premium-Kampagnen und 50 MiB Uploads.",
     "seePricing": "Alle Tarife & Preise ansehen"
   },
   "vttCompanion": {

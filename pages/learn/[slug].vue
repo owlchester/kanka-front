@@ -67,53 +67,43 @@ useSeoMeta({ ogType: 'article' })
 </script>
 
 <template>
-    <div v-if="article">
-        <BaseHero :title="article.title" :lead="article.description" />
+    <ArticleLayout
+        v-if="article"
+        :title="article.title"
+        :lead="article.description"
+        :author="article.author"
+        :date-published="article.datePublished"
+        :back-to="localePath('/learn')"
+        :back-label="$t('article.backToLearn', 'Back to Learn')"
+        :related-title="$t('article.relatedArticles', 'Related Articles')"
+    >
+        <ContentRenderer :value="article" class="prose reading" />
 
-        <Section align="left">
-          <div class="prose max-w-3xl mx-auto">
-            <p v-if="article.author || article.datePublished" class="text-sm text-gray-500 not-prose">
-              <span v-if="article.author">{{ $t('article.by', 'By') }} <NuxtLink :to="localePath('/about')" class="link">{{ article.author }}</NuxtLink></span>
-              <span v-if="article.author && article.datePublished"> · </span>
-              <time v-if="article.datePublished" :datetime="article.datePublished">{{ new Date(article.datePublished).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}</time>
-            </p>
-            <ContentRenderer :value="article" />
+        <div class="mt-10 rounded-xl border border-purple/20 bg-purple/5 p-6 flex flex-col gap-4 items-start">
+          <h2 class="text-purple text-xl font-bold">{{ $t('learnCta.title', 'Put this into practice in Kanka') }}</h2>
+          <p class="text-dark">{{ $t('learnCta.body', 'Create unlimited characters, locations, maps, timelines, and private GM notes — free forever, no credit card required.') }}</p>
+          <a
+            :href="registerUrl"
+            rel="nofollow"
+            class="btn-round rounded-full"
+            @click="trackRegisterClick('learn_' + (article.tracking ?? slug))"
+          >
+            {{ article.cta || $t('learnCta.button', 'Start your free campaign') }}
+          </a>
+        </div>
 
-            <div class="not-prose mt-10 rounded-xl border border-purple/20 bg-purple/5 p-6 flex flex-col gap-4 items-start">
-              <h2 class="text-purple text-xl font-bold">{{ $t('learnCta.title', 'Put this into practice in Kanka') }}</h2>
-              <p class="text-dark text-sm sm:text-base">{{ $t('learnCta.body', 'Create unlimited characters, locations, maps, timelines, and private GM notes — free forever, no credit card required.') }}</p>
-              <a
-                :href="registerUrl"
-                rel="nofollow"
-                class="btn-round rounded-full"
-                @click="trackRegisterClick('learn_' + (article.tracking ?? slug))"
-              >
-                {{ article.cta || $t('learnCta.button', 'Start your free campaign') }}
-              </a>
-            </div>
-          </div>
-        </Section>
-
-        <Section v-if="related?.length">
-            <h2 class="text-2xl font-bold mb-6 text-purple">{{ $t('article.relatedArticles', 'Related Articles') }}</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div
-                    v-for="item in related"
-                    :key="item.path"
-                    class="rounded border flex flex-col gap-3 p-4"
-                >
-                    <NuxtLink :to="contentPath(item.path)" class="link">
-                        <span class="text-md text-purple font-semibold">{{ item.title }}</span>
-                    </NuxtLink>
-                    <p class="grow text-sm">{{ item.description }}</p>
-                </div>
-            </div>
-        </Section>
-
-        <Section>
-            <NuxtLink :to="localePath('/learn')" class="btn-round rounded-full">&larr; {{ $t('article.backToLearn', 'Back to Learn') }}</NuxtLink>
-        </Section>
-    </div>
+        <template v-if="related?.length" #related>
+            <ArticleCard
+                v-for="item in related"
+                :key="item.path"
+                :to="contentPath(item.path)"
+                :title="item.title"
+                :description="item.description"
+                :label="$t('learnIndex.readArticle')"
+                related
+            />
+        </template>
+    </ArticleLayout>
 
     <div v-else>
         <Section>

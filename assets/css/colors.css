@@ -6,7 +6,7 @@
 .link:focus,
 .link-light:hover,
 .link-light:focus {
-  @apply text-light;
+  @apply text-blue;
 }
 .link.active,
 .link-light.active {
@@ -26,7 +26,7 @@
 }
 
 .btn-round {
-  @apply px-8 py-4 bg-blue text-white text-base font-medium transition-colors duration-200;
+  @apply inline-block max-w-full text-center px-6 py-3 bg-blue text-white text-base font-medium transition-colors duration-200;
 }
 .btn-round:hover,
 .btn-round:focus {
@@ -44,7 +44,7 @@
 .btn-register,
 .btn-login {
   @apply rounded-full text-base;
-  padding: 0.45rem 1.88rem;
+  padding: 0.55rem 1.25rem;
 }
 .btn-register {
   @apply text-white bg-purple;

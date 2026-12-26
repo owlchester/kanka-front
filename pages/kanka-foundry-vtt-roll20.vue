@@ -3,36 +3,20 @@
       :title="$t('vttCompanion.title', 'Kanka + Foundry VTT & Roll20')"
       :lead="$t('vttCompanion.lead', 'Your VTT runs combat, tokens, and dice rolls. Kanka runs your living world, player lore portal, calendars, and session history—so your tabletop stays fast and your campaign stays organized between sessions.')" />
 
-  <Section align="left">
-
+  <article class="reading comparison">
     <h2 class="text-purple">{{ $t('vttCompanion.divisionTitle', 'Why GMs pair Kanka with a Virtual Tabletop') }}</h2>
     <p>{{ $t('vttCompanion.divisionBody1', 'Virtual Tabletops like Foundry VTT and Roll20 are built for running live encounters: tactical battlemaps, dynamic lighting, character sheets, and automated rolls. When you try to cram hundreds of NPCs, world histories, calendars, and player-facing lore into VTT journals, worlds slow down and players can only read notes when the game server is online.') }}</p>
     <p>{{ $t('vttCompanion.divisionBody2', 'Pairing Kanka with your VTT gives each tool the job it does best: Kanka acts as your always-online, searchable campaign wiki and prep hub, while Foundry VTT or Roll20 stays lean and fast for game night.') }}</p>
 
-    <div class="overflow-x-auto w-full my-6 rounded-xl border border-light/40">
-      <table class="w-full text-left border-collapse">
-        <thead>
-          <tr class="border-b border-light/40 text-dark">
-            <th class="py-4 px-5 font-semibold text-sm uppercase tracking-wide text-purple/80">
-              {{ $t('vttCompanion.table.colJob', 'Campaign job') }}
-            </th>
-            <th class="py-4 px-5 font-semibold text-sm uppercase tracking-wide text-purple">
-              Kanka
-            </th>
-            <th class="py-4 px-5 font-semibold text-sm uppercase tracking-wide text-dark/80">
-              {{ $t('vttCompanion.table.colVtt', 'Foundry VTT / Roll20') }}
-            </th>
-          </tr>
-        </thead>
-        <tbody class="divide-y divide-light/30 text-sm md:text-base text-dark">
-          <tr v-for="(row, idx) in divisionRows" :key="idx">
-            <td class="py-4 px-5 font-semibold text-purple align-top">{{ row.job }}</td>
-            <td class="py-4 px-5 bg-purple/5 align-top">{{ row.kanka }}</td>
-            <td class="py-4 px-5 align-top">{{ row.vtt }}</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+    <ArticleTable
+      :headers="[
+        $t('vttCompanion.table.colJob', 'Campaign job'),
+        'Kanka',
+        $t('vttCompanion.table.colVtt', 'Foundry VTT / Roll20'),
+      ]"
+      :rows="divisionRows.map(row => ({ heading: row.job, values: [row.kanka, row.vtt] }))"
+      highlight-first-column
+    />
 
     <h2 class="text-purple">{{ $t('vttCompanion.foundryTitle', 'Using Kanka with Foundry VTT (Kanka-Foundry Module)') }}</h2>
     <p>{{ $t('vttCompanion.foundryBody1', 'Foundry VTT has a popular, actively maintained community module called Kanka-Foundry that connects directly to your Kanka campaign via Kanka’s REST API.') }}</p>
@@ -82,7 +66,7 @@
       :cta="$t('vttCompanion.ctaLink', 'Create your free VTT companion world')"
     />
 
-  </Section>
+  </article>
 
   <Section>
     <h2 class="text-purple">{{ $t('vttCompanion.faqTitle', 'Frequently asked questions') }}</h2>
@@ -100,16 +84,16 @@
   <Section>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
-      <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsWorldAnvil', 'Kanka vs World Anvil') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-notion')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
       </NuxtLink>
     </div>

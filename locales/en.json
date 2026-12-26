@@ -1,5 +1,7 @@
 {
   "nav": {
+    "menu": "Menu",
+    "closeMenu": "Close menu",
     "features": "Features",
     "pricing": "Pricing",
     "campaigns": "Public campaigns",
@@ -39,6 +41,7 @@
     },
     "resources": {
       "title": "Resources",
+      "compare": "Comparisons",
       "comparison": "Kanka vs WorldAnvil",
       "comparisonObsidian": "Kanka vs Obsidian",
       "comparisonLegendKeeper": "Kanka vs LegendKeeper",
@@ -119,7 +122,7 @@
       },
       "wyvern": {
         "f1": "3 active premium campaigns",
-        "f2": "Huge file and map sizes (25 MiB)",
+        "f2": "Huge file and map sizes (50 MiB)",
         "f3": "Vote on the roadmap",
         "f4": "Private Discord channel",
         "f5": "Ad-free experience",
@@ -131,7 +134,7 @@
         "f3": "Vote on the roadmap",
         "f4": "Private Discord channel",
         "f5": "Ad-free experience",
-        "f6": "High impact of future features (through Discord)",
+        "f6": "Champion an idea to the top of the roadmap",
         "f7": "MCP server access",
         "f8": "1 custom domain name"
       }
@@ -150,13 +153,14 @@
       "campaignImporter": "Campaign importer",
       "mcp": "MCP server access",
       "customDomain": "Custom domain names",
-      "csvMarkdownImporter": "CSV and Markdown importer"
+      "csvMarkdownImporter": "CSV and Markdown importer",
+      "roadmapChampion": "Champion an idea to the top of the roadmap"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Standard campaign",
-      "premiumCampaigns": "Premium campaigns",
-      "wyvernsCol": "Wyverns *",
-      "elementalsCol": "Elementals *",
+      "premiumCampaigns": "Premium campaign",
+      "wyvernsCol": "Wyvern *",
+      "elementalsCol": "Elemental *",
       "maxEntries": "Maximum number of entries",
       "maxCategories": "Maximum number of custom categories",
       "maxMembers": "Maximum number of members",

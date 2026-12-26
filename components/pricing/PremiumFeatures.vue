@@ -119,7 +119,7 @@
         10 MiB
       </td>
       <td>
-        25 MiB
+        50 MiB
       </td>
       <td>
         100 MiB

@@ -1,5 +1,7 @@
 {
   "nav": {
+    "menu": "Menu",
+    "closeMenu": "Fermer le menu",
     "features": "Fonctionnalités",
     "pricing": "Tarifs",
     "campaigns": "Campagnes publiques",
@@ -39,6 +41,7 @@
     },
     "resources": {
       "title": "Ressources",
+      "compare": "Comparatifs",
       "comparison": "Comparer Kanka et World Anvil",
       "comparisonObsidian": "Comparer Kanka et Obsidian",
       "comparisonLegendKeeper": "Comparer Kanka et LegendKeeper",
@@ -131,7 +134,7 @@
         "f3": "Vote sur les idées à développer",
         "f4": "Salon Discord privé",
         "f5": "Sans publicité",
-        "f6": "Participe aux choix de développement sur Discord",
+        "f6": "Propulse une idée en haut de la feuille de route",
         "f7": "Accès au serveur MCP",
         "f8": "1 nom de domaine personnalisé"
       }
@@ -150,7 +153,8 @@
       "campaignImporter": "Import de campagnes",
       "mcp": "Accès au serveur MCP",
       "customDomain": "Noms de domaine personnalisés",
-      "csvMarkdownImporter": "Import CSV et Markdown"
+      "csvMarkdownImporter": "Import CSV et Markdown",
+      "roadmapChampion": "Propulse une idée en haut de la feuille de route"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Campagne standard",
@@ -1379,7 +1383,7 @@
       "a4": "Non. Kanka n’entraîne jamais de modèles IA sur tes contenus et n’impose aucune fonction IA dans tes campagnes. MCP est 100% opt-in."
     },
     "ctaTitle": "Prêt à connecter ton monde à MCP?",
-    "ctaBody": "Commence ta campagne gratuitement sur Kobold, ou passe à Wyvern pour débloquer le serveur MCP lecture/écriture complet, 3 campagnes premium et 25 MiB d’envoi.",
+    "ctaBody": "Commence ta campagne gratuitement sur Kobold, ou passe à Wyvern pour débloquer le serveur MCP lecture/écriture complet, 3 campagnes premium et 50 MiB d’envoi.",
     "seePricing": "Voir tous les plans et tarifs"
   },
   "vttCompanion": {

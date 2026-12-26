@@ -112,7 +112,7 @@
 
   <Section id="cta">
     <h2 class="text-purple">{{ $t('mcpPage.ctaTitle', 'Ready to connect your world to MCP?') }}</h2>
-    <p class="lg:max-w-xl lg:mx-auto">{{ $t('mcpPage.ctaBody', 'Start your campaign free on Kobold, or jump straight into Wyvern to unlock the full read/write MCP server, 3 premium campaigns, and 25 MiB uploads.') }}</p>
+    <p class="lg:max-w-xl lg:mx-auto">{{ $t('mcpPage.ctaBody', 'Start your campaign free on Kobold, or jump straight into Wyvern to unlock the full read/write MCP server, 3 premium campaigns, and 50 MiB uploads.') }}</p>
     <div class="flex flex-wrap items-center justify-center gap-4">
       <a
         :href="bottomRegisterUrl"

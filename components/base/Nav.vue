@@ -1,17 +1,18 @@
 <template>
     <nav
-        class="flex items-center justify-between gap-6 xl:gap-10 h-32 px-5 max-w-7xl mx-auto"
+        class="flex items-center justify-between gap-4 xl:gap-10 h-20 md:h-24 px-5 max-w-7xl mx-auto"
     >
         <NuxtLink :to="localePath('/')" class="shrink-0" @click="closeSidebar()">
             <img
                 src="https://th.kanka.io/d4ZF6X-TrBX2HwsAYM_fNo8W2PA=/103x103/smart/src/app/logos/logo.png"
                 title="Kanka logo"
                 alt="Kanka"
+                class="w-14 md:w-[72px]"
                 width="103"
                 height="103"
             />
         </NuxtLink>
-        <div class="gap-5 xl:gap-8 items-center grow hidden lg:flex">
+        <div class="gap-4 xl:gap-8 items-center grow hidden min-[1200px]:flex">
             <NuxtLink
                 :to="localePath('/features')"
                 class="link text-nav whitespace-nowrap"
@@ -82,7 +83,7 @@
             </div>
         </div>
 
-        <div class="gap-2.5 items-center hidden lg:flex shrink-0">
+        <div class="gap-2.5 items-center hidden min-[1200px]:flex shrink-0">
             <div class="relative group mr-1">
                 <button
                     type="button"
@@ -122,26 +123,38 @@
                 >{{ $t('nav.register') }}</a
             >
         </div>
-        <div class="block lg:hidden" @click="toggle()">
+        <a
+            :href="navMobileRegisterUrl"
+            rel="nofollow"
+            class="btn-register ml-auto hidden sm:block min-[1200px]:hidden"
+            @click="trackRegisterClick('nav_mobile')"
+        >{{ $t('nav.register') }}</a>
+        <button
+            type="button"
+            class="h-11 w-11 min-[1200px]:hidden"
+            :aria-label="$t('nav.menu')"
+            :aria-expanded="open"
+            @click="toggle()"
+        >
             <i
-                class="fa-regular fa-bars text-5xl text-blue cursor-pointer"
+                class="fa-regular fa-bars text-3xl text-purple cursor-pointer"
                 v-if="!open"
             ></i>
             <i
-                class="fa-regular fa-times text-5xl text-blue cursor-pointer"
+                class="fa-regular fa-times text-3xl text-purple cursor-pointer"
                 v-else
             ></i>
-        </div>
+        </button>
         <div
             class="fixed top-0 bottom-0 left-0 right-0 px-5 w-full bg-white overflow-y-auto z-50"
             v-if="open"
         >
-            <div class="h-32 flex justify-end items-center" @click="toggle()">
-                <i
-                    class="fa-regular fa-times text-5xl text-blue cursor-pointer"
-                ></i>
+            <div class="h-20 md:h-24 flex justify-end items-center">
+                <button type="button" class="h-11 w-11" :aria-label="$t('nav.closeMenu')" @click="closeSidebar()">
+                    <i class="fa-regular fa-times text-3xl text-purple" aria-hidden="true"></i>
+                </button>
             </div>
-            <div class="px-16 flex flex-col gap-6 items-center">
+            <div class="px-3 flex flex-col gap-6 items-center text-center">
                 <NuxtLink :to="localePath('/')" class="link text-nav" @click="closeSidebar()">
                     {{ $t('nav.home') }}
                 </NuxtLink>

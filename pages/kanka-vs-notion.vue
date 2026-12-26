@@ -3,8 +3,7 @@
       :title="$t('comparisonNotion.title', 'Kanka vs Notion for D&D & Worldbuilding')"
       :lead="$t('comparisonNotion.lead', 'Notion is a versatile all-in-one workspace for notes and databases. Kanka is a purpose-built worldbuilding and RPG campaign manager—giving you interactive maps, custom calendars, timelines, and granular player permissions out of the box, without spending hours building templates.')" />
 
-  <Section align="left">
-
+  <article class="reading comparison">
     <h2 class="text-purple">{{ $t('comparisonNotion.tableTitle', 'At a glance: Kanka vs Notion') }}</h2>
     <ComparisonTable competitor="Notion" :rows="comparisonRows" />
 
@@ -69,7 +68,7 @@
       </ul>
     </div>
 
-  </Section>
+  </article>
 
   <Section>
     <Testimonial
@@ -95,16 +94,16 @@
   <Section>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
-      <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsWorldAnvil', 'Kanka vs World Anvil') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
       </NuxtLink>
     </div>

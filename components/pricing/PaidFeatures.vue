@@ -29,7 +29,7 @@
         </td>
         <td>3 MiB</td>
         <td>10 MiB</td>
-        <td>25 MiB</td>
+        <td>50 MiB</td>
         <td>100 MiB</td>
       </tr>
       <tr>
@@ -38,7 +38,7 @@
         </td>
         <td>5 MiB</td>
         <td>10 MiB</td>
-        <td>25 MiB</td>
+        <td>50 MiB</td>
         <td>100 MiB</td>
       </tr>
       <tr>
@@ -120,6 +120,15 @@
         <td class="text-light">—</td>
         <td><IconsCheck css="w-8 h-8" /></td>
         <td><IconsCheck css="w-8 h-8" /></td>
+      </tr>
+      <tr>
+        <td>
+          {{ $t('pricing.paidFeaturesTable.roadmapChampion', 'Champion an idea to the top of the roadmap') }}
+        </td>
+        <td class="text-light">—</td>
+        <td class="text-light">—</td>
+        <td class="text-light">—</td>
+        <td>1</td>
       </tr>
       <tr>
         <td>

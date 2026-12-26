@@ -1,5 +1,7 @@
 {
   "nav": {
+    "menu": "Menu",
+    "closeMenu": "Fechar menu",
     "features": "Funcionalidades",
     "pricing": "Preços",
     "campaigns": "Campanhas públicas",
@@ -39,6 +41,7 @@
     },
     "resources": {
       "title": "Recursos",
+      "compare": "Comparações",
       "comparison": "Kanka vs WorldAnvil",
       "comparisonObsidian": "Kanka vs Obsidian",
       "comparisonLegendKeeper": "Kanka vs LegendKeeper",
@@ -119,7 +122,7 @@
       },
       "wyvern": {
         "f1": "3 campanhas premium ativas",
-        "f2": "Tamanhos enormes de arquivos e mapas (25 MiB)",
+        "f2": "Tamanhos enormes de arquivos e mapas (50 MiB)",
         "f3": "Vote no roadmap",
         "f4": "Canal privado no Discord",
         "f5": "Experiência sem anúncios",
@@ -131,7 +134,7 @@
         "f3": "Vote no roadmap",
         "f4": "Canal privado no Discord",
         "f5": "Experiência sem anúncios",
-        "f6": "Grande influência em funcionalidades futuras (via Discord)",
+        "f6": "Destaque uma ideia no topo do roadmap",
         "f7": "Acesso ao servidor MCP",
         "f8": "1 nome de domínio personalizado"
       }
@@ -150,7 +153,8 @@
       "campaignImporter": "Importador de campanhas",
       "mcp": "Acesso ao servidor MCP",
       "customDomain": "Nomes de domínio personalizados",
-      "csvMarkdownImporter": "Importador de CSV e Markdown"
+      "csvMarkdownImporter": "Importador de CSV e Markdown",
+      "roadmapChampion": "Destaque uma ideia no topo do roadmap"
     },
     "premiumFeaturesTable": {
       "standardCampaign": "Campanha padrão",
@@ -1343,7 +1347,7 @@
       "a4": "Não. O Kanka nunca treina modelos de IA no teu conteúdo nem impõe recursos de IA nas tuas campanhas. O MCP é 100% opt-in."
     },
     "ctaTitle": "Pronto para conectar teu mundo ao MCP?",
-    "ctaBody": "Começa grátis no Kobold ou vai direto pro Wyvern para liberar o servidor MCP completo de leitura/escrita, 3 campanhas premium e uploads de 25 MiB.",
+    "ctaBody": "Começa grátis no Kobold ou vai direto pro Wyvern para liberar o servidor MCP completo de leitura/escrita, 3 campanhas premium e uploads de 50 MiB.",
     "seePricing": "Ver todos os planos e preços"
   },
   "vttCompanion": {

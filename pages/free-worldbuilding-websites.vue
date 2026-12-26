@@ -4,45 +4,21 @@
       :lead="$t('freeWorldbuilding.lead', 'An honest guide to the best free worldbuilding websites and tools for RPG game masters, writers, and hobbyists. See what each free plan actually includes and where the limits start.')"
       :trailing="$t('freeWorldbuilding.trailing', &quot;Are we biased? Sure, we built Kanka. Still, check the table below and try to tell us we don't have the best free tier.&quot;)" />
 
-  <Section align="left">
-
+  <article class="reading comparison">
     <h2 class="text-purple">{{ $t('freeWorldbuilding.tableTitle', 'Quick comparison of free worldbuilding websites') }}</h2>
-    <div class="overflow-x-auto w-full my-6 rounded-xl border border-light/40">
-      <table class="w-full text-left border-collapse">
-        <thead>
-          <tr class="border-b border-light/40 text-dark">
-            <th class="py-4 px-5 font-semibold text-sm uppercase tracking-wide text-purple/80">
-              {{ $t('freeWorldbuilding.table.colTool', 'Tool') }}
-            </th>
-            <th class="py-4 px-5 font-semibold text-sm uppercase tracking-wide text-purple/80">
-              {{ $t('freeWorldbuilding.table.colFreePlan', 'Free plan') }}
-            </th>
-            <th class="py-4 px-5 font-semibold text-sm uppercase tracking-wide text-purple/80">
-              {{ $t('freeWorldbuilding.table.colPrivate', 'Private worlds free?') }}
-            </th>
-            <th class="py-4 px-5 font-semibold text-sm uppercase tracking-wide text-purple/80">
-              {{ $t('freeWorldbuilding.table.colBestFor', 'Best for') }}
-            </th>
-          </tr>
-        </thead>
-        <tbody class="divide-y divide-light/30 text-sm md:text-base text-dark">
-          <tr v-for="(row, idx) in comparisonRows" :key="idx" :class="row.highlight ? 'bg-purple/5' : ''">
-            <td class="py-4 px-5 font-semibold text-purple align-top">
-              {{ row.tool }}
-            </td>
-            <td class="py-4 px-5 align-top">
-              {{ row.freePlan }}
-            </td>
-            <td class="py-4 px-5 align-top">
-              {{ row.privateFree }}
-            </td>
-            <td class="py-4 px-5 align-top">
-              {{ row.bestFor }}
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+    <ArticleTable
+      :headers="[
+        $t('freeWorldbuilding.table.colTool', 'Tool'),
+        $t('freeWorldbuilding.table.colFreePlan', 'Free plan'),
+        $t('freeWorldbuilding.table.colPrivate', 'Private worlds free?'),
+        $t('freeWorldbuilding.table.colBestFor', 'Best for'),
+      ]"
+      :rows="comparisonRows.map(row => ({
+        heading: row.tool,
+        values: [row.freePlan, row.privateFree, row.bestFor],
+        highlight: row.highlight,
+      }))"
+    />
 
     <h2 class="text-purple">{{ $t('freeWorldbuilding.kankaTitle', '1. Kanka (Best overall free worldbuilding website)') }}</h2>
     <p>{{ $t('freeWorldbuilding.kankaBody1', "Kanka gives you unlimited campaigns, unlimited entries, and unlimited players on the free plan. Your worlds are private by default, and you get built-in interactive maps, custom calendars, timelines, quests, and {'@'}mentions without needing plugins or paid upgrades.") }}</p>
@@ -104,7 +80,7 @@
       <li>{{ $t('freeWorldbuilding.howTo4', 'Make sure you can export your work: never lock years of lore inside a tool that puts exports behind a paywall.') }}</li>
     </ul>
 
-  </Section>
+  </article>
 
   <Section>
     <h2 class="text-purple">{{ $t('freeWorldbuilding.faqTitle', 'Frequently asked questions') }}</h2>
@@ -122,19 +98,19 @@
   <Section>
     <h2 class="text-purple text-2xl">{{ $t('comparisonCommon.moreComparisons', 'More comparisons') }}</h2>
     <div class="flex flex-wrap gap-4 justify-center">
-      <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-worldanvil')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsWorldAnvil', 'Kanka vs World Anvil') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
+      <NuxtLink :to="localePath('/kanka-vs-notion')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
       </NuxtLink>
-      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="link underline underline-offset-4">
         {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
       </NuxtLink>
     </div>
