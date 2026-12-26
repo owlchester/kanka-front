@@ -21,6 +21,9 @@ const expanded = ref(false)
       :alt="member"
       width="176"
       height="176"
+      sizes="96px"
+      densities="1 2"
+      format="webp"
       loading="lazy"
       class="member-img size-24 shrink-0 rounded-2xl object-cover object-[50%_35%] shadow-sm ring-2 ring-indigo-100"
     />
@@ -46,6 +49,9 @@ const expanded = ref(false)
         :alt="member"
         width="256"
         height="256"
+        sizes="128px"
+        densities="1 2"
+        format="webp"
         class="member-img size-28 shrink-0 rounded-2xl object-cover shadow-sm ring-2 ring-indigo-100 sm:size-32"
       />
       <div class="flex min-w-0 flex-col items-center gap-1.5 sm:items-start">

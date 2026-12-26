@@ -31,6 +31,8 @@ const thumbnail = computed(() =>
             <img
                 :src="thumbnail"
                 :alt="title ?? 'Video thumbnail'"
+                width="1280"
+                height="720"
                 class="w-full h-full object-cover rounded"
                 loading="eager"
                 fetchpriority="high"

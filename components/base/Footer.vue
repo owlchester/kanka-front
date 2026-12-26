@@ -3,7 +3,7 @@
     <div class="mx-auto max-w-7xl">
       <div class="flex flex-wrap items-center justify-between gap-5 border-b border-white/15 pb-6">
         <NuxtLink :to="localePath('/')">
-          <NuxtPicture src="/images/logo-white.png" alt="Kanka" loading="lazy" width="76" />
+          <NuxtPicture src="/images/logo-white.png" alt="Kanka" loading="lazy" width="76" height="69" densities="1 2" />
         </NuxtLink>
         <div class="order-last w-full text-sm leading-relaxed md:order-none md:w-auto md:grow">
           <div>{{ $t('footer.tagline1') }}</div>

@@ -11,6 +11,23 @@ const props = defineProps<{
 }>()
 
 const source = computed(() => props.asset ? '/' + props.url : 'https://cdn-app.kanka.io/images/' + props.url)
+const img = useImage()
+const enlargedSource = computed(() => {
+  if (!props.asset) return source.value
+  const sizes = img.getSizes(source.value, {
+    sizes: '(max-width: 768px) 100vw, 768px',
+    densities: '1 2',
+    modifiers: {
+      format: 'webp',
+      ...(props.width && props.height ? { width: props.width, height: props.height } : {}),
+    },
+  })
+  const entries = sizes.srcset
+    .split(',')
+    .map(part => part.trim().split(/\s+/)[0])
+    .filter(Boolean)
+  return entries.at(-1) || sizes.src
+})
 const dialog = ref<HTMLDialogElement>()
 const enlarged = ref(false)
 
@@ -62,7 +79,7 @@ function zoom() {
       <button type="button" class="fixed right-3 top-3 grid size-11 place-items-center rounded-full bg-dark text-white shadow" :aria-label="$t('preview.close')">
         <i class="fa-solid fa-xmark" aria-hidden="true" />
       </button>
-      <img v-if="enlarged" :src="source" :alt="alt" class="max-h-[90dvh] max-w-[96vw] rounded-lg object-contain" />
+      <img v-if="enlarged" :src="enlargedSource" :alt="alt" class="max-h-[90dvh] max-w-[96vw] rounded-lg object-contain" />
     </dialog>
   </figure>
 </template>

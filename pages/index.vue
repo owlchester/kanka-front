@@ -6,9 +6,18 @@
     :big="true"
     :video="true"
   >
-    <div>
+    <div class="flex flex-wrap items-center justify-center gap-4">
         <a :href="heroRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('hero')">
             {{ $t('index.hero.cta') }}
+        </a>
+        <a
+            href="https://app.kanka.io/w/thaelia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 text-sm font-medium text-indigo-100 underline decoration-indigo-200/60 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
+        >
+            {{ $t('index.hero.exploreLive', 'Or explore a live world') }}
+            <span aria-hidden="true">&rarr;</span>
         </a>
     </div>
   </BaseHero>
@@ -100,8 +109,8 @@
       <h2 class="text-purple">{{ $t('index.team.title') }}</h2>
 
       <div class="flex items-center gap-12 justify-center">
-          <LazyNuxtImg src="/images/members/jay.png" class="rounded-full w-40 h-40" alt="Jay" />
-          <LazyNuxtImg src="/images/members/jon.png" class="rounded-full w-40 h-40" alt="Jon" />
+          <LazyNuxtImg src="/images/members/jay.png" width="160" height="160" sizes="160px" densities="1 2" format="webp" class="rounded-full w-40 h-40 object-cover" alt="Jay" />
+          <LazyNuxtImg src="/images/members/jon.png" width="160" height="160" sizes="160px" densities="1 2" format="webp" class="rounded-full w-40 h-40 object-cover" alt="Jon" />
       </div>
 
       <p class="max-w-3xl mx-auto">{{ $t('index.team.body') }}</p>

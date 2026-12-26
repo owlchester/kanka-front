@@ -38,7 +38,7 @@ const registerUrl = useRegisterUrl(props.source, registerParams)
     </span>
 
     <div class="flex items-center gap-3">
-      <NuxtImg :src="`images/tiers/${plan}.png`" alt="" width="104" height="104" class="size-[52px] object-contain" loading="lazy" />
+      <NuxtImg :src="`images/tiers/${plan}.png`" alt="" width="104" height="104" format="webp" class="size-[52px] object-contain" loading="lazy" />
       <h3>{{ tier }}</h3>
     </div>
 

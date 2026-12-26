@@ -112,8 +112,8 @@
   <Section id="team" tinted>
     <h2 class="text-purple">{{ $t('index.team.title') }}</h2>
     <div class="flex items-center gap-12 justify-center">
-      <LazyNuxtImg src="/images/members/jay.png" class="rounded-full w-40 h-40" alt="Jay" />
-      <LazyNuxtImg src="/images/members/jon.png" class="rounded-full w-40 h-40" alt="Jon" />
+      <LazyNuxtImg src="/images/members/jay.png" width="160" height="160" sizes="160px" densities="1 2" format="webp" class="rounded-full w-40 h-40 object-cover" alt="Jay" />
+      <LazyNuxtImg src="/images/members/jon.png" width="160" height="160" sizes="160px" densities="1 2" format="webp" class="rounded-full w-40 h-40 object-cover" alt="Jon" />
     </div>
     <p class="max-w-3xl mx-auto">{{ $t('index.team.body') }}</p>
     <div class="text-center">

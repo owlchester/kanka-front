@@ -9,7 +9,7 @@
   <div class="grid grid-cols-2 xl:grid-cols-4 gap-10">
     <div>
       <h2 class="text-purple flex items-center gap-2 mb-5">
-        <img src="/partners/gramel.png" alt="Gramel Books" title="Gramel Books" class="w-16">
+        <NuxtImg src="/partners/gramel.png" alt="Gramel Books" title="Gramel Books" width="64" height="64" densities="1 2" format="webp" loading="lazy" class="w-16 h-16 shrink-0" />
         <a href="https://www.facebook.com/wydawnictwo.gramel" target="_blank" rel="nofollow noref" class="link">Gramel Books</a>
       </h2>
       <p>{{ $t('partners.gramelBody') }}</p>

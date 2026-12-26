@@ -39,7 +39,7 @@ const collapsed = ref<Record<string, boolean>>({})
           </th>
           <th v-for="(tier, index) in tiers" :key="tier" scope="col" role="columnheader">
             <div class="flex flex-col items-center gap-1">
-              <NuxtImg :src="`images/tiers/${tier}.png`" width="80" height="80" loading="lazy" alt="" class="size-8 object-contain md:size-10" />
+              <NuxtImg :src="`images/tiers/${tier}.png`" width="80" height="80" format="webp" loading="lazy" alt="" class="size-8 object-contain md:size-10" />
               <span>{{ names[index] }}</span>
               <span v-if="prices" class="text-xs font-medium text-purple lg:text-sm">
                 {{ prices[index] }}<span v-if="index" class="max-md:sr-only">{{ $t('pricingTier.perMonth') }}</span>

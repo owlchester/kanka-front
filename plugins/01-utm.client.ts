@@ -1,6 +1,6 @@
 export default defineNuxtPlugin(() => {
   const params = new URLSearchParams(window.location.search)
-  const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']
+  const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid']
 
   const collected: Record<string, string> = {}
   for (const key of utmKeys) {
