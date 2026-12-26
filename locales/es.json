@@ -531,8 +531,29 @@
     "noResults": "Ninguna campaña coincide con los filtros seleccionados. Por favor intenta de nuevo con otros diferentes.",
     "previousPage": "Página anterior",
     "nextPage": "Página siguiente",
+    "page": "Página {page}",
+    "filtersTitle": "Filtros",
+    "clearFilters": "Limpiar todo",
     "featuredLabel": "Esta campaña está destacada",
     "viewSpotlight": "Ver selección",
+    "filters": {
+      "is_open": "Busca jugadores",
+      "is_boosted": "Campañas premium",
+      "language": "Idioma",
+      "system": "Sistema",
+      "genre": "Género"
+    },
+    "languages": {
+      "en": "Inglés",
+      "pt-BR": "Portugués brasileño",
+      "fr": "Francés",
+      "de": "Alemán",
+      "es": "Español",
+      "ru": "Ruso",
+      "it": "Italiano",
+      "pl": "Polaco",
+      "sk": "Eslovaco"
+    },
     "ctaTitle": "Crea tu propio mundo en Kanka",
     "ctaBody": "Mantén tu campaña privada para tu mesa o publícala para la comunidad — entradas ilimitadas, gratis para siempre."
   },

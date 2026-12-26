@@ -531,8 +531,22 @@
     "noResults": "No campaigns match the selected filters. Please try again with different ones.",
     "previousPage": "Previous page",
     "nextPage": "Next page",
+    "page": "Page {page}",
+    "filtersTitle": "Filters",
+    "clearFilters": "Clear all",
     "featuredLabel": "This campaign is featured",
     "viewSpotlight": "View spotlight",
+    "languages": {
+      "en": "English",
+      "pt-BR": "Brazilian Portuguese",
+      "fr": "French",
+      "de": "German",
+      "es": "Spanish",
+      "ru": "Russian",
+      "it": "Italian",
+      "pl": "Polish",
+      "sk": "Slovak"
+    },
     "ctaTitle": "Build your own world in Kanka",
     "ctaBody": "Keep your campaign private for your players or publish it for the community — unlimited entries, free forever."
   },

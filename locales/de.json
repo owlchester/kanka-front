@@ -531,6 +531,9 @@
     "noResults": "Keine Kampagne passt zu diesen Filtern. Versuch es mit anderen.",
     "previousPage": "Vorherige Seite",
     "nextPage": "Nächste Seite",
+    "page": "Seite {page}",
+    "filtersTitle": "Filter",
+    "clearFilters": "Zurücksetzen",
     "featuredLabel": "Ausgewählte Kampagne",
     "viewSpotlight": "Zur Vorstellung",
     "filters": {

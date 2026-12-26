@@ -531,6 +531,9 @@
     "noResults": "Aucune campagne ne correspond. Essaie avec d’autres filtres.",
     "previousPage": "Page précédente",
     "nextPage": "Page suivante",
+    "page": "Page {page}",
+    "filtersTitle": "Filtres",
+    "clearFilters": "Tout effacer",
     "featuredLabel": "Campagne à découvrir",
     "viewSpotlight": "Voir la présentation",
     "filters": {
