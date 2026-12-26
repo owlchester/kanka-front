@@ -8,6 +8,12 @@
     <h2 class="text-purple">{{ $t('comparisonLegendKeeper.tableTitle', 'At a glance: Kanka vs LegendKeeper') }}</h2>
     <ComparisonTable competitor="LegendKeeper" :rows="comparisonRows" />
 
+    <SwitcherCallout
+      :title="$t('comparisonLegendKeeper.switcherTitle', 'Switch from LegendKeeper without starting over')"
+      :body="$t('comparisonLegendKeeper.switcherBody', 'Export your LegendKeeper pages as Markdown and bring them straight into Kanka using our free built-in CSV and Markdown importer—then invite unlimited players for free.')"
+      tracking="vs_legendkeeper_switcher"
+    />
+
     <h2 class="text-purple">{{ $t('comparisonLegendKeeper.pricingTitle', 'Free-Forever Plan vs. Subscription-Only') }}</h2>
     <p>{{ $t('comparisonLegendKeeper.pricingBody1', "One of the biggest differences is how you get started. LegendKeeper is a paid product with a short free trial—if you stop subscribing, you lose edit access to your world.") }}</p>
     <p>{{ $t('comparisonLegendKeeper.pricingBody2', "Kanka's core platform is free forever: unlimited campaigns, unlimited entries, interactive maps, calendars, timelines, and full player permissions with no credit card required. Most game masters never need to pay, and optional subscriptions (from $4.99/mo) add larger uploads, custom themes, and community plugins.") }}</p>
@@ -76,6 +82,11 @@
   </Section>
 
   <Section>
+    <h2 class="text-purple">{{ $t('comparisonLegendKeeper.faqTitle', 'Frequently asked questions') }}</h2>
+    <PricingFaq :faqs="faqs" />
+  </Section>
+
+  <Section>
     <p>
       <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_legendkeeper')">
           {{ $t('comparisonLegendKeeper.ctaLink', 'Start your free campaign in Kanka') }}
@@ -94,6 +105,9 @@
       </NuxtLink>
       <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
         {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
+      </NuxtLink>
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+        {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
       </NuxtLink>
     </div>
   </Section>
@@ -145,6 +159,39 @@ const comparisonRows = computed(() => [
     kanka: t('comparisonLegendKeeper.table.stabilityKanka', 'Independent since 2017; source-available; export anytime'),
     competitor: t('comparisonLegendKeeper.table.stabilityComp', 'Independent; closed-source'),
   },
+  {
+    feature: t('comparisonCommon.table.importer', 'Import & migration'),
+    kanka: t('comparisonCommon.table.importerKanka', 'Free built-in CSV & Markdown importer + full export anytime'),
+    competitor: t('comparisonLegendKeeper.table.importerComp', 'Markdown/HTML export available'),
+  },
+  {
+    feature: t('comparisonCommon.table.mcp', 'AI assistant MCP server'),
+    kanka: t('comparisonCommon.table.mcpKanka', 'Official read/write MCP server (Wyvern & Elemental)'),
+    competitor: t('comparisonLegendKeeper.table.mcpComp', 'No official MCP server'),
+  },
+])
+
+const faqs = computed(() => [
+  {
+    id: 'lk-free-plan',
+    q: t('comparisonLegendKeeper.faq.q1', 'Does Kanka have a free-forever plan unlike LegendKeeper?'),
+    a: t('comparisonLegendKeeper.faq.a1', 'Yes. Kanka’s Kobold plan is free forever with unlimited campaigns, unlimited entries, interactive maps, custom calendars, timelines, and granular player permissions. LegendKeeper only offers a short trial before requiring a paid subscription.'),
+  },
+  {
+    id: 'lk-import',
+    q: t('comparisonLegendKeeper.faq.q2', 'Can I move my LegendKeeper world into Kanka?'),
+    a: t('comparisonLegendKeeper.faq.a2', 'Yes. Export your LegendKeeper pages as Markdown and upload them using Kanka’s free built-in CSV and Markdown importer to populate your campaign quickly.'),
+  },
+  {
+    id: 'lk-calendars-timelines',
+    q: t('comparisonLegendKeeper.faq.q3', 'Does Kanka include calendars and quests out of the box?'),
+    a: t('comparisonLegendKeeper.faq.a3', 'Yes. Custom fantasy calendars (with moons, seasons, and weather), era-based timelines, quest trackers, inventories, and session journals are built into Kanka and automatically connect to your characters and locations.'),
+  },
+  {
+    id: 'lk-languages',
+    q: t('comparisonLegendKeeper.faq.q4', 'Is Kanka available in languages other than English?'),
+    a: t('comparisonLegendKeeper.faq.a4', 'Yes. Kanka is localized in English, French, German, Spanish, and Brazilian Portuguese, so international tables can use the app in their preferred language.'),
+  },
 ])
 
 useSeo({
@@ -159,7 +206,16 @@ useSeo({
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanka.io" },
         { "@type": "ListItem", "position": 2, "name": "Kanka vs LegendKeeper", "item": "https://kanka.io/kanka-vs-legendkeeper" },
       ]
-    }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.value.map(item => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": item.a },
+      })),
+    },
   ],
 })
 </script>

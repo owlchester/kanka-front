@@ -13,6 +13,7 @@
     </div>
   </BaseHero>
 
+  <TrustPills />
 
   <Section id="pitch">
     <div class="mx-auto lg:max-w-4xl flex flex-col gap-4">
@@ -101,25 +102,6 @@
       <div class="flex items-center gap-12 justify-center">
           <LazyNuxtImg src="/images/members/jay.png" class="rounded-full w-40 h-40" alt="Jay" />
           <LazyNuxtImg src="/images/members/jon.png" class="rounded-full w-40 h-40" alt="Jon" />
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-5xl mx-auto w-full">
-        <div class="rounded-xl border border-light/40 bg-purple/5 p-5 text-center flex flex-col justify-center gap-1.5">
-          <div class="font-bold text-purple text-[1.25rem] leading-snug">{{ $t('index.team.stat1Value', 'Since 2017') }}</div>
-          <div class="text-sm text-dark">{{ $t('index.team.stat1Label', 'Independent & here to stay') }}</div>
-        </div>
-        <div class="rounded-xl border border-light/40 bg-purple/5 p-5 text-center flex flex-col justify-center gap-1.5">
-          <div class="font-bold text-purple text-[1.25rem] leading-snug">{{ $t('index.team.stat2Value', 'No VC') }}</div>
-          <div class="text-sm text-dark">{{ $t('index.team.stat2Label', '100% subscriber-funded') }}</div>
-        </div>
-        <div class="rounded-xl border border-light/40 bg-purple/5 p-5 text-center flex flex-col justify-center gap-1.5">
-          <div class="font-bold text-purple text-[1.25rem] leading-snug">{{ $t('index.team.stat3Value', '425,000+') }}</div>
-          <div class="text-sm text-dark">{{ $t('index.team.stat3Label', 'Creators & 9M+ entries') }}</div>
-        </div>
-        <div class="rounded-xl border border-light/40 bg-purple/5 p-5 text-center flex flex-col justify-center gap-1.5">
-          <div class="font-bold text-purple text-[1.25rem] leading-snug">{{ $t('index.team.stat4Value', 'Source available') }}</div>
-          <div class="text-sm text-dark">{{ $t('index.team.stat4Label', 'Public code, export anytime') }}</div>
-        </div>
       </div>
 
       <p class="max-w-3xl mx-auto">{{ $t('index.team.body') }}</p>
@@ -252,6 +234,8 @@
           <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="link">{{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}</NuxtLink>
           <NuxtLink :to="localePath('/kanka-vs-obsidian')" class="link">{{ $t('comparisonCommon.vsObsidian', 'Kanka vs Obsidian') }}</NuxtLink>
           <NuxtLink :to="localePath('/kanka-vs-notion')" class="link">{{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}</NuxtLink>
+          <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="link">{{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}</NuxtLink>
+          <NuxtLink :to="localePath('/mcp')" class="link">{{ $t('nav.mcp', 'MCP Server') }}</NuxtLink>
         </div>
       </div>
     </div>

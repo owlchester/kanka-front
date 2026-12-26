@@ -55,7 +55,13 @@
                         <NuxtLink :to="localePath('/kanka-vs-notion')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
                             {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
                         </NuxtLink>
+                        <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
+                            {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
+                        </NuxtLink>
                         <hr class="my-1 border-light/40" />
+                        <NuxtLink :to="localePath('/mcp')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
+                            {{ $t('nav.mcp', 'MCP Server') }}
+                        </NuxtLink>
                         <NuxtLink :to="localePath('/learn')" class="link px-3 py-1.5 rounded hover:bg-purple/5" @click="closeSidebar()">
                             {{ $t('footer.resources.learn') }}
                         </NuxtLink>

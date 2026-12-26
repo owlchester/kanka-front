@@ -51,6 +51,8 @@ export default defineNuxtConfig({
     "/pricing": { prerender: true },
     "/features": { prerender: true },
     "/developers": { prerender: true },
+    "/mcp": { prerender: true },
+    "/kanka-foundry-vtt-roll20": { prerender: true },
     "/kanka-vs-notion": { prerender: true },
     "/free-worldbuilding-websites": { prerender: true },
     "/learn/**": { prerender: true },

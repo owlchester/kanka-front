@@ -8,6 +8,12 @@
     <h2 class="text-purple">{{ $t('comparisonNotion.tableTitle', 'At a glance: Kanka vs Notion') }}</h2>
     <ComparisonTable competitor="Notion" :rows="comparisonRows" />
 
+    <SwitcherCallout
+      :title="$t('comparisonNotion.switcherTitle', 'Export from Notion and import into Kanka for free')"
+      :body="$t('comparisonNotion.switcherBody', 'Already built NPC databases or session notes in Notion? Export your Notion workspace as Markdown & CSV and import it straight into Kanka for free on the Kobold plan—zero block limits, zero manual copy-pasting.')"
+      tracking="vs_notion_switcher"
+    />
+
     <h2 class="text-purple">{{ $t('comparisonNotion.setupTitle', 'Ready in Minutes vs. DIY Template Engineering') }}</h2>
     <p>{{ $t('comparisonNotion.setupBody1', "Notion is a blank canvas. Running a D&D campaign or building a fictional world in Notion usually means hunting down community templates, wiring relational databases together, and maintaining rollups for NPCs, locations, sessions, and quests.") }}</p>
     <p>{{ $t('comparisonNotion.setupBody2', "Kanka is built specifically for worldbuilders and game masters from day one. Characters, locations, organizations, quests, items, and 20+ other categories are already connected with {'@'}mentions and relationship webs—so you spend your prep time creating lore, not debugging database formulas.") }}</p>
@@ -98,6 +104,9 @@
       <NuxtLink :to="localePath('/kanka-vs-legendkeeper')" class="btn">
         {{ $t('comparisonCommon.vsLegendKeeper', 'Kanka vs LegendKeeper') }}
       </NuxtLink>
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+        {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
+      </NuxtLink>
     </div>
   </Section>
 </template>
@@ -147,6 +156,16 @@ const comparisonRows = computed(() => [
     feature: t('comparisonNotion.table.ownership', 'Data ownership & export'),
     kanka: t('comparisonNotion.table.ownershipKanka', 'Full campaign export anytime; source-available on GitHub'),
     competitor: t('comparisonNotion.table.ownershipComp', 'Markdown/CSV/HTML export; closed-source SaaS'),
+  },
+  {
+    feature: t('comparisonCommon.table.importer', 'Import & migration'),
+    kanka: t('comparisonCommon.table.importerKanka', 'Free built-in CSV & Markdown importer + full export anytime'),
+    competitor: t('comparisonNotion.table.importerComp', 'Imports Markdown/CSV, but subject to 5,000-block free cap'),
+  },
+  {
+    feature: t('comparisonCommon.table.mcp', 'AI assistant MCP server'),
+    kanka: t('comparisonCommon.table.mcpKanka', 'Official read/write MCP server (Wyvern & Elemental)'),
+    competitor: t('comparisonNotion.table.mcpComp', 'Notion MCP / paid Notion AI add-ons'),
   },
 ])
 

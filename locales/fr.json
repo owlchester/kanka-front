@@ -14,7 +14,8 @@
     "useCases": "Cas d'utilisation",
     "guides": "Guides de worldbuilding",
     "learn": "Centre d'apprentissage",
-    "language": "Changer de langue"
+    "language": "Changer de langue",
+    "mcp": "Serveur MCP"
   },
   "footer": {
     "tagline1": "Fait avec ❤️ à Genève, en Suisse.",
@@ -52,7 +53,9 @@
       "guideStart": "Par où commencer pour créer ton monde?",
       "guideHowMuch": "Que préparer avant ta première partie?",
       "comparisonNotion": "Kanka vs Notion",
-      "freeWorldbuilding": "Sites de worldbuilding gratuits"
+      "freeWorldbuilding": "Sites de worldbuilding gratuits",
+      "mcp": "Serveur MCP",
+      "vttCompanion": "Kanka + Foundry VTT et Roll20"
     },
     "community": {
       "title": "Communauté",
@@ -322,7 +325,9 @@
       "marketplace": "Bibliothèque de plugins",
       "theming": "Thèmes",
       "familyTrees": "Arbres généalogiques",
-      "webhooks": "Webhooks"
+      "webhooks": "Webhooks",
+      "importer": "Importateur CSV et Markdown",
+      "mcp": "Serveur MCP"
     },
     "general": {
       "title": "Les bases",
@@ -338,7 +343,9 @@
       "updatesDiscord": "Discord",
       "dashboardsTitle": "L’essentiel dès l’ouverture de ta campagne",
       "dashboardsBody": "Affiche sur ton tableau de bord les quêtes en cours, les derniers comptes rendus ou les lieux à explorer. Avec une campagne premium, tu peux prévoir un tableau de bord différent pour chaque rôle.",
-      "dashboardsCaption": "Le tableau de bord d’une campagne"
+      "dashboardsCaption": "Le tableau de bord d’une campagne",
+      "importerTitle": "Importateur CSV et Markdown gratuit",
+      "importerBody": "Tu viens d’Obsidian, Notion, LegendKeeper ou d’un tableur? Importe tes notes Markdown et fichiers CSV gratuitement dans Kanka — et exporte ta campagne quand tu veux sans verrouillage."
     },
     "rpgs": {
       "title": "Jeu de rôle",
@@ -396,7 +403,9 @@
       "familyTreesTitle": "Arbres généalogiques",
       "familyTreesBody": "Retrace les liens de parenté d’une famille et retrouve qui descend de qui, même sur plusieurs générations.",
       "webhooksTitle": "Webhooks",
-      "webhooksBody": "Préviens ton groupe sur Discord quand une entrée change. Les webhooks peuvent aussi envoyer ces mises à jour à d’autres outils."
+      "webhooksBody": "Préviens ton groupe sur Discord quand une entrée change. Les webhooks peuvent aussi envoyer ces mises à jour à d’autres outils.",
+      "mcpTitle": "Serveur MCP officiel",
+      "mcpBody": "Connecte Claude, ChatGPT, Cursor ou tout assistant compatible MCP à tes campagnes Kanka avec lecture, création, édition et suppression complètes (Wyvern et Elemental)."
     },
     "cta": {
       "title": "Commence avec ta prochaine partie",
@@ -619,7 +628,14 @@
     "vsWorldAnvil": "Kanka vs World Anvil",
     "vsObsidian": "Kanka vs Obsidian",
     "vsLegendKeeper": "Kanka vs LegendKeeper",
-    "vsNotion": "Kanka vs Notion"
+    "vsNotion": "Kanka vs Notion",
+    "vttCompanion": "Kanka + Foundry VTT et Roll20",
+    "table": {
+      "importer": "Import et migration",
+      "importerKanka": "Importateur CSV et Markdown gratuit intégré + export complet à tout moment",
+      "mcp": "Serveur MCP pour assistants IA",
+      "mcpKanka": "Serveur MCP officiel lecture/écriture (Wyvern et Elemental)"
+    }
   },
   "comparison": {
     "title": "Kanka et World Anvil",
@@ -646,7 +662,9 @@
       "ownershipComp": "Code fermé; options d’export selon l’abonnement",
       "price": "Tarif de départ",
       "priceKanka": "Gratuit à vie; options payantes dès 4,99 €/mois",
-      "priceComp": "Abonnement requis pour les mondes privés"
+      "priceComp": "Abonnement requis pour les mondes privés",
+      "importerComp": "Export complet réservé aux offres payantes",
+      "mcpComp": "Aucun serveur MCP officiel"
     },
     "interfaceTitle": "Premiers pas",
     "interfaceBody1": "Dans Kanka, tu peux créer une campagne et y ajouter un personnage tout de suite. Tu peux choisir les catégories et régler les permissions à mesure que ton projet avance.",
@@ -702,7 +720,9 @@
       "a3": "Kanka propose une interface claire et cohérente sur plus de 20 types d’entités : tu peux commencer en quelques minutes sans configurer de CSS complexe ni des dizaines de modèles.",
       "q4": "Puis-je exporter mes données de campagne à tout moment ?",
       "a4": "Oui. Chaque utilisateur, y compris avec un compte gratuit, peut exporter l’intégralité de sa campagne à tout moment sans restriction, et le code de Kanka est disponible sur GitHub."
-    }
+    },
+    "switcherTitle": "Transfère ton univers dans Kanka en quelques minutes",
+    "switcherBody": "Ton lore est dans des fichiers Markdown ou des tableaux CSV? L’importateur CSV et Markdown de Kanka est gratuit sur tous les comptes — et tu peux toujours exporter toute ta campagne sans paywall."
   },
   "comparisonObsidian": {
     "title": "Kanka vs Obsidian pour le worldbuilding et le JDR",
@@ -729,7 +749,9 @@
       "pricingComp": "Application gratuite; Sync et Publish sont des options payantes",
       "independence": "Indépendance",
       "independenceKanka": "Indépendant, sans VC, financé par ses abonnés depuis 2017; code accessible",
-      "independenceComp": "Indépendant, sans VC, soutenu par ses utilisateurs; code fermé"
+      "independenceComp": "Indépendant, sans VC, soutenu par ses utilisateurs; code fermé",
+      "importerComp": "Fichiers Markdown locaux natifs",
+      "mcpComp": "Plugins communautaires tiers ou outils locaux"
     },
     "setupTitle": "Outil dédié ou boîte à outils à monter soi-même",
     "setupBody1": "Obsidian peut presque tout faire si tu installes et entretiens les bons plugins communautaires: dataview, calendriers, cartes Leaflet, fiches de jeu et bouts de CSS. Cette souplesse plaît si tu aimes bidouiller ton environnement, mais ça peut vite devenir un chantier sans fin où tu passes plus de temps à régler l’outil qu’à bâtir ton monde.",
@@ -762,7 +784,20 @@
     "chooseObsidian3": "Tu crées uniquement en solo et n’as pas besoin de gérer des accès joueurs en direct",
     "testimonialRole": "Abonné Owlbear",
     "testimonialQuote": "«J’en avais assez du manque de cap d’Obsidian et de la lourdeur de World Anvil. Me voilà donc à bâtir mon propre monde ici, et pour l’instant j’aime vraiment l’appli.»",
-    "ctaLink": "Commencer à créer ton monde gratuitement"
+    "ctaLink": "Commencer à créer ton monde gratuitement",
+    "switcherTitle": "Migre ton coffre Markdown Obsidian en quelques minutes",
+    "switcherBody": "Tu as déjà des dizaines de notes dans Obsidian? Kanka inclut un importateur CSV et Markdown gratuit sur le plan Kobold pour transférer tes notes directement dans une campagne collaborative prête pour tes joueurs.",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "q1": "Puis-je importer mes notes Markdown Obsidian dans Kanka?",
+      "a1": "Oui. Kanka inclut un importateur CSV et Markdown gratuit sur le plan Kobold pour importer tes notes Obsidian dans des personnages, lieux, journaux et autres catégories structurées.",
+      "q2": "Comment le partage avec les joueurs se compare-t-il entre Kanka et Obsidian?",
+      "a2": "Obsidian est pensé pour des notes locales en solo; partager exige Obsidian Publish (payant) ou un montage Git. Kanka permet d’inviter des joueurs illimités gratuitement avec des permissions par entrée, relation et repère de carte — plus un aperçu «voir comme un joueur».",
+      "q3": "Ai-je besoin de plugins dans Kanka pour les cartes, calendriers et chronologies?",
+      "a3": "Non. Les cartes interactives multi-calques, calendriers fantasy avec lunes et saisons, chronologies par ères, quêtes et {'@'}mentions sont natifs dans Kanka — aucun plugin à maintenir.",
+      "q4": "Puis-je exporter mes données si je veux récupérer mes fichiers?",
+      "a4": "Oui. Chaque utilisateur — y compris sur le plan gratuit — peut exporter toute sa campagne à tout moment sans paywall ni verrouillage."
+    }
   },
   "comparisonLegendKeeper": {
     "title": "Kanka vs LegendKeeper: comparatif des outils de worldbuilding",
@@ -792,7 +827,9 @@
       "languagesComp": "Principalement en anglais",
       "stability": "Parcours et transparence",
       "stabilityKanka": "Indépendant depuis 2017; code accessible; export libre",
-      "stabilityComp": "Indépendant; code fermé"
+      "stabilityComp": "Indépendant; code fermé",
+      "importerComp": "Export Markdown/HTML disponible",
+      "mcpComp": "Aucun serveur MCP officiel"
     },
     "pricingTitle": "Gratuit à vie ou abonnement obligatoire",
     "pricingBody1": "L’une des plus grandes différences concerne l’accès. LegendKeeper est un produit payant avec un court essai gratuit—si tu arrêtes ton abonnement, tu perds la possibilité de modifier ton monde.",
@@ -822,7 +859,20 @@
     "chooseLK3": "Un abonnement payant dès le départ te convient",
     "testimonialRole": "Créateur de monde et MJ",
     "testimonialQuote": "«Agacé par le ressenti sur LegendKeeper et par d’autres outils inutilement compliqués. Kanka m’a permis d’organiser mon monde et mes idées bien plus en profondeur.»",
-    "ctaLink": "Lancer ta campagne gratuite sur Kanka"
+    "ctaLink": "Lancer ta campagne gratuite sur Kanka",
+    "switcherTitle": "Passe de LegendKeeper à Kanka sans repartir de zéro",
+    "switcherBody": "Exporte tes pages LegendKeeper en Markdown et importe-les dans Kanka grâce à notre importateur CSV et Markdown gratuit — puis invite des joueurs illimités gratuitement.",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "q1": "Kanka propose-t-il un plan gratuit à vie contrairement à LegendKeeper?",
+      "a1": "Oui. Le plan Kobold de Kanka est gratuit pour toujours avec campagnes et entrées illimitées, cartes interactives, calendriers, chronologies et permissions joueurs. LegendKeeper n’offre qu’un court essai avant abonnement payant.",
+      "q2": "Puis-je transférer mon monde LegendKeeper vers Kanka?",
+      "a2": "Oui. Exporte tes pages LegendKeeper en Markdown puis importe-les avec l’importateur CSV et Markdown gratuit intégré à Kanka.",
+      "q3": "Kanka inclut-il des calendriers et des quêtes dès le départ?",
+      "a3": "Oui. Les calendriers fantasy (lunes, saisons, météo), chronologies par ères, quêtes, inventaires et journaux de session sont intégrés et reliés automatiquement à tes personnages et lieux.",
+      "q4": "Kanka est-il disponible dans d’autres langues que l’anglais?",
+      "a4": "Oui. Kanka est traduit en français, anglais, allemand, espagnol et portugais brésilien pour que toute ta table l’utilise dans sa langue."
+    }
   },
   "kb": {
     "title": "Questions fréquentes sur Kanka",
@@ -961,7 +1011,11 @@
     "machineReadableTitle": "Index pour les outils automatisés",
     "machineReadableBody": "Le fichier llms.txt répertorie les pages publiques de Kanka et la documentation de l’API.",
     "llmsLink": "Lire llms.txt",
-    "baseUrlTitle": "URL de base de l'API"
+    "baseUrlTitle": "URL de base de l'API",
+    "mcpTitle": "Serveur MCP officiel (lecture, création, édition et suppression)",
+    "mcpBody": "Connecte Claude, ChatGPT, Cursor ou tes agents IA directement à tes campagnes Kanka via le Model Context Protocol. Inclus avec Wyvern et Elemental.",
+    "mcpLearnMore": "Découvrir le serveur MCP Kanka",
+    "mcpAppLink": "Configurer dans l’app"
   },
   "article": {
     "by": "Par",
@@ -1083,6 +1137,14 @@
     "free-worldbuilding-websites": {
       "title": "Meilleurs sites de worldbuilding gratuits (2026): comparatif",
       "description": "Compare les meilleurs sites de worldbuilding gratuits en 2026: Kanka, World Anvil, Obsidian, Notion, Campfire et LegendKeeper."
+    },
+    "mcp": {
+      "title": "Serveur MCP Kanka — Connecte Claude, ChatGPT et Cursor à ton univers JDR",
+      "description": "Connecte ton assistant IA à tes campagnes avec le serveur MCP officiel lecture/écriture de Kanka. Lis, crée, modifie et supprime PNJ, quêtes et lore."
+    },
+    "kanka-foundry-vtt-roll20": {
+      "title": "Kanka + Foundry VTT et Roll20: compagnon de gestion de campagne",
+      "description": "Associe Kanka à Foundry VTT (via Kanka-Foundry) ou Roll20. Garde ton VTT fluide pour les combats pendant que Kanka gère ton wiki, tes cartes et tes secrets."
     }
   },
   "comparisonNotion": {
@@ -1142,7 +1204,9 @@
       "mentionsComp": "{'@'}mentions et liens entre pages",
       "ownership": "Propriété des données & export",
       "ownershipKanka": "Export complet à tout moment ; code source disponible sur GitHub",
-      "ownershipComp": "Export Markdown/CSV/HTML ; SaaS propriétaire"
+      "ownershipComp": "Export Markdown/CSV/HTML ; SaaS propriétaire",
+      "importerComp": "Importe Markdown/CSV, mais limité à 5'000 blocs sur le plan gratuit",
+      "mcpComp": "Notion MCP / options Notion AI payantes"
     },
     "faq": {
       "q1": "Kanka est-il meilleur que Notion pour D&D et le worldbuilding ?",
@@ -1153,7 +1217,9 @@
       "a3": "Oui. Kanka intègre nativement des cartes multi-couches et des calendriers fantastiques reliés à tes personnages et événements.",
       "q4": "Puis-je exporter mes données depuis Kanka ?",
       "a4": "Oui, tu peux exporter l’intégralité de ta campagne à tout moment, même avec un compte gratuit."
-    }
+    },
+    "switcherTitle": "Exporte depuis Notion et importe gratuitement dans Kanka",
+    "switcherBody": "Tu as déjà des bases de PNJ ou des notes de session dans Notion? Exporte ton espace en Markdown et CSV puis importe-le gratuitement dans Kanka sur le plan Kobold — sans limite de blocs ni copier-coller."
   },
   "freeWorldbuilding": {
     "title": "Meilleurs sites de worldbuilding gratuits (2026)",
@@ -1233,5 +1299,182 @@
     "title": "Mets ça en pratique dans Kanka",
     "body": "Crée des personnages, lieux, cartes, chronologies et notes privées de MJ en illimité — gratuit pour toujours, sans carte bancaire.",
     "button": "Créer ta campagne gratuite"
+  },
+  "switcherCallout": {
+    "badge": "Importateur gratuit inclus",
+    "b1": "Importe tes fichiers Markdown et tableaux CSV gratuitement sur le plan Kobold — sans paywall.",
+    "b2": "Garde tes mondes privés par défaut avec des permissions fines par joueur dès le premier jour.",
+    "b3": "Export complet de ta campagne à tout moment, sans jamais te retrouver enfermé.",
+    "cta": "Importer ton monde gratuitement dans Kanka",
+    "seePricing": "Comparer les plans gratuits et payants"
+  },
+  "pluginShowcase": {
+    "badge": "200+ plugins communautaires",
+    "title": "Installe des thèmes et modèles JDR en un clic",
+    "lead": "Découvre des thèmes, modèles de fiches et packs de worldbuilding créés par la communauté sur la bibliothèque de plugins — sans écrire une ligne de CSS.",
+    "tagTemplate": "Modèle",
+    "tagTheme": "Thème",
+    "tagPack": "Pack",
+    "p1Title": "Modèles de fiches et statblocs D&D 5e",
+    "p1Body": "Fiches de personnages, statblocs de monstres et suivis de sorts prêts à l’emploi grâce aux attributs personnalisés de Kanka.",
+    "p2Title": "Thèmes Dark Fantasy et Gothiques",
+    "p2Body": "Transforme toute ta campagne en grimoire sombre et atmosphérique en un clic — zéro CSS requis.",
+    "p3Title": "Thèmes Parchemin et Chronique",
+    "p3Body": "Donne à tes univers fantasy l’apparence d’une chronique illustrée qui immerge tes joueurs dès l’ouverture.",
+    "p4Title": "Thèmes Sci-Fi et Cyberpunk",
+    "p4Body": "Mises en page terminal et ambiances futuristes conçues pour le space opera, le cyberpunk et le JDR moderne.",
+    "p5Title": "Packs Pathfinder 2e et localités",
+    "p5Body": "Fiches de localités standardisées, suivis de réputation de factions et sous-systèmes réutilisables entre campagnes.",
+    "p6Title": "Kits Bible de Worldbuilding",
+    "p6Body": "Packs d’attributs structurés pour systèmes de magie, panthéons, maisons nobles et plans de romans.",
+    "exploreCard": "Voir dans la bibliothèque",
+    "browseAll": "Parcourir 200+ thèmes et modèles",
+    "seePremium": "Voir les avantages Premium"
+  },
+  "mcpPage": {
+    "heroTitle": "Serveur MCP Kanka: connecte ton assistant IA à ton monde",
+    "heroLead": "Donne à Claude, ChatGPT, Cursor ou tout assistant compatible MCP un accès complet en lecture, création, édition et suppression à tes campagnes Kanka — pour préparer tes sessions, vérifier ton canon et mettre à jour ton monde en quelques secondes.",
+    "heroTrailing": "Inclus dans les abonnements Wyvern et Elemental. Zéro entraînement IA sur ton lore — 100% optionnel.",
+    "heroCta": "Commencer gratuitement — débloquer MCP avec Wyvern",
+    "appSetupCta": "Déjà abonné? Configurer MCP dans l’app",
+    "capabilitiesTitle": "Une vraie boîte à outils lecture et écriture pour ta campagne",
+    "capabilitiesLead": "Contrairement aux intégrations en lecture seule, le serveur MCP de Kanka permet à ton assistant de lire, créer, modifier et supprimer tes entrées tout en respectant tes permissions.",
+    "c1Badge": "Lecture et recherche",
+    "c1Title": "Vérifications de lore et de canon en direct",
+    "c1Body": "Demande à ton assistant qui dirige une cité, ce qui s’est passé il y a trois sessions ou quelles factions s’opposent — directement depuis tes fiches Kanka.",
+    "c2Badge": "Création",
+    "c2Title": "Rédige et enregistre tes fiches en une étape",
+    "c2Body": "Imagine des PNJ, tavernes, quêtes ou résumés avec ton assistant puis enregistre-les directement dans les bonnes catégories Kanka, sans copier-coller.",
+    "c3Badge": "Édition",
+    "c3Title": "Mises à jour post-session en quelques secondes",
+    "c3Body": "Donne tes notes de fin de partie à ton assistant pour actualiser les attitudes de PNJ, objectifs de quêtes, butin et horloges de factions dans Kanka.",
+    "c4Badge": "Suppression et rangement",
+    "c4Title": "Nettoie et réorganise tes mondes",
+    "c4Body": "Supprime les brouillons obsolètes, élimine les doublons, harmonise tes fiches et restructure tes grandes campagnes sans clics répétitifs.",
+    "howTitle": "Connecte-toi en moins de 2 minutes",
+    "howLead": "Le serveur MCP officiel de Kanka fonctionne directement avec Claude Desktop, Claude Code, ChatGPT, Cursor et tout client Model Context Protocol.",
+    "step1Title": "Ouvre les réglages MCP dans Kanka",
+    "step1Body": "Connecte-toi avec un plan Wyvern ou Elemental et ouvre la page de configuration MCP dans l’application.",
+    "step2Title": "Connecte ton client MCP",
+    "step2Body": "Copie l’URL de ton serveur MCP Kanka et authentifie-toi proprement depuis Claude, ChatGPT, Cursor ou ton agent.",
+    "step3Title": "Lis, édite et construis ensemble",
+    "step3Body": "Interroge ton lore, crée des personnages, mets à jour tes quêtes après la partie ou nettoie tes notes directement depuis le chat.",
+    "ethicsTitle": "Apporte ton propre assistant. Zéro IA imposée.",
+    "ethicsBody": "Kanka est indépendant et 100% financé par ses abonnés depuis 2017. Nous n’entraînons jamais de modèles IA sur tes campagnes et n’imposons aucun gadget IA dans ton espace — MCP est strictement optionnel.",
+    "trust1Title": "100% optionnel",
+    "trust1Body": "Actif uniquement si tu connectes explicitement un client",
+    "trust2Title": "Aucun entraînement IA",
+    "trust2Body": "Kanka n’entraîne jamais de modèles sur ton monde ou ton lore",
+    "trust3Title": "Wyvern et Elemental",
+    "trust3Body": "Inclus avec 3+ campagnes premium et une expérience sans pub",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "q1": "Que peut faire un assistant IA avec le serveur MCP de Kanka?",
+      "a1": "Le serveur MCP de Kanka gère la lecture, la création, l’édition et la suppression complètes: recherche de lore, vérification du canon, création de fiches, mises à jour post-session et nettoyage de notes.",
+      "q2": "Quels assistants IA fonctionnent avec Kanka MCP?",
+      "a2": "Tout client compatible avec le protocole ouvert Model Context Protocol (MCP): Claude Desktop, Claude Code, ChatGPT, Cursor, Windsurf et agents personnalisés.",
+      "q3": "Quels plans Kanka incluent l’accès au serveur MCP?",
+      "a3": "L’accès au serveur MCP est inclus dans les abonnements Wyvern et Elemental, avec plusieurs campagnes premium, des fichiers plus lourds, l’importateur de campagne et une expérience sans publicité.",
+      "q4": "Kanka utilise-t-il mes campagnes pour entraîner une IA?",
+      "a4": "Non. Kanka n’entraîne jamais de modèles IA sur tes contenus et n’impose aucune fonction IA dans tes campagnes. MCP est 100% opt-in."
+    },
+    "ctaTitle": "Prêt à connecter ton monde à MCP?",
+    "ctaBody": "Commence ta campagne gratuitement sur Kobold, ou passe à Wyvern pour débloquer le serveur MCP lecture/écriture complet, 3 campagnes premium et 25 MiB d’envoi.",
+    "seePricing": "Voir tous les plans et tarifs"
+  },
+  "vttCompanion": {
+    "title": "Kanka + Foundry VTT et Roll20",
+    "lead": "Ton VTT gère les combats, les pions et les dés. Kanka gère ton monde vivant, ton portail de lore joueurs, tes calendriers et l’historique des sessions — pour une table rapide et une campagne organisée entre deux parties.",
+    "divisionTitle": "Pourquoi les MJ associent Kanka à un Virtual Tabletop",
+    "divisionBody1": "Les VTT comme Foundry VTT et Roll20 excellent pendant les combats: cartes tactiques, éclairage dynamique, feuilles de perso et jets automatisés. Y entasser des centaines de PNJ, chronologies et fiches de lore ralentit la table et empêche les joueurs d’y accéder quand le serveur est éteint.",
+    "divisionBody2": "Associer Kanka à ton VTT confie à chaque outil ce qu’il fait de mieux: Kanka devient ton wiki de campagne toujours en ligne, tandis que Foundry VTT ou Roll20 reste fluide pour la soirée de jeu.",
+    "table": {
+      "colJob": "Rôle dans la campagne",
+      "colVtt": "Foundry VTT / Roll20",
+      "loreJob": "Wiki du monde, PNJ et lore connecté",
+      "loreKanka": "20+ catégories structurées, {'@'}mentions, toiles de relations et recherche instantanée",
+      "loreVtt": "Dossiers de journaux plats; ralentit quand l’univers grandit",
+      "betweenJob": "Accès joueurs entre les sessions",
+      "betweenKanka": "Toujours en ligne sur PC, tablette et téléphone — même VTT éteint",
+      "betweenVtt": "Foundry nécessite un serveur allumé; les journaux Roll20 sont peu pratiques sur mobile",
+      "timeJob": "Calendriers, chronologies et quêtes",
+      "timeKanka": "Calendriers fantasy natifs avec lunes, chronologies par ères et suivi de quêtes",
+      "timeVtt": "Demande des modules additionnels ou un suivi manuel",
+      "combatJob": "Combat tactique, pions et dés",
+      "combatKanka": "Conserve stats, capacités et inventaires comme référence",
+      "combatVtt": "Conçu pour les cartes tactiques, l’éclairage dynamique, les pions et les jets",
+      "syncJob": "Intégration",
+      "syncKanka": "API REST gratuite + module Kanka-Foundry + serveur MCP pour assistants IA",
+      "syncVtt": "Foundry importe les journaux via Kanka-Foundry; Roll20 renvoie vers les liens Kanka"
+    },
+    "foundryTitle": "Utiliser Kanka avec Foundry VTT (module Kanka-Foundry)",
+    "foundryBody1": "Foundry VTT dispose d’un module communautaire populaire, Kanka-Foundry, qui se connecte directement à ta campagne via l’API REST de Kanka.",
+    "foundryBullet1": "Synchronise personnages, lieux, organisations, objets, quêtes et notes de Kanka vers les Journaux Foundry VTT.",
+    "foundryBullet2": "Préserve texte enrichi, portraits, résumés et liens dynamiques entre entrées importées.",
+    "foundryBullet3": "Traduit les paramètres de visibilité Kanka en permissions Foundry pour garder tes secrets cachés.",
+    "foundryBullet4": "Prépare partout sur Kanka (PC, tablette, mobile) puis synchronise dans Foundry avant la session.",
+    "foundrySetupLabel": "Installation rapide:",
+    "foundrySetupSteps": "Installe Kanka-Foundry depuis le navigateur de modules Foundry, génère un jeton API gratuit dans tes réglages Kanka et colle ton jeton ainsi que l’ID de campagne.",
+    "foundryModuleLink": "Voir Kanka-Foundry sur GitHub",
+    "roll20Title": "Utiliser Kanka avec Roll20",
+    "roll20Body1": "Roll20 brille pour les cartes tactiques, pions et fiches en navigateur, mais les gros dossiers d’aides de jeu deviennent vite difficiles à fouiller sur une longue campagne.",
+    "roll20Body2": "Les MJ qui associent Kanka à Roll20 gardent Roll20 léger pour le combat tout en faisant de Kanka le portail permanent du groupe:",
+    "roll20Bullet1": "Ajoute des liens vers tes fiches Kanka directement dans les bios de personnages ou aides de jeu Roll20.",
+    "roll20Bullet2": "Offre à tes joueurs un accès mobile 24/7 aux résumés, cartes régionales et lore sans saturer ton quota Roll20.",
+    "roll20Bullet3": "Garde toute ta préparation MJ, tes secrets et calendriers dans Kanka — privé par défaut sur le plan gratuit.",
+    "calloutTitle": "Tu as déjà des notes en Markdown ou tableur?",
+    "calloutBody": "Importe ton univers dans Kanka en quelques minutes avec l’importateur CSV et Markdown gratuit, puis connecte Foundry VTT ou lie tes pages depuis Roll20.",
+    "ctaLink": "Créer ton monde compagnon VTT gratuitement",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "q1": "Kanka s’intègre-t-il avec Foundry VTT?",
+      "a1": "Oui. Le module communautaire Kanka-Foundry se connecte à ta campagne via un jeton API Kanka et importe personnages, lieux, organisations, objets et notes dans Foundry VTT en tant que Journaux reliés.",
+      "q2": "Faut-il un abonnement payant pour utiliser Kanka avec Foundry VTT ou Roll20?",
+      "a2": "Non. Le plan gratuit Kobold inclut campagnes illimitées, entrées illimitées, joueurs illimités et accès à l’API REST. Les offres payantes augmentent la limite API jusqu’à 90 requêtes/minute.",
+      "q3": "Comment les MJ utilisent-ils Kanka avec Roll20?",
+      "a3": "La plupart gardent Roll20 pour les combats, pions et dés tout en centralisant PNJ, factions, cartes régionales et résumés dans Kanka — avec des liens directs depuis les aides de jeu Roll20.",
+      "q4": "Kanka remplace-t-il Foundry VTT ou Roll20?",
+      "a4": "Non, ils se complètent. Foundry VTT et Roll20 gèrent les cartes tactiques et les dés; Kanka gère le worldbuilding, la mémoire de campagne, les calendriers, chronologies et secrets MJ."
+    }
+  },
+  "marketing": {
+    "campaignManager": {
+      "pitchTitle": "Prépare plus vite et mène tes parties sans fouiller dans tes docs",
+      "pitchBody": "Rassemble PNJ, quêtes, résumés de session et secrets de MJ sur un seul tableau de bord clair. Révèle le lore au fil des découvertes et retrouve chaque piste en quelques secondes.",
+      "previewAlt": "Tableau de bord Kanka organisant PNJ, quêtes et préparation de session",
+      "f1Title": "Secrets MJ sans spoiler",
+      "f1Lead": "Privé par défaut sur le plan gratuit. Cache des notes, relations ou repères de carte et prévisualise comme n’importe quel joueur.",
+      "f2Title": "Quêtes et résumés",
+      "f2Lead": "Suis tes quêtes actives, le butin du groupe et tes journaux de session — avec des {'@'}mentions reliant automatiquement chaque fiche.",
+      "f3Title": "Joueurs gratuits illimités",
+      "f3Lead": "Invite toute ta table gratuitement avec des rôles précis pour qu’ils consultent le lore entre deux séances.",
+      "f4Title": "Compatible Foundry et Roll20",
+      "f4Lead": "Synchronise tes fiches dans Foundry VTT via Kanka-Foundry ou utilise Kanka à côté de Roll20."
+    },
+    "ttrpgTools": {
+      "pitchTitle": "Une boîte à outils JDR complète — prête dès la première minute",
+      "pitchBody": "Fini le bricolage d’apps de notes et de plugins fragiles. Kanka réunit cartes interactives, calendriers fantasy, chronologies, inventaires, capacités et import CSV/Markdown gratuit.",
+      "previewAlt": "Carte interactive Kanka avec repères et calques",
+      "f1Title": "Cartes interactives multi-calques",
+      "f1Lead": "Importe tes cartes du monde ou de donjons, trace des territoires et place des repères à visibilité contrôlée.",
+      "f2Title": "Calendriers fantasy sur mesure",
+      "f2Lead": "Crée tes mois, lunes, saisons et météo — et avance la date de ta campagne en un clic.",
+      "f3Title": "Import CSV et Markdown gratuit",
+      "f3Lead": "Importe tes notes depuis Obsidian, Notion ou un tableur gratuitement — et exporte quand tu veux.",
+      "f4Title": "Tous systèmes + API et MCP",
+      "f4Lead": "Fonctionne pour D&D 5e, Pathfinder 2e, Daggerheart et homebrew — avec propriétés personnalisées, API REST et serveur MCP."
+    },
+    "worldbuilding": {
+      "pitchTitle": "Relie chaque personnage, royaume et ère en une toile vivante",
+      "pitchBody": "Bâtis des mondes cohérents du premier chapitre à la cinquième année. Relie personnages, familles, factions, cartes et chronologies avec des {'@'}mentions — privé et gratuit pour toujours.",
+      "f1Title": "20+ catégories structurées",
+      "f1Lead": "Personnages, lieux, organisations, familles, chronologies, calendriers, cartes et catégories personnalisées reliés par {'@'}mentions.",
+      "f2Title": "Chronologies et calendriers",
+      "f2Lead": "Cartographie ères historiques, cycles lunaires et événements saisonniers directement liés aux personnages concernés.",
+      "f3Title": "Illimité et privé gratuitement",
+      "f3Lead": "Mondes illimités, entrées illimitées et confidentialité par défaut — aucun paywall sur les outils essentiels.",
+      "f4Title": "Zéro verrouillage, export libre",
+      "f4Lead": "Importe Markdown/CSV gratuitement et exporte tout ton monde quand tu veux. Code source visible et indépendant depuis 2017."
+    }
   }
 }

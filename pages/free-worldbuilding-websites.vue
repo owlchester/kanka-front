@@ -46,7 +46,7 @@
 
     <h2 class="text-purple">{{ $t('freeWorldbuilding.kankaTitle', '1. Kanka (Best overall free worldbuilding website)') }}</h2>
     <p>{{ $t('freeWorldbuilding.kankaBody1', "Kanka gives you unlimited campaigns, unlimited entries, and unlimited players on the free plan. Your worlds are private by default, and you get built-in interactive maps, custom calendars, timelines, quests, and {'@'}mentions without needing plugins or paid upgrades.") }}</p>
-    <p>{{ $t('freeWorldbuilding.kankaBody2', 'You can also export your entire campaign anytime on any plan, including the free tier. Optional paid plans (starting at $4.99/mo) add larger file uploads, custom themes, and community plugins, while keeping all core worldbuilding tools free forever.') }}</p>
+    <p>{{ $t('freeWorldbuilding.kankaBody2', 'You can also import existing Markdown or CSV notes for free and export your entire campaign anytime on any plan, including the free tier. Optional paid plans (starting at $4.99/mo) add larger file uploads, custom themes, community plugins, and MCP server access, while keeping all core worldbuilding tools free forever.') }}</p>
 
     <Preview
         url="images/screenshots/thaelia-dashboard.png"
@@ -133,6 +133,9 @@
       </NuxtLink>
       <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
         {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
+      </NuxtLink>
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+        {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
       </NuxtLink>
     </div>
   </Section>

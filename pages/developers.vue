@@ -1,9 +1,11 @@
 <script setup lang="ts">
 const { t } = useI18n()
+const localePath = useLocalePath()
 const runtimeConfig = useRuntimeConfig().public
 
 const apiDocsUrl = `${runtimeConfig.app}/api-docs/1.0/overview`
 const apiSetupUrl = `${runtimeConfig.app}/api-docs/1.0/setup`
+const appMcpUrl = `${runtimeConfig.app}/mcp`
 const title = `${t('developerResources.title')} - Kanka`
 const description = t('developerResources.lead')
 
@@ -46,6 +48,19 @@ useSeo({
         <a :href="apiSetupUrl" class="btn-round rounded-full">
           {{ $t('developerResources.setupLink') }}
         </a>
+      </article>
+
+      <article class="rounded border p-6 flex flex-col gap-4 md:col-span-2 bg-purple/5 border-purple/20">
+        <h2 class="text-purple">{{ $t('developerResources.mcpTitle', 'Official MCP Server (Read, Create, Edit & Delete)') }}</h2>
+        <p class="grow">{{ $t('developerResources.mcpBody', 'Connect Claude, ChatGPT, Cursor, or custom AI agents directly to your Kanka campaigns through the Model Context Protocol. Included with Wyvern and Elemental subscriptions.') }}</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <NuxtLink :to="localePath('/mcp')" class="btn-round rounded-full">
+            {{ $t('developerResources.mcpLearnMore', 'Explore Kanka MCP Server') }}
+          </NuxtLink>
+          <a :href="appMcpUrl" rel="nofollow" class="btn rounded-full">
+            {{ $t('developerResources.mcpAppLink', 'Configure in app') }}
+          </a>
+        </div>
       </article>
 
       <article class="p-6 flex flex-col gap-4 md:col-span-2">

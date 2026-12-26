@@ -9,6 +9,8 @@ Kanka is available at https://kanka.io. The web app is at https://app.kanka.io.
 - [Home](https://kanka.io/): Overview of Kanka's features and benefits
 - [Pricing](https://kanka.io/pricing): Free tier and paid plans (Owlbear, Wyvern, Elemental)
 - [Features](https://kanka.io/features): Full list of worldbuilding and campaign management tools
+- [MCP Server](https://kanka.io/mcp): Official read/write Model Context Protocol server connecting Claude, ChatGPT, Cursor, and AI agents to Kanka campaigns (Wyvern & Elemental)
+- [Kanka + Foundry VTT & Roll20](https://kanka.io/kanka-foundry-vtt-roll20): Pairing Kanka with Virtual Tabletops via the Kanka-Foundry module and Roll20 workflows
 
 ## Use cases
 
@@ -36,7 +38,8 @@ Kanka is built by Jay and Jon, two passionate worldbuilders and TTRPG knucklehea
 
 ## Developer resources
 
-- [Developer resources](https://kanka.io/developers): Overview of Kanka's REST API, authentication, API base URL, and machine-readable resources
+- [Developer resources](https://kanka.io/developers): Overview of Kanka's REST API, MCP server, authentication, API base URL, and machine-readable resources
+- [Kanka MCP Server](https://kanka.io/mcp): Read, create, edit, and delete Kanka entities from MCP-compatible AI assistants (configure in app at https://app.kanka.io/mcp)
 - [Kanka API documentation](https://app.kanka.io/api-docs/1.0/overview): REST API endpoint reference
 - [API setup and authentication](https://app.kanka.io/api-docs/1.0/setup): API key creation, Bearer token authentication, endpoints, and rate limits
 - [Kanka API base URL](https://api.kanka.io/1.0): Base URL for API requests

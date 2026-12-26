@@ -14,7 +14,8 @@
     "guides": "Worldbuilding Guides",
     "learn": "Learning Hub",
     "skipToContent": "Skip to content",
-    "language": "Change language"
+    "language": "Change language",
+    "mcp": "MCP Server"
   },
   "footer": {
     "tagline1": "Made with ❤️ in Geneva, Switzerland",
@@ -52,7 +53,9 @@
       "guideStart": "Start creating your world",
       "guideHowMuch": "How much worldbuilding do you need",
       "comparisonNotion": "Kanka vs Notion",
-      "freeWorldbuilding": "Free worldbuilding websites"
+      "freeWorldbuilding": "Free worldbuilding websites",
+      "mcp": "MCP server",
+      "vttCompanion": "Kanka + Foundry VTT & Roll20"
     },
     "community": {
       "title": "Community",
@@ -322,7 +325,9 @@
       "marketplace": "Marketplace",
       "theming": "Theming",
       "familyTrees": "Family trees",
-      "webhooks": "Webhooks"
+      "webhooks": "Webhooks",
+      "importer": "CSV & Markdown Importer",
+      "mcp": "MCP Server"
     },
     "general": {
       "title": "General",
@@ -338,7 +343,9 @@
       "updatesDiscord": "Discord",
       "dashboardsTitle": "Campaign dashboards",
       "dashboardsBody": "The dashboard is your campaign's home base. Customize it with widgets from a broad selection of options, arranging everything the way your group needs it. Running a large west march campaign with multiple player groups? Premium campaigns can set up separate dashboards tailored to each role.",
-      "dashboardsCaption": "Fully customizable dashboards for your worlds"
+      "dashboardsCaption": "Fully customizable dashboards for your worlds",
+      "importerTitle": "Free CSV & Markdown Importer",
+      "importerBody": "Switching from Obsidian, Notion, LegendKeeper, or spreadsheets? Import your Markdown notes and CSV files directly into Kanka for free—and export your entire campaign anytime with zero lock-in."
     },
     "rpgs": {
       "title": "RPGs",
@@ -396,7 +403,9 @@
       "familyTreesTitle": "Family trees",
       "familyTreesBody": "Families in premium campaign have access to beautiful family trees.",
       "webhooksTitle": "Webhooks",
-      "webhooksBody": "Premium campaigns can define workflows that send updates to Discord and other tools through webhooks when changes to entries are made."
+      "webhooksBody": "Premium campaigns can define workflows that send updates to Discord and other tools through webhooks when changes to entries are made.",
+      "mcpTitle": "Official MCP Server",
+      "mcpBody": "Connect Claude, ChatGPT, Cursor, or any MCP-compatible assistant directly to your Kanka campaigns with full read, create, edit, and delete support (Wyvern & Elemental)."
     },
     "cta": {
       "title": "Like what you see? Create a free account now",
@@ -583,7 +592,14 @@
     "vsWorldAnvil": "Kanka vs World Anvil",
     "vsObsidian": "Kanka vs Obsidian",
     "vsLegendKeeper": "Kanka vs LegendKeeper",
-    "vsNotion": "Kanka vs Notion"
+    "vsNotion": "Kanka vs Notion",
+    "vttCompanion": "Kanka + Foundry VTT & Roll20",
+    "table": {
+      "importer": "Import & migration",
+      "importerKanka": "Free built-in CSV & Markdown importer + full export anytime",
+      "mcp": "AI assistant MCP server",
+      "mcpKanka": "Official read/write MCP server (Wyvern & Elemental)"
+    }
   },
   "comparison": {
     "title": "Kanka vs World Anvil: Choosing Your Worldbuilding Platform",
@@ -610,7 +626,9 @@
       "ownershipComp": "Closed-source; export options vary by tier",
       "price": "Starting price",
       "priceKanka": "Free forever; paid from $4.99/mo",
-      "priceComp": "Paid tiers required for private worlds"
+      "priceComp": "Paid tiers required for private worlds",
+      "importerComp": "Full export tied to paid tiers",
+      "mcpComp": "No official MCP server"
     },
     "ownershipTitle": "Data Ownership & Transparency",
     "ownershipBody1": "Your world is yours. Kanka lets you export your entire campaign whenever you want, with no paywall locking your lore inside. Kanka is also source-available on GitHub, meaning you can inspect how it works rather than trusting a closed black box. Oh, and we've been independent and subscriber-funded since 2017.",
@@ -666,7 +684,9 @@
       "a3": "Kanka uses a clean, consistent interface across 20+ entity types so you can start building in minutes without configuring complex CSS or dozens of article templates.",
       "q4": "Can I export my campaign data from Kanka anytime?",
       "a4": "Yes. Every user—including free accounts—can export their entire campaign data anytime with no paywall, and Kanka’s codebase is source-available on GitHub."
-    }
+    },
+    "switcherTitle": "Bring your existing world to Kanka in minutes",
+    "switcherBody": "Have lore stored in Markdown or CSV spreadsheets? Kanka’s built-in CSV and Markdown importer is free on every account—and unlike closed platforms, you can always export your entire campaign anytime with no paywall."
   },
   "comparisonObsidian": {
     "title": "Kanka vs Obsidian for Worldbuilding & TTRPGs",
@@ -693,7 +713,9 @@
       "pricingComp": "Free app; official Sync and Publish are paid add-ons",
       "independence": "Independence",
       "independenceKanka": "Independent, no VC, subscriber-funded since 2017; source-available",
-      "independenceComp": "Independent, no VC, user-supported; closed-source"
+      "independenceComp": "Independent, no VC, user-supported; closed-source",
+      "importerComp": "Native local Markdown files",
+      "mcpComp": "Third-party community plugins or local file tools"
     },
     "setupTitle": "Purpose-Built vs. DIY Plugin Stack",
     "setupBody1": "Obsidian can do almost anything if you install and maintain the right community plugins: dataview, calendars, leaflet maps, fantasy statblocks, and CSS snippets. That flexibility is great if you love tinkering with your setup, though it can quickly turn into a kitchen-sink project where you spend more time configuring tools than building your world.",
@@ -726,7 +748,20 @@
     "chooseObsidian3": "You are building purely solo and rarely need live player permissions",
     "testimonialRole": "Owlbear subscriber",
     "testimonialQuote": "\"I got fed up with Obsidian's lack of focus and World Anvil's clunkiness, so here I am, building my own world—and so far I'm really liking the app.\"",
-    "ctaLink": "Start building your world for free"
+    "ctaLink": "Start building your world for free",
+    "switcherTitle": "Move your Obsidian Markdown vault in minutes",
+    "switcherBody": "Already wrote dozens of notes in Obsidian? Kanka includes a free CSV and Markdown importer on the Kobold plan so you can bring your existing Markdown notes straight into a collaborative, player-ready campaign without retyping everything.",
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "q1": "Can I import my Obsidian Markdown notes into Kanka?",
+      "a1": "Yes. Kanka includes a free CSV and Markdown importer on the free Kobold plan so you can import your existing Obsidian Markdown notes into characters, locations, journals, and other structured categories.",
+      "q2": "How does sharing with players compare between Kanka and Obsidian?",
+      "a2": "Obsidian is built for solo local notes, so sharing with players requires paid Obsidian Publish or custom Git setups. Kanka lets you invite unlimited players for free with per-entry, per-relation, and per-map-pin permissions—plus a \"Preview as player\" view.",
+      "q3": "Do I need plugins in Kanka for maps, calendars, and timelines?",
+      "a3": "No. Interactive multi-layer maps, custom fantasy calendars with moons and seasons, era timelines, quests, and {'@'}mentions are native core features in Kanka—no community plugins to configure or maintain.",
+      "q4": "Can I still export my data if I ever want local files back?",
+      "a4": "Yes. Every Kanka user—including on the free tier—can export their full campaign data anytime with no paywall or lock-in."
+    }
   },
   "comparisonLegendKeeper": {
     "title": "Kanka vs LegendKeeper: Worldbuilding Tool Comparison",
@@ -756,7 +791,9 @@
       "languagesComp": "English-focused",
       "stability": "Track record & transparency",
       "stabilityKanka": "Independent since 2017; source-available; export anytime",
-      "stabilityComp": "Independent; closed-source"
+      "stabilityComp": "Independent; closed-source",
+      "importerComp": "Markdown/HTML export available",
+      "mcpComp": "No official MCP server"
     },
     "pricingTitle": "Free-Forever Plan vs. Subscription-Only",
     "pricingBody1": "One of the biggest differences is how you get started. LegendKeeper is a paid product with a short free trial. If you stop subscribing, you lose edit access to your world.",
@@ -786,7 +823,20 @@
     "chooseLK3": "You are comfortable with a paid-only subscription from day one",
     "testimonialRole": "Worldbuilder & GM",
     "testimonialQuote": "\"Got annoyed with how LegendKeeper felt, and other tools seemed overly complicated for no good reason. Kanka has helped me organize my world and thoughts on a much deeper level.\"",
-    "ctaLink": "Start your free campaign in Kanka"
+    "ctaLink": "Start your free campaign in Kanka",
+    "switcherTitle": "Switch from LegendKeeper without starting over",
+    "switcherBody": "Export your LegendKeeper pages as Markdown and bring them straight into Kanka using our free built-in CSV and Markdown importer—then invite unlimited players for free.",
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "q1": "Does Kanka have a free-forever plan unlike LegendKeeper?",
+      "a1": "Yes. Kanka’s Kobold plan is free forever with unlimited campaigns, unlimited entries, interactive maps, custom calendars, timelines, and granular player permissions. LegendKeeper only offers a short trial before requiring a paid subscription.",
+      "q2": "Can I move my LegendKeeper world into Kanka?",
+      "a2": "Yes. Export your LegendKeeper pages as Markdown and upload them using Kanka’s free built-in CSV and Markdown importer to populate your campaign quickly.",
+      "q3": "Does Kanka include calendars and quests out of the box?",
+      "a3": "Yes. Custom fantasy calendars (with moons, seasons, and weather), era-based timelines, quest trackers, inventories, and session journals are built into Kanka and automatically connect to your characters and locations.",
+      "q4": "Is Kanka available in languages other than English?",
+      "a4": "Yes. Kanka is localized in English, French, German, Spanish, and Brazilian Portuguese, so international tables can use the app in their preferred language."
+    }
   },
   "kb": {
     "title": "Kanka Knowledge Base",
@@ -925,7 +975,11 @@
     "machineReadableTitle": "Machine-readable resources",
     "machineReadableBody": "Use llms.txt as a concise index of Kanka's public resources and developer documentation.",
     "llmsLink": "Read llms.txt",
-    "baseUrlTitle": "API base URL"
+    "baseUrlTitle": "API base URL",
+    "mcpTitle": "Official MCP Server (Read, Create, Edit & Delete)",
+    "mcpBody": "Connect Claude, ChatGPT, Cursor, or custom AI agents directly to your Kanka campaigns through the Model Context Protocol. Included with Wyvern and Elemental subscriptions.",
+    "mcpLearnMore": "Explore Kanka MCP Server",
+    "mcpAppLink": "Configure in app"
   },
   "comparisonNotion": {
     "title": "Kanka vs Notion for D&D & Worldbuilding",
@@ -984,7 +1038,9 @@
       "mentionsComp": "{'@'}mentions and page links across workspace",
       "ownership": "Data ownership & export",
       "ownershipKanka": "Full campaign export anytime; source-available on GitHub",
-      "ownershipComp": "Markdown/CSV/HTML export; closed-source SaaS"
+      "ownershipComp": "Markdown/CSV/HTML export; closed-source SaaS",
+      "importerComp": "Imports Markdown/CSV, but subject to 5,000-block free cap",
+      "mcpComp": "Notion MCP / paid Notion AI add-ons"
     },
     "faq": {
       "q1": "Is Kanka better than Notion for D&D and worldbuilding?",
@@ -995,7 +1051,9 @@
       "a3": "Yes. Kanka has native multi-layer maps with clickable pins and polygons, plus custom fantasy calendars with moons, seasons, and automatic character age tracking—features Notion does not support natively.",
       "q4": "Can I export my worldbuilding data from Kanka?",
       "a4": "Yes. You can export your entire campaign anytime on any plan, including the free tier, with no paywall or lock-in."
-    }
+    },
+    "switcherTitle": "Export from Notion and import into Kanka for free",
+    "switcherBody": "Already built NPC databases or session notes in Notion? Export your Notion workspace as Markdown & CSV and import it straight into Kanka for free on the Kobold plan—zero block limits, zero manual copy-pasting."
   },
   "freeWorldbuilding": {
     "title": "Best Free Worldbuilding Websites (2026)",
@@ -1091,5 +1149,76 @@
     "title": "Put this into practice in Kanka",
     "body": "Create unlimited characters, locations, maps, timelines, and private GM notes — free forever, no credit card required.",
     "button": "Start your free campaign"
+  },
+  "switcherCallout": {
+    "badge": "Free importer included",
+    "b1": "Import Markdown files and CSV spreadsheets for free on the Kobold plan — no paywall.",
+    "b2": "Keep your worlds private by default with granular player permissions from day one.",
+    "b3": "Full campaign export anytime, so you never trade one lock-in for another.",
+    "cta": "Import your world free in Kanka",
+    "seePricing": "Compare free vs paid plans"
+  },
+  "pluginShowcase": {
+    "badge": "200+ Community Plugins",
+    "title": "Install community themes & RPG templates in one click",
+    "lead": "Explore themes, statblock templates, and worldbuilding packs created by Kanka’s community on the Plugin Library—no custom CSS required.",
+    "tagTemplate": "Template",
+    "tagTheme": "Theme",
+    "tagPack": "Pack",
+    "p1Title": "D&D 5e Character & Statblock Templates",
+    "p1Body": "Ready-to-use character sheets, monster statblocks, and spell trackers powered by Kanka’s custom attributes.",
+    "p2Title": "Dark Fantasy & Gothic Themes",
+    "p2Body": "Restyle your entire campaign into a moody dark-mode worldbook in one click—zero CSS coding needed.",
+    "p3Title": "Parchment & Classic Tome Themes",
+    "p3Body": "Give fantasy campaigns a rich, chronicle-inspired look that immerses players every time they open your world.",
+    "p4Title": "Sci-Fi & Cyberpunk Themes",
+    "p4Body": "Sleek terminal layouts and futuristic styling built for space opera, cyberpunk, and modern TTRPG settings.",
+    "p5Title": "Pathfinder 2e & Settlement Packs",
+    "p5Body": "Standardized settlement stat blocks, faction reputation trackers, and subsystem templates you can reuse across campaigns.",
+    "p6Title": "Worldbuilding & Story Bible Kits",
+    "p6Body": "Structured attribute packs for magic systems, pantheons, noble houses, and novel chapter outlines.",
+    "exploreCard": "Explore on Plugin Library",
+    "browseAll": "Browse 200+ themes & templates",
+    "seePremium": "See Premium Campaign perks"
+  },
+  "marketing": {
+    "campaignManager": {
+      "pitchTitle": "Prep faster and run live sessions without hunting through docs",
+      "pitchBody": "Keep NPCs, quests, session journals, and private GM secrets connected in one clean dashboard. Reveal lore to players as they discover it—and find any plot thread in seconds mid-session.",
+      "previewAlt": "Kanka campaign manager dashboard organizing NPCs, quests, and session prep",
+      "f1Title": "Spoiler-free GM secrets",
+      "f1Lead": "Private by default on the free plan. Hide individual notes, relations, or map pins and preview as any player.",
+      "f2Title": "Quests & session recaps",
+      "f2Lead": "Track active quests, party loot, and session journals—with {'@'}mentions linking every NPC and location automatically.",
+      "f3Title": "Unlimited free players",
+      "f3Lead": "Invite your whole table for free with role-based permissions so players can read lore between sessions.",
+      "f4Title": "Pairs with Foundry & Roll20",
+      "f4Lead": "Sync entries into Foundry VTT via Kanka-Foundry or run Kanka alongside Roll20 as your 24/7 campaign portal."
+    },
+    "ttrpgTools": {
+      "pitchTitle": "One purpose-built TTRPG toolkit—ready out of the box",
+      "pitchBody": "Stop duct-taping note apps and fragile plugins together. Kanka gives you interactive maps, custom fantasy calendars, era timelines, inventories, abilities, and free CSV/Markdown import in one unified workspace.",
+      "previewAlt": "Kanka interactive TTRPG map with custom pins and layers",
+      "f1Title": "Interactive multi-layer maps",
+      "f1Lead": "Upload world or dungeon maps, draw territories, and drop permission-controlled pins linked straight to your lore.",
+      "f2Title": "Custom fantasy calendars",
+      "f2Lead": "Design custom months, moons, seasons, and weather—and advance your campaign day with one click.",
+      "f3Title": "Free CSV & Markdown import",
+      "f3Lead": "Bring existing notes from Obsidian, Notion, or spreadsheets straight into Kanka for free—and export anytime.",
+      "f4Title": "System-agnostic + API & MCP",
+      "f4Lead": "Works for D&D 5e, Pathfinder 2e, Daggerheart, and homebrew—with custom properties, REST API, and MCP server."
+    },
+    "worldbuilding": {
+      "pitchTitle": "Connect every character, kingdom, and era into one living web",
+      "pitchBody": "Build fictional worlds that stay consistent from chapter one to year five. Link characters, families, factions, maps, and timelines with {'@'}mentions—private by default and free forever.",
+      "f1Title": "20+ structured categories",
+      "f1Lead": "Characters, locations, organizations, families, timelines, calendars, maps, and custom categories linked with {'@'}mentions.",
+      "f2Title": "Timelines & fantasy calendars",
+      "f2Lead": "Map out historical eras, lunar cycles, and seasonal events linked straight to the people who lived them.",
+      "f3Title": "Unlimited & private for free",
+      "f3Lead": "Unlimited worlds, unlimited entries, and private worlds by default—no paywalls on core worldbuilding tools.",
+      "f4Title": "Zero lock-in, export anytime",
+      "f4Lead": "Import Markdown/CSV free and export your entire world anytime. Source-available and subscriber-funded since 2017."
+    }
   }
 }

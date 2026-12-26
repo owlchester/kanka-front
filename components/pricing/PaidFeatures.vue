@@ -114,8 +114,7 @@
       </tr>
       <tr>
         <td>
-          {{ $t('pricing.paidFeaturesTable.mcp') }}
-          <PricingMore url="https://app.kanka.io/mcp" />
+          <NuxtLink :to="localePath('/mcp')" class="link-blue">{{ $t('pricing.paidFeaturesTable.mcp') }}</NuxtLink>
         </td>
         <td class="text-light">—</td>
         <td class="text-light">—</td>

@@ -9,6 +9,12 @@
     <h2 class="text-purple">{{ $t('comparison.tableTitle', 'At a glance: Kanka vs World Anvil') }}</h2>
     <ComparisonTable competitor="World Anvil" :rows="comparisonRows" />
 
+    <SwitcherCallout
+      :title="$t('comparison.switcherTitle', 'Bring your existing world to Kanka in minutes')"
+      :body="$t('comparison.switcherBody', 'Have lore stored in Markdown or CSV spreadsheets? Kanka’s built-in CSV and Markdown importer is free on every account—and unlike closed platforms, you can always export your entire campaign anytime with no paywall.')"
+      tracking="vs_worldanvil_switcher"
+    />
+
     <h2 class="text-purple">{{ $t('comparison.interfaceTitle') }}</h2>
     <p>{{ $t('comparison.interfaceBody1') }}</p>
 
@@ -132,6 +138,9 @@
       <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
         {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
       </NuxtLink>
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+        {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
+      </NuxtLink>
     </div>
   </Section>
 </template>
@@ -176,6 +185,16 @@ const comparisonRows = computed(() => [
     feature: t('comparison.table.price', 'Starting price'),
     kanka: t('comparison.table.priceKanka', 'Free forever; paid from $4.99/mo'),
     competitor: t('comparison.table.priceComp', 'Paid tiers required for private worlds'),
+  },
+  {
+    feature: t('comparisonCommon.table.importer', 'Import & migration'),
+    kanka: t('comparisonCommon.table.importerKanka', 'Free built-in CSV & Markdown importer + full export anytime'),
+    competitor: t('comparison.table.importerComp', 'Full export tied to paid tiers'),
+  },
+  {
+    feature: t('comparisonCommon.table.mcp', 'AI assistant MCP server'),
+    kanka: t('comparisonCommon.table.mcpKanka', 'Official read/write MCP server (Wyvern & Elemental)'),
+    competitor: t('comparison.table.mcpComp', 'No official MCP server'),
   },
 ])
 

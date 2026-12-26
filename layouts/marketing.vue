@@ -20,7 +20,7 @@
 
       <div class="gap-2.5 items-center hidden lg:flex">
         <a :href="`${runtimeConfig.app}/login`" rel="nofollow" class="btn-login transition-colors duration-200">{{ $t('nav.signin') }}</a>
-        <a :href="navRegisterUrl" rel="nofollow" class="btn-register transition-colors duration-200" @click="trackRegisterClick('nav')">{{ $t('nav.register') }}</a>
+        <a :href="navRegisterUrl" rel="nofollow" class="btn-register transition-colors duration-200" @click="trackRegisterClick(`${pageSlug}_nav`)">{{ $t('nav.register') }}</a>
       </div>
 
       <div class="block lg:hidden" @click="toggle()">
@@ -36,7 +36,7 @@
           <a href="#features" class="link text-nav" @click="closeSidebar()">{{ $t('nav.features') }}</a>
           <a href="#pricing" class="link text-nav" @click="closeSidebar()">{{ $t('nav.pricing') }}</a>
           <a :href="`${runtimeConfig.app}/login`" rel="nofollow" class="btn-login transition-colors duration-200">{{ $t('nav.signin') }}</a>
-          <a :href="navMobileRegisterUrl" rel="nofollow" class="btn-register transition-colors duration-200" @click="trackRegisterClick('nav_mobile')">{{ $t('nav.register') }}</a>
+          <a :href="navMobileRegisterUrl" rel="nofollow" class="btn-register transition-colors duration-200" @click="trackRegisterClick(`${pageSlug}_nav_mobile`)">{{ $t('nav.register') }}</a>
         </div>
       </div>
     </nav>
@@ -49,8 +49,13 @@
 
 <script setup lang="ts">
 const runtimeConfig = useRuntimeConfig().public
-const navRegisterUrl = useRegisterUrl('nav')
-const navMobileRegisterUrl = useRegisterUrl('nav_mobile')
+const route = useRoute()
+const pageSlug = computed(() => {
+  const clean = route.path.replace(/^\/(fr|de|es|pt-BR)(?=\/|$)/, '').replace(/^\/+/, '').replace(/-/g, '_')
+  return clean || 'marketing'
+})
+const navRegisterUrl = useRegisterUrl(`${pageSlug.value}_nav`)
+const navMobileRegisterUrl = useRegisterUrl(`${pageSlug.value}_nav_mobile`)
 const open = ref(false)
 
 const toggle = () => {

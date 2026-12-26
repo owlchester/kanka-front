@@ -8,6 +8,12 @@
     <h2 class="text-purple">{{ $t('comparisonObsidian.tableTitle', 'At a glance: Kanka vs Obsidian') }}</h2>
     <ComparisonTable competitor="Obsidian" :rows="comparisonRows" />
 
+    <SwitcherCallout
+      :title="$t('comparisonObsidian.switcherTitle', 'Move your Obsidian Markdown vault in minutes')"
+      :body="$t('comparisonObsidian.switcherBody', 'Already wrote dozens of notes in Obsidian? Kanka includes a free CSV and Markdown importer on the Kobold plan so you can bring your existing Markdown notes straight into a collaborative, player-ready campaign without retyping everything.')"
+      tracking="vs_obsidian_switcher"
+    />
+
     <h2 class="text-purple">{{ $t('comparisonObsidian.setupTitle', 'Purpose-Built vs. DIY Plugin Stack') }}</h2>
     <p>{{ $t('comparisonObsidian.setupBody1', "Obsidian can do almost anything if you install and maintain the right community plugins—dataview, calendars, leaflet maps, fantasy statblocks, and CSS snippets. That flexibility is great if you love tinkering with your setup, though it can quickly turn into a kitchen-sink project where you spend more time configuring tools than building your world.") }}</p>
     <p>{{ $t('comparisonObsidian.setupBody2', "Kanka gives you 20+ structured worldbuilding categories, {'@'}mentions, relations, calendars, timelines, and quests already wired together from day one. Create a campaign and start building in minutes—on desktop, tablet, or phone—with zero plugins to maintain.") }}</p>
@@ -85,6 +91,11 @@
   </Section>
 
   <Section>
+    <h2 class="text-purple">{{ $t('comparisonObsidian.faqTitle', 'Frequently asked questions') }}</h2>
+    <PricingFaq :faqs="faqs" />
+  </Section>
+
+  <Section>
     <p>
       <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('vs_obsidian')">
           {{ $t('comparisonObsidian.ctaLink', 'Start building your world for free') }}
@@ -103,6 +114,9 @@
       </NuxtLink>
       <NuxtLink :to="localePath('/kanka-vs-notion')" class="btn">
         {{ $t('comparisonCommon.vsNotion', 'Kanka vs Notion') }}
+      </NuxtLink>
+      <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')" class="btn">
+        {{ $t('comparisonCommon.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}
       </NuxtLink>
     </div>
   </Section>
@@ -149,6 +163,39 @@ const comparisonRows = computed(() => [
     kanka: t('comparisonObsidian.table.independenceKanka', 'Independent, no VC, subscriber-funded since 2017; source-available'),
     competitor: t('comparisonObsidian.table.independenceComp', 'Independent, no VC, user-supported; closed-source'),
   },
+  {
+    feature: t('comparisonCommon.table.importer', 'Import & migration'),
+    kanka: t('comparisonCommon.table.importerKanka', 'Free built-in CSV & Markdown importer + full export anytime'),
+    competitor: t('comparisonObsidian.table.importerComp', 'Native local Markdown files'),
+  },
+  {
+    feature: t('comparisonCommon.table.mcp', 'AI assistant MCP server'),
+    kanka: t('comparisonCommon.table.mcpKanka', 'Official read/write MCP server (Wyvern & Elemental)'),
+    competitor: t('comparisonObsidian.table.mcpComp', 'Third-party community plugins or local file tools'),
+  },
+])
+
+const faqs = computed(() => [
+  {
+    id: 'obsidian-import',
+    q: t('comparisonObsidian.faq.q1', 'Can I import my Obsidian Markdown notes into Kanka?'),
+    a: t('comparisonObsidian.faq.a1', 'Yes. Kanka includes a free CSV and Markdown importer on the free Kobold plan so you can import your existing Obsidian Markdown notes into characters, locations, journals, and other structured categories.'),
+  },
+  {
+    id: 'obsidian-player-sharing',
+    q: t('comparisonObsidian.faq.q2', 'How does sharing with players compare between Kanka and Obsidian?'),
+    a: t('comparisonObsidian.faq.a2', 'Obsidian is built for solo local notes, so sharing with players requires paid Obsidian Publish or custom Git setups. Kanka lets you invite unlimited players for free with per-entry, per-relation, and per-map-pin permissions—plus a "Preview as player" view.'),
+  },
+  {
+    id: 'obsidian-plugins',
+    q: t('comparisonObsidian.faq.q3', 'Do I need plugins in Kanka for maps, calendars, and timelines?'),
+    a: t('comparisonObsidian.faq.a3', "No. Interactive multi-layer maps, custom fantasy calendars with moons and seasons, era timelines, quests, and {'@'}mentions are native core features in Kanka—no community plugins to configure or maintain."),
+  },
+  {
+    id: 'obsidian-export',
+    q: t('comparisonObsidian.faq.q4', 'Can I still export my data if I ever want local files back?'),
+    a: t('comparisonObsidian.faq.a4', 'Yes. Every Kanka user—including on the free tier—can export their full campaign data anytime with no paywall or lock-in.'),
+  },
 ])
 
 useSeo({
@@ -163,7 +210,16 @@ useSeo({
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanka.io" },
         { "@type": "ListItem", "position": 2, "name": "Kanka vs Obsidian", "item": "https://kanka.io/kanka-vs-obsidian" },
       ]
-    }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.value.map(item => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": item.a },
+      })),
+    },
   ],
 })
 </script>

@@ -12,6 +12,7 @@
                 <a href="#collaborative" class="text-purple">{{ $t('features.toc.collaborative') }}</a>
                 <a href="#dashboards" class="text-purple">{{ $t('features.toc.dashboards') }}</a>
                 <a href="#modular" class="text-purple">{{ $t('features.toc.modular') }}</a>
+                <a href="#importer" class="text-purple">{{ $t('features.toc.importer', 'CSV & Markdown Importer') }}</a>
                 <a href="#updates" class="text-purple">{{ $t('features.toc.updates') }}</a>
             </div>
 
@@ -41,6 +42,7 @@
                 <a href="#theming" class="text-purple">{{ $t('features.toc.theming') }}</a>
                 <a href="#family-trees" class="text-purple">{{ $t('features.toc.familyTrees') }}</a>
                 <a href="#webhooks" class="text-purple">{{ $t('features.toc.webhooks') }}</a>
+                <a href="#mcp" class="text-purple">{{ $t('features.toc.mcp', 'MCP Server') }}</a>
             </div>
         </div>
     </Section>
@@ -65,6 +67,11 @@
             <div id="updates" class="flex flex-col gap-5">
                 <h3>{{ $t('features.general.updatesTitle') }}</h3>
                 <p v-html="$t('features.general.updatesBody', { discord: `<a href='/go/discord' class='text-purple'>${$t('features.general.updatesDiscord')}</a>` })" />
+            </div>
+
+            <div id="importer" class="flex flex-col gap-5">
+                <h3>{{ $t('features.general.importerTitle', 'Free CSV & Markdown Importer') }}</h3>
+                <p>{{ $t('features.general.importerBody', 'Switching from Obsidian, Notion, LegendKeeper, or spreadsheets? Import your Markdown notes and CSV files directly into Kanka for free—and export your entire campaign anytime with zero lock-in.') }}</p>
             </div>
 
             <div id="dashboards" class="flex flex-col gap-5">
@@ -326,7 +333,7 @@
             /></a>
         </h2>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-8 mb-10 text-left">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-10 text-left">
             <div id="premium-campaigns" class="flex flex-col gap-5">
                 <h3>{{ $t('features.premium.premiumCampaignsTitle') }}</h3>
                 <p>{{ $t('features.premium.premiumCampaignsBody') }}</p>
@@ -355,7 +362,20 @@
                 <h3>{{ $t('features.premium.webhooksTitle') }}</h3>
                 <p>{{ $t('features.premium.webhooksBody') }}</p>
             </div>
+            <div id="mcp" class="flex flex-col gap-5">
+                <h3>{{ $t('features.premium.mcpTitle', 'Official MCP Server') }}</h3>
+                <p>{{ $t('features.premium.mcpBody', 'Connect Claude, ChatGPT, Cursor, or any MCP-compatible assistant directly to your Kanka campaigns with full read, create, edit, and delete support (Wyvern & Elemental).') }}</p>
+                <p class="mt-5">
+                    <NuxtLink :to="localePath('/mcp')" class="btn-round rounded-full">
+                        {{ $t('features.learnMore') }}
+                    </NuxtLink>
+                </p>
+            </div>
         </div>
+    </Section>
+
+    <Section id="plugins-showcase">
+        <PluginShowcase />
     </Section>
 
     <Section>

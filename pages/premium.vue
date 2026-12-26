@@ -18,6 +18,10 @@
     <PremiumCards />
   </Section>
 
+  <Section id="plugins-showcase">
+    <PluginShowcase :show-premium-link="false" />
+  </Section>
+
   <Section>
     <h2 class="text-purple">{{ $t('premiumPage.tableTitle') }}</h2>
     <p>

@@ -46,6 +46,8 @@
                     <NuxtLink :to="localePath('/kanka-vs-obsidian')">{{ $t('footer.resources.comparisonObsidian', 'Kanka vs Obsidian') }}</NuxtLink>
                     <NuxtLink :to="localePath('/kanka-vs-legendkeeper')">{{ $t('footer.resources.comparisonLegendKeeper', 'Kanka vs LegendKeeper') }}</NuxtLink>
                     <NuxtLink :to="localePath('/kanka-vs-notion')">{{ $t('footer.resources.comparisonNotion', 'Kanka vs Notion') }}</NuxtLink>
+                    <NuxtLink :to="localePath('/kanka-foundry-vtt-roll20')">{{ $t('footer.resources.vttCompanion', 'Kanka + Foundry VTT & Roll20') }}</NuxtLink>
+                    <NuxtLink :to="localePath('/mcp')">{{ $t('footer.resources.mcp', 'MCP server') }}</NuxtLink>
                     <NuxtLink :to="localePath('/learn')">{{ $t('footer.resources.learn') }}</NuxtLink>
                     <NuxtLink :to="localePath('/kb')">{{ $t('footer.resources.kb') }}</NuxtLink>
                     <NuxtLink :to="localePath('/developers')">{{ $t('footer.resources.developerResources') }}</NuxtLink>
