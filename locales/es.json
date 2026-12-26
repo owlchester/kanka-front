@@ -103,51 +103,37 @@
     },
     "comparePlans": "Comparar planes",
     "paidFeatures": {
-      "title": "Funciones de pago",
-      "lead": "Apoyar a Kanka con una suscripción te da acceso a las siguientes funciones y mejoras."
+      "title": "Compara los planes",
+      "yearly": "Estas ventajas se aplican a tu cuenta. Los precios mensuales corresponden al pago anual.",
+      "monthly": "Estas ventajas se aplican a tu cuenta. Pagas el precio indicado cada mes."
     },
     "premium": {
       "title": "Campañas premium",
-      "lead": "Todas nuestras suscripciones te permiten desbloquear funciones premium para al menos una campaña. Hacerlo desbloquea los siguientes beneficios para una campaña. Una campaña puede degradarse y actualizarse en cualquier momento. Por ejemplo, si una campaña termina, puedes degradarla y actualizar otra en su lugar. Degradar una campaña no elimina ningún dato relacionado con las funciones premium, sino que simplemente los oculta hasta que la campaña vuelva a actualizarse."
+      "lead": "Cada plan de pago te permite pasar al menos una campaña a Premium. Los límites del plan que uses para activarlo se aplican a todo el grupo."
     },
     "faqTitle": "Preguntas frecuentes",
     "overview": {
-      "kobold": {
-        "f1": "Entradas ilimitadas",
-        "f2": "Campañas ilimitadas",
-        "f3": "Todo lo que necesitas para construir gratis para siempre.",
-        "f4": "Actualizaciones frecuentes"
-      },
-      "owlbear": {
-        "f1": "1 campaña premium activa",
-        "f2": "Archivos y mapas de mayor tamaño (10 MiB)",
-        "f3": "Vota en la hoja de ruta",
-        "f4": "Canal privado de Discord",
-        "f5": "Experiencia sin anuncios"
-      },
-      "wyvern": {
-        "f1": "3 campañas premium activas",
-        "f2": "Archivos y mapas de gran tamaño (50 MiB)",
-        "f3": "Vota en la hoja de ruta",
-        "f4": "Canal privado de Discord",
-        "f5": "Experiencia sin anuncios",
-        "f6": "Acceso al servidor MCP"
-      },
-      "elemental": {
-        "f1": "7 campañas premium activas",
-        "f2": "Archivos y mapas de tamaño gigante (100 MiB)",
-        "f3": "Vota en la hoja de ruta",
-        "f4": "Canal privado de Discord",
-        "f5": "Experiencia sin anuncios",
-        "f6": "Impulsa una idea a lo más alto de la hoja de ruta",
-        "f7": "Acceso al servidor MCP",
-        "f8": "1 nombre de dominio personalizado"
-      }
+      "campaigns": "Campañas ilimitadas",
+      "entries": "Entradas ilimitadas",
+      "members": "10 miembros por campaña",
+      "freeUploads": "Archivos de 3 MiB y mapas de 5 MiB",
+      "updates": "Actualizaciones frecuentes",
+      "owlbear": "1 campaña premium activa",
+      "wyvern": "3 campañas premium activas",
+      "elemental": "7 campañas premium activas",
+      "uploads": "Archivos y mapas de hasta {size} MiB",
+      "inherits": "Todas las ventajas de {plan}",
+      "adFree": "Experiencia sin anuncios",
+      "discord": "Canal privado de Discord",
+      "roadmap": "Vota en la hoja de ruta",
+      "domain": "1 nombre de dominio personalizado",
+      "champion": "Impulsa una idea a lo más alto de la hoja de ruta"
     },
     "paidFeaturesTable": {
       "free": "Gratis",
       "fileUploadSizes": "Tamaños de carga de archivos e imágenes",
       "mapUploadSizes": "Tamaños de carga de mapas",
+      "campaigns": "Campañas",
       "premiumCampaigns": "Campañas premium",
       "adFree": "Experiencia sin anuncios",
       "discordChannel": "Acceso a un canal privado de {discord}",
@@ -162,19 +148,16 @@
       "roadmapChampion": "Impulsa una idea a lo más alto de la hoja de ruta"
     },
     "premiumFeaturesTable": {
-      "standardCampaign": "Campaña estándar",
-      "premiumCampaigns": "Campañas premium",
-      "wyvernsCol": "Wyvern *",
-      "elementalsCol": "Elemental *",
-      "maxEntries": "Número máximo de entradas",
-      "maxCategories": "Número máximo de categorías personalizadas",
-      "maxMembers": "Número máximo de miembros",
-      "maxRoles": "Número máximo de roles",
-      "maxBookmarks": "Número máximo de marcadores",
-      "galleryStorage": "Almacenamiento para imágenes y archivos en la galería",
-      "maxFileSize": "Tamaño máximo de carga de archivos e imágenes para miembros",
-      "maxFileAssets": "Número máximo de archivos adjuntos por entidad",
-      "aliases": "Define alias en las entradas que funcionan con la búsqueda y las menciones",
+      "standardCampaign": "Estándar",
+      "maxEntries": "Entradas",
+      "maxCategories": "Categorías personalizadas",
+      "maxMembers": "Miembros",
+      "maxRoles": "Roles",
+      "maxBookmarks": "Marcadores",
+      "galleryStorage": "Espacio en la galería",
+      "maxFileSize": "Tamaño por archivo o imagen",
+      "maxFileAssets": "Archivos adjuntos por entrada",
+      "aliases": "Alias por campaña",
       "adFreeMembers": "Experiencia sin anuncios para todos los miembros",
       "plugins": "Instala plugins desde la {plugins}",
       "pluginsLabel": "Biblioteca de plugins",
@@ -185,26 +168,47 @@
       "multipleDashboards": "Crea múltiples paneles y asígnalos a roles",
       "customThumbnails": "Sube miniaturas de marcadores de posición personalizadas para las entradas",
       "easyAccessLinks": "Establece enlaces de acceso rápido a fuentes externas en las entradas",
-      "beautifulMaps": "Mapas hermosos con acceso a miles de íconos para marcadores de mapa y marcadores de polígono",
+      "beautifulMaps": "Miles de iconos y marcadores poligonales para mapas",
       "renameSidebar": "Renombra y reordena la barra lateral",
       "renameCategories": "Renombra y cambia el ícono de las categorías",
       "familyTrees": "Crea árboles genealógicos complejos",
       "fullLogs": "Registros completos de los cambios realizados en las entradas por hasta 30 días",
       "recoverEntries": "Recupera entradas y artículos eliminados por hasta 30 días",
-      "achievements": "Siéntete genial con los logros de campaña",
+      "achievements": "Logros de campaña",
       "webhooks": "Envía actualizaciones a Discord y otras herramientas a través de webhooks.",
-      "tierPerks": "* Estos beneficios se desbloquean para todos los miembros de una campaña si la persona que desbloquea las funciones premium es suscriptora de este nivel."
+      "tierPerks": "Puedes transferir Premium a otra campaña en cualquier momento. La campaña original conserva los datos de Premium y los vuelve a mostrar cuando lo reactives.",
+      "mapLayers": "Capas por mapa",
+      "mapGroups": "Grupos por mapa",
+      "cssThemes": "Temas CSS por campaña",
+      "messageLength": "Caracteres por mensaje de conversación"
+    },
+    "comparison": {
+      "feature": "Función",
+      "included": "Incluido",
+      "excluded": "No incluido",
+      "unlimited": "Sin límite",
+      "account": "Cuenta y archivos",
+      "tools": "Herramientas e integraciones",
+      "community": "Comunidad y hoja de ruta",
+      "storage": "Almacenamiento y archivos",
+      "campaign": "Límites por campaña",
+      "shared": "Incluido en todas las campañas premium",
+      "appearance": "Temas y apariencia",
+      "worldbuilding": "Creación de mundos",
+      "management": "Gestión de campañas"
     }
   },
   "pricingTier": {
-    "billedYearly": "facturado anualmente",
+    "billedYearly": "{amount} al año",
     "perMonth": "/mes",
     "free": "Gratis",
     "popular": "Popular",
     "bestValue": "Mejor valor",
     "learnMore": "Más información",
     "startFree": "Comienza gratis",
-    "startWithPlan": "Empieza gratis con {tier}"
+    "startWithPlan": "Empieza gratis con {tier}",
+    "billedMonthly": "Facturación mensual",
+    "noSubscription": "Gratis para siempre"
   },
   "index": {
     "hero": {
@@ -542,7 +546,6 @@
     "startingAt": "Desde {currency}",
     "perMonth": "por mes",
     "tableTitle": "Comparación entre campañas estándar y premium",
-    "tableBody": "Todas nuestras suscripciones te permiten desbloquear funciones premium para al menos una campaña. Hacerlo desbloquea los siguientes beneficios para una campaña. Una campaña puede degradarse y actualizarse en cualquier momento. Por ejemplo, si una campaña termina, puedes degradarla y actualizar otra en su lugar. Degradar una campaña no elimina ningún dato relacionado con las funciones premium, sino que simplemente los oculta hasta que la campaña vuelva a actualizarse.",
     "ctaTitle": "Ok, toma mi dinero",
     "ctaBody": "¿Convencido y listo para ir premium con tus campañas? ¡Suscríbete a Kanka para desbloquear campañas premium!",
     "ctaButton": "Llévame a la página de suscripción",

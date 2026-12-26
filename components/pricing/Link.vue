@@ -1,24 +1,13 @@
-<template>
-  <a :href="to" v-if="to" class="text-blue flex gap-2 items-center font-medium">
-    <IconsCheck css="w-6 h-6 flex-none" v-if="access" />
-    <IconsClose css="w-6 h-6 flex-none" v-else />
-    <span>{{ title }}</span>
-  </a>
-  <div class="flex gap-2 items-center text-sm text-dark" v-else>
-    <IconsCheck css="w-6 h-6 flex-none" v-if="access" />
-    <IconsClose css="w-6 h-6 flex-none" v-else />
-    <span>{{ title }}</span>
-  </div>
-</template>
-
-<script>
-export default {
-  props: {
-    access: Boolean,
-    to: String,
-    title: String,
-  },
-  methods: {
-  }
-}
+<script setup lang="ts">
+defineProps<{ title: string; to?: string }>()
 </script>
+
+<template>
+  <li class="flex items-start gap-2">
+    <IconsCheck css="mt-0.5 size-5 shrink-0 rounded-full bg-emerald-50 text-emerald-700" aria-hidden="true" />
+    <NuxtLink v-if="to" :to="to" class="font-medium text-purple underline decoration-light underline-offset-4 hover:decoration-purple">
+      {{ title }}
+    </NuxtLink>
+    <span v-else>{{ title }}</span>
+  </li>
+</template>

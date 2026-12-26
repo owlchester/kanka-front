@@ -66,6 +66,9 @@ export function formatMonthlyFromYearly(yearly: number): string {
 export function asyncCurrency() {
   const { locale } = useI18n()
   const cookie = useCookie<string | null>('front_currency', { default: () => null })
+  // Prerendered prices use the locale default. Apply a saved preference after hydration
+  // so the plan links, selected currency and displayed prices update together.
+  const mounted = ref(false)
   const geoChecked = useState<boolean>('currency_geo_checked', () => false)
   const isReady = ref(false)
   const isLoading = ref(false)
@@ -79,7 +82,7 @@ export function asyncCurrency() {
 
   const country = computed<SupportedCurrency>({
     get() {
-      if (cookie.value) {
+      if (mounted.value && cookie.value) {
         return normalizeCurrency(cookie.value)
       }
       return localeDefault()
@@ -96,10 +99,6 @@ export function asyncCurrency() {
   }
 
   async function execute() {
-    if (!import.meta.client) {
-      isReady.value = true
-      return
-    }
     if (cookie.value || geoChecked.value) {
       isReady.value = true
       return
@@ -117,6 +116,10 @@ export function asyncCurrency() {
 
     try {
       const response = await $fetch<Record<string, any>>(runtimeConfig.location)
+      if (cookie.value) {
+        isReady.value = true
+        return
+      }
       const detected = (response?.country || response?.value?.country || '').toUpperCase()
 
       if (detected === 'BR') {
@@ -135,9 +138,10 @@ export function asyncCurrency() {
     }
   }
 
-  if (import.meta.client) {
+  onMounted(() => {
+    mounted.value = true
     execute()
-  }
+  })
 
   return {
     state,

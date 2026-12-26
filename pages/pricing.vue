@@ -26,16 +26,16 @@
   </Section>
 
   <Section id="features" tinted>
-    <div class="lg:max-w-xl lg:mx-auto flex flex-col gap-4">
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
       <h2 class="text-purple">{{ $t('pricing.paidFeatures.title') }}</h2>
-      <p>{{ $t('pricing.paidFeatures.lead') }}</p>
+      <p>{{ $t(yearly ? 'pricing.paidFeatures.yearly' : 'pricing.paidFeatures.monthly') }}</p>
     </div>
 
     <PricingPaidFeatures :currency="country" :period="yearly" />
   </Section>
 
   <Section id="premium">
-    <div class="lg:max-w-4xl lg:mx-auto flex flex-col gap-4">
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
       <h2 class="text-purple">{{ $t('pricing.premium.title') }}</h2>
       <p>{{ $t('pricing.premium.lead') }}</p>
     </div>

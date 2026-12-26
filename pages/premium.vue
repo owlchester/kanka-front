@@ -18,10 +18,10 @@
   </Section>
 
   <Section id="comparison">
-    <h2 class="text-purple">{{ $t('premiumPage.tableTitle') }}</h2>
-    <p>
-      {{ $t('premiumPage.tableBody') }}
-    </p>
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
+      <h2 class="text-purple">{{ $t('premiumPage.tableTitle') }}</h2>
+      <p>{{ $t('pricing.premium.lead') }}</p>
+    </div>
 
     <PricingPremiumFeatures />
   </Section>

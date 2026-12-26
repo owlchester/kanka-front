@@ -1,151 +1,6 @@
-<template>
-  <div class="overflow-x-auto w-full">
-    <table class="w-full">
-      <thead class="">
-      <tr>
-        <th></th>
-        <th class="text-md">
-          Kobold
-          <p class="text-light">{{ $t('pricing.paidFeaturesTable.free') }}</p>
-        </th>
-        <th class="text-md">
-          Owlbear
-          <p class="text-light">{{ currencySymbol }}{{ displayPrice('owlbear') }}{{ $t('pricingTier.perMonth') }}</p>
-        </th>
-        <th class="text-md">
-          Wyvern
-          <p class="text-light">{{ currencySymbol }}{{ displayPrice('wyvern') }}{{ $t('pricingTier.perMonth') }}</p>
-        </th>
-        <th class="text-md">
-          Elemental
-          <p class="text-light">{{ currencySymbol }}{{ displayPrice('elemental') }}{{ $t('pricingTier.perMonth') }}</p>
-        </th>
-      </tr>
-      </thead>
-      <tbody class="text-nav">
-      <tr>
-        <td>
-          {{ $t('pricing.paidFeaturesTable.fileUploadSizes') }}
-        </td>
-        <td>3 MiB</td>
-        <td>10 MiB</td>
-        <td>50 MiB</td>
-        <td>100 MiB</td>
-      </tr>
-      <tr>
-        <td>
-          {{ $t('pricing.paidFeaturesTable.mapUploadSizes') }}
-        </td>
-        <td>5 MiB</td>
-        <td>10 MiB</td>
-        <td>50 MiB</td>
-        <td>100 MiB</td>
-      </tr>
-      <tr>
-        <td>
-          {{ $t('pricing.paidFeaturesTable.csvMarkdownImporter') }}
-        </td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td><NuxtLink :to="localePath('/premium')" class="link-blue">{{ $t('pricing.paidFeaturesTable.premiumCampaigns') }}</NuxtLink></td>
-        <td class="text-light">—</td>
-        <td>1</td>
-        <td>3</td>
-        <td>7</td>
-      </tr>
-      <tr>
-        <td>
-          {{ $t('pricing.paidFeaturesTable.adFree') }}
-          <PricingMore url="https://docs.kanka.io/en/latest/articles/ads.html" />
-        </td>
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td v-html="$t('pricing.paidFeaturesTable.discordChannel', { discord: `<a href='https://discord.gg/rhsyZJ4' class='link-blue'>Discord</a>` })" />
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td>{{ $t('pricing.paidFeaturesTable.roadmapVote') }}</td>
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td v-html="$t('pricing.paidFeaturesTable.hallOfFame', { hallOfFame: `<a href='${localePath('/hall-of-fame')}' class='link-blue'>${$t('footer.community.hallOfFame')}</a>` })" />
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td>{{ $t('pricing.paidFeaturesTable.apiRequests') }}</td>
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td>{{ $t('pricing.paidFeaturesTable.moreElements') }}</td>
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td>
-          {{ $t('pricing.paidFeaturesTable.campaignImporter') }}
-          <PricingMore url="https://docs.kanka.io/en/latest/features/campaigns/import.html" />
-        </td>
-        <td class="text-light">—</td>
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td>
-          <NuxtLink :to="localePath('/mcp')" class="link-blue">{{ $t('pricing.paidFeaturesTable.mcp') }}</NuxtLink>
-        </td>
-        <td class="text-light">—</td>
-        <td class="text-light">—</td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-        <td><IconsCheck css="w-8 h-8" /></td>
-      </tr>
-      <tr>
-        <td>
-          {{ $t('pricing.paidFeaturesTable.roadmapChampion', 'Champion an idea to the top of the roadmap') }}
-        </td>
-        <td class="text-light">—</td>
-        <td class="text-light">—</td>
-        <td class="text-light">—</td>
-        <td>1</td>
-      </tr>
-      <tr>
-        <td>
-          {{ $t('pricing.paidFeaturesTable.customDomain') }}
-        </td>
-        <td class="text-light">—</td>
-        <td class="text-light">—</td>
-        <td class="text-light">—</td>
-        <td>1</td>
-      </tr>
-      </tbody>
-    </table>
-  </div>
-</template>
-
 <script setup lang="ts">
 import { CURRENCY_META, formatMonthlyFromYearly, normalizeCurrency } from '~/composables/currency'
+import type { ComparisonGroup } from './Comparison.vue'
 
 const props = withDefaults(defineProps<{
   currency?: string
@@ -155,15 +10,54 @@ const props = withDefaults(defineProps<{
   period: true,
 })
 
+const { t } = useI18n()
 const localePath = useLocalePath()
-const normalizedCurrency = computed(() => normalizeCurrency(props.currency))
-const meta = computed(() => CURRENCY_META[normalizedCurrency.value])
-const currencySymbol = computed(() => meta.value.symbol)
+const prices = computed(() => {
+  const meta = CURRENCY_META[normalizeCurrency(props.currency)]
+  const paid = (['owlbear', 'wyvern', 'elemental'] as const).map(tier => {
+    const price = meta.prices[tier]
+    return meta.symbol + (props.period ? formatMonthlyFromYearly(price.yearly) : price.monthly.toFixed(2))
+  })
+  return [t('pricing.paidFeaturesTable.free'), ...paid]
+})
 
-function displayPrice(tier: 'owlbear' | 'wyvern' | 'elemental') {
-  const pricing = meta.value.prices[tier]
-  return props.period
-    ? formatMonthlyFromYearly(pricing.yearly)
-    : pricing.monthly.toFixed(2)
-}
+const groups = computed<ComparisonGroup[]>(() => [
+  {
+    title: t('pricing.comparison.account'),
+    icon: 'fa-user',
+    rows: [
+      { label: t('pricing.paidFeaturesTable.campaigns'), values: [Infinity, Infinity, Infinity, Infinity] },
+      { label: t('pricing.paidFeaturesTable.premiumCampaigns'), values: [false, 1, 3, 7], link: localePath('/premium') },
+      { label: t('pricing.paidFeaturesTable.fileUploadSizes'), values: ['3 MiB', '10 MiB', '50 MiB', '100 MiB'] },
+      { label: t('pricing.paidFeaturesTable.mapUploadSizes'), values: ['5 MiB', '10 MiB', '50 MiB', '100 MiB'] },
+      { label: t('pricing.paidFeaturesTable.adFree'), values: [false, true, true, true], docs: 'articles/ads' },
+      { label: t('pricing.paidFeaturesTable.moreElements'), values: [false, true, true, true] },
+    ],
+  },
+  {
+    title: t('pricing.comparison.tools'),
+    icon: 'fa-toolbox',
+    rows: [
+      { label: t('pricing.paidFeaturesTable.csvMarkdownImporter'), values: [true, true, true, true] },
+      { label: t('pricing.paidFeaturesTable.apiRequests'), values: [false, true, true, true] },
+      { label: t('pricing.paidFeaturesTable.campaignImporter'), values: [false, false, true, true], docs: 'features/campaigns/import' },
+      { label: t('pricing.paidFeaturesTable.mcp'), values: [false, false, true, true], link: localePath('/mcp') },
+      { label: t('pricing.paidFeaturesTable.customDomain'), values: [false, false, false, 1] },
+    ],
+  },
+  {
+    title: t('pricing.comparison.community'),
+    icon: 'fa-users',
+    rows: [
+      { label: t('pricing.paidFeaturesTable.discordChannel', { discord: 'Discord' }), values: [false, true, true, true], link: 'https://discord.gg/rhsyZJ4' },
+      { label: t('pricing.paidFeaturesTable.hallOfFame', { hallOfFame: t('footer.community.hallOfFame') }), values: [false, true, true, true], link: localePath('/hall-of-fame') },
+      { label: t('pricing.paidFeaturesTable.roadmapVote'), values: [false, true, true, true] },
+      { label: t('pricing.paidFeaturesTable.roadmapChampion'), values: [false, false, false, 1] },
+    ],
+  },
+])
 </script>
+
+<template>
+  <PricingComparison :title="$t('pricing.paidFeatures.title')" :prices="prices" :groups="groups" />
+</template>

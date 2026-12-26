@@ -103,51 +103,37 @@
     },
     "comparePlans": "Tarife vergleichen",
     "paidFeatures": {
-      "title": "Was ein Abo ändert",
-      "lead": "Vergleiche, wie gross deine Dateien sein dürfen und für wie viele Kampagnen du Premium aktivieren kannst."
+      "title": "Abos vergleichen",
+      "yearly": "Diese Vorteile gelten für dein Konto. Du siehst den Monatspreis bei jährlicher Zahlung.",
+      "monthly": "Diese Vorteile gelten für dein Konto. Du zahlst den angegebenen Preis jeden Monat."
     },
     "premium": {
       "title": "Premium-Kampagnen",
-      "lead": "Mit einem Abo kannst du Premium für mindestens eine Kampagne aktivieren. Du kannst Premium jederzeit auf eine andere Kampagne übertragen, zum Beispiel wenn die alte zu Ende ist. Die zugehörigen Daten bleiben gespeichert und sind wieder sichtbar, sobald du Premium für die ursprüngliche Kampagne erneut aktivierst."
+      "lead": "Mit jedem kostenpflichtigen Abo kannst du Premium für mindestens eine Kampagne aktivieren. Die Grenzen dieses Abos gelten dann für die ganze Gruppe."
     },
     "faqTitle": "Fragen zum Abo",
     "overview": {
-      "kobold": {
-        "f1": "Unbegrenzt viele Einträge",
-        "f2": "Unbegrenzt viele Kampagnen",
-        "f3": "Alle Grundfunktionen dauerhaft kostenlos",
-        "f4": "Regelmässige Updates"
-      },
-      "owlbear": {
-        "f1": "1 aktive Premium-Kampagne",
-        "f2": "Dateien und Karten bis 10 MiB",
-        "f3": "Über neue Funktionen abstimmen",
-        "f4": "Privater Discord-Kanal",
-        "f5": "Ohne Werbung"
-      },
-      "wyvern": {
-        "f1": "3 aktive Premium-Kampagnen",
-        "f2": "Dateien und Karten bis 25 MiB",
-        "f3": "Über neue Funktionen abstimmen",
-        "f4": "Privater Discord-Kanal",
-        "f5": "Ohne Werbung",
-        "f6": "Zugang zum MCP-Server"
-      },
-      "elemental": {
-        "f1": "7 aktive Premium-Kampagnen",
-        "f2": "Dateien und Karten bis 100 MiB",
-        "f3": "Über neue Funktionen abstimmen",
-        "f4": "Privater Discord-Kanal",
-        "f5": "Ohne Werbung",
-        "f6": "Eine Idee ganz nach oben auf die Roadmap heben",
-        "f7": "Zugang zum MCP-Server",
-        "f8": "1 eigener Domainname"
-      }
+      "campaigns": "Unbegrenzt viele Kampagnen",
+      "entries": "Unbegrenzt viele Einträge",
+      "members": "10 Mitglieder pro Kampagne",
+      "freeUploads": "Dateien bis 3 MiB, Karten bis 5 MiB",
+      "updates": "Regelmässige Updates",
+      "owlbear": "1 aktive Premium-Kampagne",
+      "wyvern": "3 aktive Premium-Kampagnen",
+      "elemental": "7 aktive Premium-Kampagnen",
+      "uploads": "Dateien und Karten bis {size} MiB",
+      "inherits": "Alle Vorteile von {plan}",
+      "adFree": "Ohne Werbung",
+      "discord": "Privater Discord-Kanal",
+      "roadmap": "Über neue Funktionen abstimmen",
+      "domain": "1 eigener Domainname",
+      "champion": "Eine Idee ganz nach oben auf die Roadmap heben"
     },
     "paidFeaturesTable": {
       "free": "Kostenlos",
       "fileUploadSizes": "Maximale Grösse pro Datei oder Bild",
       "mapUploadSizes": "Maximale Grösse pro Karte",
+      "campaigns": "Kampagnen",
       "premiumCampaigns": "Premium-Kampagnen",
       "adFree": "Ohne Werbung",
       "discordChannel": "Privater Kanal auf {discord}",
@@ -162,19 +148,16 @@
       "roadmapChampion": "Eine Idee ganz nach oben auf die Roadmap heben"
     },
     "premiumFeaturesTable": {
-      "standardCampaign": "Standardkampagne",
-      "premiumCampaigns": "Premium-Kampagne",
-      "wyvernsCol": "Wyvern *",
-      "elementalsCol": "Elemental *",
-      "maxEntries": "Einträge pro Kampagne",
-      "maxCategories": "Eigene Kategorien pro Kampagne",
-      "maxMembers": "Mitglieder pro Kampagne",
-      "maxRoles": "Rollen pro Kampagne",
-      "maxBookmarks": "Lesezeichen pro Kampagne",
-      "galleryStorage": "Speicherplatz für Bilder und Dateien in der Galerie",
-      "maxFileSize": "Maximale Grösse pro Datei oder Bild für Mitglieder",
-      "maxFileAssets": "Dateianhänge pro Eintrag",
-      "aliases": "Weitere Namen für Einträge in der Suche und in Erwähnungen",
+      "standardCampaign": "Standard",
+      "maxEntries": "Einträge",
+      "maxCategories": "Eigene Kategorien",
+      "maxMembers": "Mitglieder",
+      "maxRoles": "Rollen",
+      "maxBookmarks": "Lesezeichen",
+      "galleryStorage": "Speicher in der Galerie",
+      "maxFileSize": "Grösse pro Datei oder Bild",
+      "maxFileAssets": "Anhänge pro Eintrag",
+      "aliases": "Aliasnamen pro Kampagne",
       "adFreeMembers": "Keine Werbung für Kampagnenmitglieder",
       "plugins": "Plugins aus der {plugins} installieren",
       "pluginsLabel": "Plugin-Bibliothek",
@@ -193,18 +176,39 @@
       "recoverEntries": "Gelöschte Einträge und Beiträge innerhalb von 30 Tagen wiederherstellen",
       "achievements": "Erfolge deiner Kampagne ansehen",
       "webhooks": "Änderungen per Webhook an Discord und andere Dienste senden",
-      "tierPerks": "* Diese Vorteile gelten für alle Mitglieder, wenn die Person, die Premium aktiviert, das angegebene Abo hat."
+      "tierPerks": "Du kannst Premium jederzeit auf eine andere Kampagne übertragen. Die Premium-Daten der bisherigen Kampagne bleiben gespeichert und werden wieder sichtbar, sobald du Premium dort erneut aktivierst.",
+      "mapLayers": "Ebenen pro Karte",
+      "mapGroups": "Gruppen pro Karte",
+      "cssThemes": "CSS-Designs pro Kampagne",
+      "messageLength": "Zeichen pro Nachricht in Gesprächen"
+    },
+    "comparison": {
+      "feature": "Funktion",
+      "included": "Enthalten",
+      "excluded": "Nicht enthalten",
+      "unlimited": "Unbegrenzt",
+      "account": "Konto und Uploads",
+      "tools": "Tools und Integrationen",
+      "community": "Community und Roadmap",
+      "storage": "Speicher und Uploads",
+      "campaign": "Grenzen pro Kampagne",
+      "shared": "In jeder Premium-Kampagne enthalten",
+      "appearance": "Design und Darstellung",
+      "worldbuilding": "Weltenbau",
+      "management": "Kampagnenverwaltung"
     }
   },
   "pricingTier": {
-    "billedYearly": "bei jährlicher Zahlung",
+    "billedYearly": "{amount} pro Jahr",
     "perMonth": "/Monat",
     "free": "Kostenlos",
     "popular": "Beliebt",
     "bestValue": "Bestes Preis-Leistungs-Verhältnis",
     "learnMore": "Mehr erfahren",
     "startFree": "Kostenlos registrieren",
-    "startWithPlan": "Kostenlos starten ({tier})"
+    "startWithPlan": "Kostenlos starten ({tier})",
+    "billedMonthly": "Monatliche Zahlung",
+    "noSubscription": "Dauerhaft kostenlos"
   },
   "index": {
     "hero": {
@@ -578,7 +582,6 @@
     "startingAt": "Ab {currency}",
     "perMonth": "pro Monat",
     "tableTitle": "Standard und Premium im Vergleich",
-    "tableBody": "Mit jedem Abo kannst du Premium für mindestens eine Kampagne aktivieren. Du kannst Premium jederzeit auf eine andere Kampagne übertragen. Die Daten zu den Premium-Funktionen bleiben gespeichert. Sobald du Premium für die ursprüngliche Kampagne wieder aktivierst, sind sie dort erneut verfügbar.",
     "ctaTitle": "Premium für deine Kampagne aktivieren",
     "ctaBody": "Wähle ein Abo und entscheide, welche Kampagnen du damit auf Premium umstellst.",
     "ctaButton": "Abos ansehen",

@@ -103,51 +103,37 @@
     },
     "comparePlans": "Comparar planos",
     "paidFeatures": {
-      "title": "Funcionalidades pagas",
-      "lead": "Apoiar o Kanka com uma assinatura dá acesso às seguintes funcionalidades e melhorias."
+      "title": "Compare os planos",
+      "yearly": "Estes benefícios valem para sua conta. Os preços mensais correspondem ao pagamento anual.",
+      "monthly": "Estes benefícios valem para sua conta. Você paga o valor indicado a cada mês."
     },
     "premium": {
       "title": "Campanhas premium",
-      "lead": "Todas as nossas assinaturas permitem desbloquear funcionalidades premium para pelo menos uma campanha. Fazer isso libera os seguintes benefícios para a campanha. Uma campanha pode ser rebaixada e promovida a qualquer momento. Por exemplo, se uma campanha terminar, tu podes rebaixá-la e promover outra em seu lugar. Rebaixar uma campanha não exclui nenhum dado relacionado às funcionalidades premium, mas apenas os oculta até que a campanha seja promovida novamente."
+      "lead": "Todo plano pago permite ativar o Premium em pelo menos uma campanha. Os limites do plano usado na ativação valem para todo o grupo."
     },
     "faqTitle": "FAQ",
     "overview": {
-      "kobold": {
-        "f1": "Entradas ilimitadas",
-        "f2": "Campanhas ilimitadas",
-        "f3": "Tudo o que tu precisas para criar gratuitamente para sempre.",
-        "f4": "Atualizações frequentes"
-      },
-      "owlbear": {
-        "f1": "1 campanha premium ativa",
-        "f2": "Tamanhos grandes de arquivos e mapas (10 MiB)",
-        "f3": "Vote no roadmap",
-        "f4": "Canal privado no Discord",
-        "f5": "Experiência sem anúncios"
-      },
-      "wyvern": {
-        "f1": "3 campanhas premium ativas",
-        "f2": "Tamanhos enormes de arquivos e mapas (50 MiB)",
-        "f3": "Vote no roadmap",
-        "f4": "Canal privado no Discord",
-        "f5": "Experiência sem anúncios",
-        "f6": "Acesso ao servidor MCP"
-      },
-      "elemental": {
-        "f1": "7 campanhas premium ativas",
-        "f2": "Tamanhos gigantescos de arquivos e mapas (100 MiB)",
-        "f3": "Vote no roadmap",
-        "f4": "Canal privado no Discord",
-        "f5": "Experiência sem anúncios",
-        "f6": "Destaque uma ideia no topo do roadmap",
-        "f7": "Acesso ao servidor MCP",
-        "f8": "1 nome de domínio personalizado"
-      }
+      "campaigns": "Campanhas ilimitadas",
+      "entries": "Entradas ilimitadas",
+      "members": "10 membros por campanha",
+      "freeUploads": "Arquivos de 3 MiB e mapas de 5 MiB",
+      "updates": "Atualizações frequentes",
+      "owlbear": "1 campanha premium ativa",
+      "wyvern": "3 campanhas premium ativas",
+      "elemental": "7 campanhas premium ativas",
+      "uploads": "Arquivos e mapas de até {size} MiB",
+      "inherits": "Todos os benefícios de {plan}",
+      "adFree": "Experiência sem anúncios",
+      "discord": "Canal privado no Discord",
+      "roadmap": "Vote no roadmap",
+      "domain": "1 nome de domínio personalizado",
+      "champion": "Destaque uma ideia no topo do roadmap"
     },
     "paidFeaturesTable": {
       "free": "Grátis",
       "fileUploadSizes": "Tamanhos de upload de arquivos e imagens",
       "mapUploadSizes": "Tamanhos de upload de mapas",
+      "campaigns": "Campanhas",
       "premiumCampaigns": "Campanhas premium",
       "adFree": "Experiência sem anúncios",
       "discordChannel": "Acesso a um canal privado no {discord}",
@@ -162,19 +148,16 @@
       "roadmapChampion": "Destaque uma ideia no topo do roadmap"
     },
     "premiumFeaturesTable": {
-      "standardCampaign": "Campanha padrão",
-      "premiumCampaigns": "Campanhas premium",
-      "wyvernsCol": "Wyverns *",
-      "elementalsCol": "Elementals *",
-      "maxEntries": "Número máximo de entradas",
-      "maxCategories": "Número máximo de categorias personalizadas",
-      "maxMembers": "Número máximo de membros",
-      "maxRoles": "Número máximo de papéis",
-      "maxBookmarks": "Número máximo de marcadores",
-      "galleryStorage": "Armazenamento para imagens e arquivos na galeria",
-      "maxFileSize": "Tamanho máximo de upload de arquivo e imagem para membros",
-      "maxFileAssets": "Número máximo de ativos de arquivo por entidade",
-      "aliases": "Defina apelidos em entradas que funcionam com busca e menções",
+      "standardCampaign": "Padrão",
+      "maxEntries": "Entradas",
+      "maxCategories": "Categorias personalizadas",
+      "maxMembers": "Membros",
+      "maxRoles": "Papéis",
+      "maxBookmarks": "Marcadores",
+      "galleryStorage": "Espaço na galeria",
+      "maxFileSize": "Tamanho por arquivo ou imagem",
+      "maxFileAssets": "Anexos por entrada",
+      "aliases": "Apelidos por campanha",
       "adFreeMembers": "Experiência sem anúncios para todos os membros",
       "plugins": "Instale plugins da {plugins}",
       "pluginsLabel": "Biblioteca de plugins",
@@ -185,26 +168,47 @@
       "multipleDashboards": "Crie vários painéis e atribua-os a papéis",
       "customThumbnails": "Faça upload de miniaturas de espaço reservado personalizadas para entradas",
       "easyAccessLinks": "Defina links de acesso rápido a fontes externas em entradas",
-      "beautifulMaps": "Mapas bonitos com acesso a milhares de ícones para marcadores de mapa e marcadores de polígono",
+      "beautifulMaps": "Milhares de ícones e marcadores de polígonos para mapas",
       "renameSidebar": "Renomeie e reordene a barra lateral",
       "renameCategories": "Renomeie e altere o ícone das categorias",
       "familyTrees": "Crie árvores genealógicas complexas",
       "fullLogs": "Registros completos de alterações feitas em entradas por até 30 dias",
       "recoverEntries": "Recupere entradas e artigos excluídos por até 30 dias",
-      "achievements": "Sinta-se bem com as conquistas da campanha",
+      "achievements": "Conquistas da campanha",
       "webhooks": "Envie atualizações ao Discord e outras ferramentas via webhooks.",
-      "tierPerks": "* Esses benefícios são desbloqueados para todos os membros de uma campanha se a pessoa que desbloqueia as funcionalidades premium for assinante neste nível."
+      "tierPerks": "Você pode transferir o Premium para outra campanha a qualquer momento. Os dados do Premium ficam salvos na campanha original e voltam a aparecer quando você o reativa.",
+      "mapLayers": "Camadas por mapa",
+      "mapGroups": "Grupos por mapa",
+      "cssThemes": "Temas CSS por campanha",
+      "messageLength": "Caracteres por mensagem de conversa"
+    },
+    "comparison": {
+      "feature": "Recurso",
+      "included": "Incluído",
+      "excluded": "Não incluído",
+      "unlimited": "Sem limite",
+      "account": "Conta e arquivos",
+      "tools": "Ferramentas e integrações",
+      "community": "Comunidade e roadmap",
+      "storage": "Armazenamento e arquivos",
+      "campaign": "Limites por campanha",
+      "shared": "Incluído em todas as campanhas premium",
+      "appearance": "Temas e aparência",
+      "worldbuilding": "Criação de mundos",
+      "management": "Gestão da campanha"
     }
   },
   "pricingTier": {
-    "billedYearly": "cobrado anualmente",
+    "billedYearly": "{amount} por ano",
     "perMonth": "/mês",
     "free": "Grátis",
     "popular": "Popular",
     "bestValue": "Melhor custo-benefício",
     "learnMore": "Saiba mais",
     "startFree": "Comece grátis",
-    "startWithPlan": "Comece grátis com {tier}"
+    "startWithPlan": "Comece grátis com {tier}",
+    "billedMonthly": "Cobrança mensal",
+    "noSubscription": "Grátis para sempre"
   },
   "index": {
     "hero": {
@@ -542,7 +546,6 @@
     "startingAt": "A partir de {currency}",
     "perMonth": "por mês",
     "tableTitle": "Comparação entre campanhas padrão e premium",
-    "tableBody": "Todas as nossas assinaturas permitem desbloquear funcionalidades premium para pelo menos uma campanha. Fazer isso libera os seguintes benefícios para a campanha. Uma campanha pode ser rebaixada e promovida a qualquer momento. Por exemplo, se uma campanha terminar, tu podes rebaixá-la e promover outra em seu lugar. Rebaixar uma campanha não exclui nenhum dado relacionado às funcionalidades premium, mas apenas os oculta até que a campanha seja promovida novamente.",
     "ctaTitle": "Ok, pode pegar o meu dinheiro",
     "ctaBody": "Convencido e pronto para deixar as tuas campanhas premium? Assine o Kanka para desbloquear campanhas premium!",
     "ctaButton": "Ir para a página de assinatura",
