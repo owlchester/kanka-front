@@ -1,14 +1,17 @@
 <template>
   <BaseHero
-      :title="$t('about.title')"
-      :lead="$t('about.lead')" />
+    :title="$t('about.title')"
+    :lead="$t('about.lead')"
+  />
 
-  <Section>
-    <h2 class="text-purple">{{ $t('about.teamTitle') }}</h2>
+  <Section id="team">
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
+      <h2 class="text-purple">{{ $t('about.teamTitle') }}</h2>
+    </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 w-full items-start">
+    <div class="mx-auto grid w-full max-w-6xl grid-cols-1 items-start gap-6 lg:grid-cols-2">
       <AboutMember
-        v-for="member in team"
+        v-for="member in coreTeam"
         :key="member.name"
         :member="member.name"
         :img="member.image"
@@ -17,47 +20,92 @@
         :bio="member.bio"
       />
     </div>
-  </Section>
 
-
-  <Section tinted>
-
-    <p>{{ $t('about.communityBody') }}</p>
-
-    <div class="grid grid-cols-2 xl:grid-cols-4 gap-5 w-full">
-      <AboutStat :amount="$t('about.amounts.users', '425,000+')" :text="$t('about.stats.users')" />
-      <AboutStat amount="90+" :text="$t('about.stats.countries')" />
-      <AboutStat :amount="$t('about.amounts.entries', '9 million +')" :text="$t('about.stats.entries')" />
-      <AboutStat :amount="$t('about.amounts.missedPlotHooks', '150,000+')" :text="$t('about.stats.missedPlotHooks')" />
-      <AboutStat :amount="$t('about.amounts.campaigns', '350,000+')" :text="$t('about.stats.campaigns')" />
-      <AboutStat amount="200+" :text="$t('about.stats.marketplacePlugins')" />
-      <AboutStat :amount="$t('about.amounts.dailyApiCalls', '30,000+')" :text="$t('about.stats.dailyApiCalls')" />
-      <AboutStat amount="0" :text="$t('about.stats.ruinedSessions')" />
+    <div v-if="companions.length" class="mx-auto flex w-full max-w-6xl flex-col gap-4">
+      <AboutMember
+        v-for="member in companions"
+        :key="member.name"
+        :member="member.name"
+        :img="member.image"
+        :role="member.role"
+        :experience="member.experience"
+        compact
+      />
     </div>
   </Section>
 
-  <Section>
-    <h2 class="text-purple">{{ $t('about.historyTitle') }}</h2>
+  <Section id="community" tinted>
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
+      <h2 class="text-purple">{{ $t('about.communityTitle') }}</h2>
+      <p class="text-pretty text-dark/85">{{ $t('about.communityBody') }}</p>
+    </div>
 
-    <p class="max-w-xl mx-auto">{{ $t('about.historyBody') }}</p>
+    <div class="mx-auto grid w-full max-w-6xl grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
+      <AboutStat icon="fa-users" :amount="$t('about.amounts.users', '425,000+')" :text="$t('about.stats.users')" />
+      <AboutStat icon="fa-earth-americas" amount="90+" :text="$t('about.stats.countries')" />
+      <AboutStat icon="fa-book-open" :amount="$t('about.amounts.entries', '9 million +')" :text="$t('about.stats.entries')" />
+      <AboutStat icon="fa-compass" :amount="$t('about.amounts.missedPlotHooks', '150,000+')" :text="$t('about.stats.missedPlotHooks')" playful />
+      <AboutStat icon="fa-map" :amount="$t('about.amounts.campaigns', '350,000+')" :text="$t('about.stats.campaigns')" />
+      <AboutStat icon="fa-puzzle-piece" amount="200+" :text="$t('about.stats.marketplacePlugins')" />
+      <AboutStat icon="fa-code" :amount="$t('about.amounts.dailyApiCalls', '30,000+')" :text="$t('about.stats.dailyApiCalls')" />
+      <AboutStat icon="fa-dice-d20" amount="0" :text="$t('about.stats.ruinedSessions')" playful />
+    </div>
+  </Section>
+
+  <Section id="history">
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
+      <h2 class="text-purple">{{ $t('about.historyTitle') }}</h2>
+      <p class="text-pretty text-dark/85">{{ $t('about.historyBody') }}</p>
+    </div>
 
     <AboutHistory />
   </Section>
 
-  <Section tinted>
-    <h2 class="text-purple">{{ $t('about.translationsTitle') }}</h2>
+  <Section id="translations" tinted>
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
+      <h2 class="text-purple">{{ $t('about.translationsTitle') }}</h2>
+      <p class="text-pretty text-dark/85">{{ $t('about.translationsBody') }}</p>
+    </div>
 
-    <p class="max-w-lg mx-auto">{{ $t('about.translationsBody') }}</p>
+    <div class="mx-auto flex w-full max-w-6xl flex-wrap justify-center gap-4">
+      <template v-for="item in translators" :key="item.key">
+        <NuxtLink
+          v-if="item.to"
+          :to="localePath(item.to)"
+          class="interactive-card group flex w-full items-center gap-3.5 rounded-xl border border-light/40 bg-white px-5 py-4 text-left shadow-sm hover:border-purple/60 hover:shadow-md focus-visible:outline-blue sm:w-[calc(50%-0.5rem)] lg:w-[calc(25%-0.75rem)]"
+        >
+          <span
+            class="grid size-10 shrink-0 place-items-center rounded-xl bg-indigo-50 text-xs font-bold tracking-tight text-purple"
+            aria-hidden="true"
+          >
+            {{ item.code }}
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-medium text-slate-600">{{ $t(`about.translators.${item.key}`) }}</p>
+            <p class="font-semibold text-dark group-hover:text-purple">
+              {{ item.name }}<span class="action-arrow text-purple" aria-hidden="true">&rarr;</span>
+            </p>
+          </div>
+        </NuxtLink>
 
-    <div class="grid grid-cols-2 gap-10 xl:grid-cols-4 text-left">
-      <div>{{ $t('about.translators.l1') }}: <strong>{{ $t('about.translationTeam', 'Kanka Team') }}</strong></div>
-      <div>{{ $t('about.translators.l5') }}: <strong>{{ $t('about.translationTeam', 'Kanka Team') }}</strong></div>
-      <div>{{ $t('about.translators.l2') }}: <strong>Elminster Aumar</strong></div>
-      <div>{{ $t('about.translators.l4') }}: <NuxtLink :to="localePath('/partners')" class="link">Gramel Books</NuxtLink></div>
-      <div>{{ $t('about.translators.l3') }}: <strong>Xoltax</strong></div>
-      <div>{{ $t('about.translators.l6') }}: <strong>Labhrainn</strong></div>
-      <div>{{ $t('about.translators.l7') }}: <strong>Ilia</strong></div>
-      <div>{{ $t('about.translators.l9') }}: <strong>Babcom</strong></div>
+        <div
+          v-else
+          class="flex w-full items-center gap-3.5 rounded-xl border border-light/40 bg-white px-5 py-4 text-left shadow-sm sm:w-[calc(50%-0.5rem)] lg:w-[calc(25%-0.75rem)]"
+        >
+          <span
+            class="grid size-10 shrink-0 place-items-center rounded-xl bg-indigo-50 text-xs font-bold tracking-tight text-purple"
+            aria-hidden="true"
+          >
+            {{ item.code }}
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-medium text-slate-600">{{ $t(`about.translators.${item.key}`) }}</p>
+            <p class="font-semibold text-dark">
+              {{ item.isTeam ? $t('about.translationTeam', 'Kanka Team') : item.name }}
+            </p>
+          </div>
+        </div>
+      </template>
     </div>
   </Section>
 
@@ -71,8 +119,21 @@ const title = 'About Kanka — 2-Person Team Behind 425K+ Worldbuilders'
 const { locale } = useI18n()
 const { teamCollection } = useLocaleData()
 const { data: team } = await useAsyncData(`team-${locale.value}`, () =>
-    queryCollection(teamCollection()).order('id', 'ASC').all()
+  queryCollection(teamCollection()).order('id', 'ASC').all()
 )
+
+const coreTeam = computed(() => (team.value ?? []).filter(m => m.bio?.length))
+const companions = computed(() => (team.value ?? []).filter(m => !m.bio?.length))
+
+const translators = [
+  { key: 'l1', code: 'FR·ES', isTeam: true },
+  { key: 'l2', code: 'PT', name: 'Elminster Aumar' },
+  { key: 'l4', code: 'PL', name: 'Gramel Books', to: '/partners' },
+  { key: 'l3', code: 'DE', name: 'Xoltax' },
+  { key: 'l6', code: 'IT', name: 'Labhrainn' },
+  { key: 'l7', code: 'RU', name: 'Ilia' },
+  { key: 'l9', code: 'SK', name: 'Babcom' },
+]
 
 useSeo({
   title,

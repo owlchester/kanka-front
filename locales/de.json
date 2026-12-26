@@ -431,6 +431,7 @@
     "title": "Das Team hinter Kanka",
     "lead": "Kanka begann mit den Notizen zu unserer eigenen Kampagne. Wir wollten sie an einem Ort sammeln und selbst bestimmen, was unsere Mitspieler sehen. Heute arbeiten wir als kleines Team von verschiedenen Ländern aus daran.",
     "teamTitle": "Wer macht was?",
+    "communityTitle": "Gemeinsam mit der Community",
     "communityBody": "Wenn wir grössere Änderungen planen, fragen wir die Leute, die Kanka im Alltag nutzen. Ihre Rückmeldungen helfen uns zu verstehen, was ihnen beim Vorbereiten oder am Spieltisch fehlt.",
     "stats": {
       "users": "Nutzer",
@@ -445,7 +446,7 @@
     "historyTitle": "Unsere Geschichte",
     "historyBody": "Jay fing im Oktober 2017 an, an einem Wochenende an Kanka zu tüfteln. Jon kam 2020 dazu. Im selben Jahr machten die beiden Kanka zu ihrem Hauptberuf.",
     "translationsTitle": "Übersetzungen",
-    "translationsBody": "Kanka gibt es in mehreren Sprachen, weil sich diese Leute die Zeit nehmen, es zu übersetzen.",
+    "translationsBody": "Kanka gibt es in mehreren Sprachen, weil diese Leute aus der Community es freiwillig und kostenlos übersetzen.",
     "readMore": "Weiterlesen",
     "readLess": "Weniger anzeigen",
     "history": {
@@ -456,10 +457,6 @@
       "e2": {
         "date": "Februar 2018",
         "text": "Mehr als 1’000 Konten"
-      },
-      "e3": {
-        "date": "März 2018",
-        "text": "Der Discord-Server geht online"
       },
       "e4": {
         "date": "Januar 2020",
@@ -493,13 +490,17 @@
         "date": "Anfang 2026",
         "text": "Kanka bekommt einen neuen Texteditor"
       },
+      "e13": {
+        "date": "November 2026",
+        "text": "Kanka 4.0 erscheint mit neuer Oberfläche und Navigation"
+      },
       "e12": {
         "date": "Bald",
         "text": "Kanka übernimmt in aller Ruhe die Weltherrschaft"
       }
     },
     "translators": {
-      "l1": "Englisch und Französisch",
+      "l1": "Französisch und Spanisch",
       "l2": "Portugiesisch (Brasilien)",
       "l3": "Deutsch",
       "l4": "Polnisch",

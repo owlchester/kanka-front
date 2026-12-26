@@ -431,6 +431,7 @@
     "title": "Un pequeño equipo que hace que la construcción de mundos sea divertida y confiable",
     "lead": "Kanka nació de la frustración con las notas de construcción de mundos y sesiones dispersas en varias herramientas, y la dificultad de compartir fácilmente ese contenido con los jugadores. Hoy, Kanka es un pequeño grupo de amigos distribuidos por el mundo, enfocados en construir las mejores herramientas para esas necesidades originales.",
     "teamTitle": "Conoce al equipo",
+    "communityTitle": "Construido con nuestra comunidad",
     "communityBody": "La comunidad ha sido y siempre será una gran parte del ADN de Kanka. Encuestamos frecuentemente a nuestros usuarios sobre cambios en funciones, diseños, e incorporamos retroalimentación en cada gran decisión. Nuestra comunidad es lo que nos impulsa a mejorar Kanka sin cesar.",
     "stats": {
       "users": "usuarios",
@@ -445,7 +446,7 @@
     "historyTitle": "Nuestra historia",
     "historyBody": "Kanka fue creado por primera vez en octubre de 2017 por Jay como un proyecto de pasatiempo durante un fin de semana, y el trabajo serio comenzó en 2020 cuando Jon se unió.",
     "translationsTitle": "Traducciones",
-    "translationsBody": "Kanka está traducido a varios idiomas gracias a estos increíbles colaboradores.",
+    "translationsBody": "Kanka está traducido a varios idiomas gracias a estos increíbles miembros de la comunidad que colaboran de forma voluntaria y gratuita.",
     "readMore": "Leer más",
     "readLess": "Leer menos",
     "history": {
@@ -456,10 +457,6 @@
       "e2": {
         "date": "Febrero 2018",
         "text": "Más de 1.000 cuentas creadas"
-      },
-      "e3": {
-        "date": "Marzo 2018",
-        "text": "Lanzamiento del Discord"
       },
       "e4": {
         "date": "Enero 2020",
@@ -493,13 +490,17 @@
         "date": "Principios de 2026",
         "text": "Introducimos un nuevo editor de texto moderno"
       },
+      "e13": {
+        "date": "Noviembre 2026",
+        "text": "Lanzamos Kanka 4.0 con una nueva interfaz y navegación"
+      },
       "e12": {
         "date": "Próximamente",
         "text": "Kanka toma tranquilamente el control del mundo"
       }
     },
     "translators": {
-      "l1": "Inglés, Francés",
+      "l1": "Francés, Español",
       "l2": "Portugués brasileño",
       "l3": "Alemán",
       "l4": "Polaco",

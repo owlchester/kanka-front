@@ -431,6 +431,7 @@
     "title": "A tiny team making worldbuilding fun and reliable",
     "lead": "Kanka was born out of a frustration with worldbuilding and session notes scattered around in various tools, and the difficulty of easily sharing that content with players. Today, Kanka is a small group of friends spread around the world focused on building the best tools for those original needs.",
     "teamTitle": "Meet the team",
+    "communityTitle": "Built with our community",
     "communityBody": "Community has and always will be big part of Kanka's DNA. We frequently survey our users for changes to features, designs, and incorporate feedback into every big decision. Our community is what drives us to endlessly improve Kanka.",
     "stats": {
       "users": "users",
@@ -445,7 +446,7 @@
     "historyTitle": "Our history",
     "historyBody": "Kanka was first created in October 2017 by Jay as a hobby project over a weekend, and work seriously began in 2020 when Jon joined.",
     "translationsTitle": "Translations",
-    "translationsBody": "Kanka is translated to several languages thanks to these amazing contributors.",
+    "translationsBody": "Kanka is translated into several languages thanks to these amazing community members who volunteer their time for free.",
     "readMore": "Read more",
     "readLess": "Read less",
     "history": {
@@ -456,10 +457,6 @@
       "e2": {
         "date": "February 2018",
         "text": "1,000+ account created"
-      },
-      "e3": {
-        "date": "March 2018",
-        "text": "Launch of the Discord"
       },
       "e4": {
         "date": "January 2020",
@@ -493,13 +490,17 @@
         "date": "Early 2026",
         "text": "We introduce a new modern text editor"
       },
+      "e13": {
+        "date": "November 2026",
+        "text": "We launch Kanka 4.0 with a new interface and navigation"
+      },
       "e12": {
         "date": "Soon",
         "text": "Kanka casually takes over the world"
       }
     },
     "translators": {
-      "l1": "English, French",
+      "l1": "French, Spanish",
       "l2": "Brazilian Portuguese",
       "l3": "German",
       "l4": "Polish",

@@ -1,20 +1,32 @@
-<template>
-  <div class="overflow-auto">
-    <div class="flex gap-4 md:gap-8  min-w-fit mb-5 ">
-      <AboutAchievement :date="$t('about.history.e1.date')" :text="$t('about.history.e1.text')" />
-      <AboutAchievement :date="$t('about.history.e2.date')" :text="$t('about.history.e2.text')" />
-      <AboutAchievement :date="$t('about.history.e3.date')" :text="$t('about.history.e3.text')" />
-      <AboutAchievement :date="$t('about.history.e4.date')" :text="$t('about.history.e4.text')" />
-      <AboutAchievement :date="$t('about.history.e5.date')" :text="$t('about.history.e5.text')" />
-      <AboutAchievement :date="$t('about.history.e6.date')" :text="$t('about.history.e6.text')" />
-      <AboutAchievement :date="$t('about.history.e7.date')" :text="$t('about.history.e7.text')" />
-      <AboutAchievement :date="$t('about.history.e8.date')" :text="$t('about.history.e8.text')" />
-      <AboutAchievement :date="$t('about.history.e9.date')" :text="$t('about.history.e9.text')" />
-      <AboutAchievement :date="$t('about.history.e10.date')" :text="$t('about.history.e10.text')" />
-      <AboutAchievement :date="$t('about.history.e11.date')" :text="$t('about.history.e11.text')" />
-      <AboutAchievement :date="$t('about.history.e12.date')" :text="$t('about.history.e12.text')" />
-    </div>
-  </div>
-</template>
 <script setup lang="ts">
+const milestones = [
+  { key: 'e1', highlight: true },
+  { key: 'e2' },
+  { key: 'e4', highlight: true },
+  { key: 'e5', highlight: true },
+  { key: 'e6' },
+  { key: 'e7' },
+  { key: 'e8', highlight: true },
+  { key: 'e9' },
+  { key: 'e10', highlight: true },
+  { key: 'e11' },
+  { key: 'e13', highlight: true },
+  { key: 'e12', future: true },
+]
 </script>
+
+<template>
+  <ol class="mx-auto flex w-full max-w-3xl flex-col text-left">
+    <AboutAchievement
+      v-for="(milestone, index) in milestones"
+      :key="milestone.key"
+      :date="$t(`about.history.${milestone.key}.date`)"
+      :text="$t(`about.history.${milestone.key}.text`)"
+      :highlight="milestone.highlight"
+      :future="milestone.future"
+      :first="index === 0"
+      :last="index === milestones.length - 1"
+      :next-is-future="Boolean(milestones[index + 1]?.future)"
+    />
+  </ol>
+</template>

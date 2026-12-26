@@ -431,6 +431,7 @@
     "title": "Uma equipe pequena tornando o worldbuilding divertido e confiável",
     "lead": "O Kanka nasceu da frustração com notas de worldbuilding e de sessão espalhadas por várias ferramentas, e da dificuldade de compartilhar facilmente esse conteúdo com os jogadores. Hoje, o Kanka é um pequeno grupo de amigos espalhados pelo mundo, focados em construir as melhores ferramentas para essas necessidades originais.",
     "teamTitle": "Conheça a equipe",
+    "communityTitle": "Construído com a nossa comunidade",
     "communityBody": "A comunidade sempre foi e sempre será uma grande parte do DNA do Kanka. Pesquisamos frequentemente os nossos usuários sobre mudanças em funcionalidades e designs, e incorporamos o feedback em cada grande decisão. A nossa comunidade é o que nos impulsiona a melhorar o Kanka sem parar.",
     "stats": {
       "users": "usuários",
@@ -445,7 +446,7 @@
     "historyTitle": "A nossa história",
     "historyBody": "O Kanka foi criado pela primeira vez em outubro de 2017 por Jay como um projeto hobby ao longo de um fim de semana, e o trabalho a sério começou em 2020 quando Jon se juntou.",
     "translationsTitle": "Traduções",
-    "translationsBody": "O Kanka é traduzido para vários idiomas graças a esses incríveis colaboradores.",
+    "translationsBody": "O Kanka é traduzido para vários idiomas graças a esses incríveis membros da comunidade que colaboram de forma voluntária e gratuita.",
     "readMore": "Ler mais",
     "readLess": "Ler menos",
     "history": {
@@ -456,10 +457,6 @@
       "e2": {
         "date": "Fevereiro 2018",
         "text": "Mais de 1.000 contas criadas"
-      },
-      "e3": {
-        "date": "Março 2018",
-        "text": "Lançamento do Discord"
       },
       "e4": {
         "date": "Janeiro 2020",
@@ -493,13 +490,17 @@
         "date": "Início de 2026",
         "text": "Introduzimos um novo editor de texto moderno"
       },
+      "e13": {
+        "date": "Novembro 2026",
+        "text": "Lançamos o Kanka 4.0 com uma nova interface e navegação"
+      },
       "e12": {
         "date": "Em breve",
         "text": "Kanka toma conta do mundo tranquilamente"
       }
     },
     "translators": {
-      "l1": "Inglês, Francês",
+      "l1": "Francês, Espanhol",
       "l2": "Português brasileiro",
       "l3": "Alemão",
       "l4": "Polonês",

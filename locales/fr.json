@@ -431,6 +431,7 @@
     "title": "L’équipe derrière Kanka",
     "lead": "Au départ, on voulait rassembler les notes de notre campagne et pouvoir en partager une partie avec nos joueurs. C’est comme ça qu’est né Kanka. Aujourd’hui, on est une petite équipe d’amis qui développe l’outil depuis plusieurs pays.",
     "teamTitle": "Qui fait quoi?",
+    "communityTitle": "Construit avec la communauté",
     "communityBody": "Quand on prépare un changement, on demande souvent leur avis aux personnes qui utilisent Kanka. Leurs retours nous aident à décider quoi changer et à repérer ce qui manque en cours de partie ou de préparation.",
     "stats": {
       "users": "utilisateurs",
@@ -445,7 +446,7 @@
     "historyTitle": "Notre histoire",
     "historyBody": "Jay a commencé à bricoler Kanka le temps d’un week-end, en octobre 2017. Jon l’a rejoint en 2020 et ils ont tous les deux fini par s’y consacrer à plein temps.",
     "translationsTitle": "Traductions",
-    "translationsBody": "Si tu peux utiliser Kanka dans plusieurs langues, c’est grâce aux personnes qui prennent le temps de le traduire.",
+    "translationsBody": "Si tu peux utiliser Kanka dans plusieurs langues, c’est grâce aux membres de la communauté qui prennent bénévolement le temps de le traduire.",
     "readMore": "Lire la suite",
     "readLess": "Voir moins",
     "history": {
@@ -456,10 +457,6 @@
       "e2": {
         "date": "Février 2018",
         "text": "Plus de 1 000 comptes créés"
-      },
-      "e3": {
-        "date": "Mars 2018",
-        "text": "Ouverture du serveur Discord"
       },
       "e4": {
         "date": "Janvier 2020",
@@ -493,13 +490,17 @@
         "date": "Début 2026",
         "text": "Le nouvel éditeur de texte arrive"
       },
+      "e13": {
+        "date": "Novembre 2026",
+        "text": "Sortie de Kanka 4.0 avec une nouvelle interface et navigation"
+      },
       "e12": {
-        "date": "Bientôt",
+        "date": "Prochainement",
         "text": "Kanka prend le contrôle du monde, tranquillement"
       }
     },
     "translators": {
-      "l1": "Anglais et français",
+      "l1": "Français et espagnol",
       "l2": "Portugais brésilien",
       "l3": "Allemand",
       "l4": "Polonais",
