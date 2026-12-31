@@ -157,7 +157,7 @@
       "galleryStorage": "Gallery storage",
       "maxFileSize": "File or image size per upload",
       "maxFileAssets": "Attachments per entry",
-      "aliases": "Aliases per campaign",
+      "aliases": "Aliases per world",
       "adFreeMembers": "Ad-free experience for all members",
       "plugins": "Install plugins from the {plugins}",
       "pluginsLabel": "Plugins library",
@@ -174,12 +174,12 @@
       "familyTrees": "Detailed family trees",
       "fullLogs": "Up to 30 days of entry history",
       "recoverEntries": "Recover entries and articles for up to 30 days",
-      "achievements": "Campaign achievements",
+      "achievements": "World achievements",
       "webhooks": "Updates to Discord and other tools via webhooks",
-      "tierPerks": "You can move Premium to another campaign at any time. Your original campaign keeps its premium data hidden until you upgrade it again.",
+      "tierPerks": "You can move Premium to another world at any time. Your original world keeps its premium data hidden until you upgrade it again.",
       "mapLayers": "Layers per map",
       "mapGroups": "Groups per map",
-      "cssThemes": "CSS themes per campaign",
+      "cssThemes": "CSS themes per world",
       "messageLength": "Characters per conversation message"
     },
     "comparison": {
@@ -191,11 +191,11 @@
       "tools": "Tools and integrations",
       "community": "Community and roadmap",
       "storage": "Storage and uploads",
-      "campaign": "Campaign limits",
-      "shared": "Included in every premium campaign",
+      "campaign": "World limits",
+      "shared": "Included in every premium world",
       "appearance": "Themes and appearance",
       "worldbuilding": "Worldbuilding",
-      "management": "Campaign management"
+      "management": "World management"
     }
   },
   "pricingTier": {
@@ -407,7 +407,7 @@
     },
     "premium": {
       "title": "Premium",
-      "premiumCampaignsTitle": "Premium campaigns",
+      "premiumCampaignsTitle": "Premium worlds",
       "premiumCampaignsBody": "Some features are only available to premium campaigns. When a user subscribes to Kanka, they can upgrade a set number of campaigns. These premium campaigns can be moved around from one campaign to another, such as when a campaign ends. As long as a user stays a subscriber, their premium campaigns will stay that way.",
       "marketplaceTitle": "Plugin Library",
       "marketplaceBody": "Premium campaigns can install plugins from the {pluginLibrary}. These are themes, character sheets or content packs, which are created by the community for the community. New content is added frequently.",
@@ -557,17 +557,17 @@
     "startFree": "Start for free"
   },
   "premiumPage": {
-    "title": "Premium campaigns",
-    "lead": "Give your campaign its own look, upload larger maps and play without ads.",
+    "title": "Premium worlds",
+    "lead": "Give your world its own look, upload larger maps and build or play without ads.",
     "startingAt": "Starting at {currency}",
     "perMonth": "per month",
-    "tableTitle": "Standard and premium campaigns compared",
+    "tableTitle": "Standard and premium worlds compared",
     "ctaTitle": "Ok, take my money",
-    "ctaBody": "Convinced and ready to go premium with your campaigns? Subscribe to Kanka to unlock premium campaigns!",
+    "ctaBody": "Convinced and ready to upgrade your worlds? Subscribe to Kanka to unlock premium worlds!",
     "ctaButton": "Take me to the subscription page",
     "perks": {
       "title": "What changes with Premium?",
-      "lead": "Upgrade one campaign and everyone in it gets these perks.",
+      "lead": "Upgrade a world — whether you're building solo, sharing with readers, or running a table — and everyone in it gets these perks.",
       "compare": "Compare all features",
       "entries": {
         "title": "Character pages",
@@ -586,11 +586,11 @@
       },
       "members": {
         "title": "Unlimited members, roles and bookmarks",
-        "body": "Invite your whole group and give each player the access they need. Everyone in the campaign can play without ads."
+        "body": "Invite your whole group or collaborators and give each member the access they need. Everyone in the world can browse and play without ads."
       },
       "gallery": {
         "title": "Larger uploads and at least 3 GiB of storage",
-        "body": "Every member can upload larger files. Keep high-resolution maps and portraits in the campaign gallery and reuse them across entries."
+        "body": "Every member can upload larger files. Keep high-resolution maps and portraits in the world gallery and reuse them across entries."
       },
       "history": {
         "title": "30 days of history and recovery",
@@ -605,8 +605,8 @@
         "body": "Choose a different image for each category so players can tell a location from a character even before you add artwork."
       },
       "achievements": {
-        "title": "Campaign achievements",
-        "body": "Track milestones as your group creates locations, places map markers and builds out the world."
+        "title": "World achievements",
+        "body": "Track milestones as you and your group create locations, place map markers and build out your world."
       }
     }
   },
@@ -1203,7 +1203,7 @@
     "p6Body": "Structured attribute packs for magic systems, pantheons, noble houses, and novel chapter outlines.",
     "exploreCard": "Explore on Plugin Library",
     "browseAll": "Browse 200+ themes & templates",
-    "seePremium": "See Premium Campaign perks"
+    "seePremium": "See Premium World perks"
   },
   "marketing": {
     "campaignManager": {

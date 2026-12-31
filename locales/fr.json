@@ -157,7 +157,7 @@
       "galleryStorage": "Stockage dans la galerie",
       "maxFileSize": "Taille par fichier ou image",
       "maxFileAssets": "Fichiers joints par entrée",
-      "aliases": "Alias par campagne",
+      "aliases": "Alias par monde",
       "adFreeMembers": "Sans publicité pour tous les membres",
       "plugins": "Plugins de la {plugins}",
       "pluginsLabel": "bibliothèque de plugins",
@@ -174,12 +174,12 @@
       "familyTrees": "Arbres généalogiques détaillés",
       "fullLogs": "Historique complet des modifications des entrées jusqu’à 30 jours",
       "recoverEntries": "Récupération des entrées et articles jusqu’à 30 jours après leur suppression",
-      "achievements": "Succès de campagne",
+      "achievements": "Succès du monde",
       "webhooks": "Mises à jour envoyées à Discord ou à d’autres outils via des webhooks",
-      "tierPerks": "Tu peux transférer le premium à une autre campagne à tout moment. Les données liées au premium restent enregistrées dans la première et réapparaissent si tu le réactives.",
+      "tierPerks": "Tu peux transférer le premium à un autre monde à tout moment. Les données liées au premium restent enregistrées dans le premier et réapparaissent si tu le réactives.",
       "mapLayers": "Calques par carte",
       "mapGroups": "Groupes par carte",
-      "cssThemes": "Thèmes CSS par campagne",
+      "cssThemes": "Thèmes CSS par monde",
       "messageLength": "Caractères par message de conversation"
     },
     "comparison": {
@@ -191,11 +191,11 @@
       "tools": "Outils et intégrations",
       "community": "Communauté et feuille de route",
       "storage": "Stockage et fichiers",
-      "campaign": "Limites de la campagne",
-      "shared": "Inclus dans chaque campagne premium",
+      "campaign": "Limites par monde",
+      "shared": "Inclus dans chaque monde premium",
       "appearance": "Thèmes et apparence",
       "worldbuilding": "Création d’univers",
-      "management": "Gestion de la campagne"
+      "management": "Gestion du monde"
     }
   },
   "pricingTier": {
@@ -407,7 +407,7 @@
     },
     "premium": {
       "title": "Options premium",
-      "premiumCampaignsTitle": "Campagnes premium",
+      "premiumCampaignsTitle": "Mondes premium",
       "premiumCampaignsBody": "Ton abonnement te permet de passer une ou plusieurs campagnes en premium. Si une campagne se termine, tu peux transférer ses avantages à la suivante.",
       "marketplaceTitle": "Bibliothèque de plugins",
       "marketplaceBody": "Reprends une fiche adaptée à ton jeu, un thème ou un pack de contenu créé par la communauté. Avec une campagne premium, tu peux les installer depuis la {pluginLibrary}.",
@@ -582,17 +582,17 @@
     "startFree": "Commencer gratuitement"
   },
   "premiumPage": {
-    "title": "Campagnes premium",
-    "lead": "Personnalise ta campagne, ajoute des cartes plus détaillées et joue sans publicité.",
+    "title": "Mondes premium",
+    "lead": "Personnalise ton monde, ajoute des cartes plus détaillées et crée ou joue sans publicité.",
     "startingAt": "À partir de {currency}",
     "perMonth": "par mois",
-    "tableTitle": "Comparer une campagne standard et une campagne premium",
-    "ctaTitle": "Passer ta campagne en premium",
-    "ctaBody": "Choisis un abonnement, puis active le premium sur les campagnes de ton choix.",
+    "tableTitle": "Comparer un monde standard et un monde premium",
+    "ctaTitle": "Passer ton monde en premium",
+    "ctaBody": "Choisis un abonnement, puis active le premium sur les mondes de ton choix.",
     "ctaButton": "Voir les abonnements",
     "perks": {
-      "title": "Ce que le premium change pour ta campagne",
-      "lead": "Quand tu passes une campagne en premium, tout ton groupe en profite.",
+      "title": "Ce que le premium change pour ton monde",
+      "lead": "Active le premium sur un monde — que tu crées en solo, pour tes lecteurs ou pour ta table — et tous ses membres en profitent.",
       "compare": "Comparer toutes les fonctionnalités",
       "entries": {
         "title": "Fiches de personnages",
@@ -611,7 +611,7 @@
       },
       "members": {
         "title": "Membres, rôles et favoris illimités",
-        "body": "Invite tout ton groupe et choisis ce que chaque membre peut consulter. La campagne s’affiche sans publicité pour tout le monde."
+        "body": "Invite tout ton groupe ou tes collaborateurs et choisis ce que chaque membre peut consulter. Le monde s’affiche sans publicité pour tout le monde."
       },
       "gallery": {
         "title": "Dès 3 Gio de stockage et de plus gros fichiers",
@@ -630,8 +630,8 @@
         "body": "Choisis une image par catégorie pour distinguer un lieu d’un personnage avant même de lui ajouter une illustration."
       },
       "achievements": {
-        "title": "Succès de ta campagne",
-        "body": "Retrouve les étapes franchies par ton groupe, comme le nombre de lieux créés ou de marqueurs posés sur une carte."
+        "title": "Succès de ton monde",
+        "body": "Retrouve les étapes franchies en bâtissant ton univers, comme le nombre de lieux créés ou de marqueurs posés sur une carte."
       }
     }
   },

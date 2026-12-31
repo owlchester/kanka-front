@@ -157,7 +157,7 @@
       "galleryStorage": "Espacio en la galería",
       "maxFileSize": "Tamaño por archivo o imagen",
       "maxFileAssets": "Archivos adjuntos por entrada",
-      "aliases": "Alias por campaña",
+      "aliases": "Alias por mundo",
       "adFreeMembers": "Experiencia sin anuncios para todos los miembros",
       "plugins": "Instala plugins desde la {plugins}",
       "pluginsLabel": "Biblioteca de plugins",
@@ -174,12 +174,12 @@
       "familyTrees": "Crea árboles genealógicos complejos",
       "fullLogs": "Registros completos de los cambios realizados en las entradas por hasta 30 días",
       "recoverEntries": "Recupera entradas y artículos eliminados por hasta 30 días",
-      "achievements": "Logros de campaña",
+      "achievements": "Logros del mundo",
       "webhooks": "Envía actualizaciones a Discord y otras herramientas a través de webhooks.",
-      "tierPerks": "Puedes transferir Premium a otra campaña en cualquier momento. La campaña original conserva los datos de Premium y los vuelve a mostrar cuando lo reactives.",
+      "tierPerks": "Puedes transferir Premium a otro mundo en cualquier momento. El mundo original conserva los datos de Premium y los vuelve a mostrar cuando lo reactives.",
       "mapLayers": "Capas por mapa",
       "mapGroups": "Grupos por mapa",
-      "cssThemes": "Temas CSS por campaña",
+      "cssThemes": "Temas CSS por mundo",
       "messageLength": "Caracteres por mensaje de conversación"
     },
     "comparison": {
@@ -191,11 +191,11 @@
       "tools": "Herramientas e integraciones",
       "community": "Comunidad y hoja de ruta",
       "storage": "Almacenamiento y archivos",
-      "campaign": "Límites por campaña",
-      "shared": "Incluido en todas las campañas premium",
+      "campaign": "Límites por mundo",
+      "shared": "Incluido en todos los mundos premium",
       "appearance": "Temas y apariencia",
       "worldbuilding": "Creación de mundos",
-      "management": "Gestión de campañas"
+      "management": "Gestión del mundo"
     }
   },
   "pricingTier": {
@@ -407,7 +407,7 @@
     },
     "premium": {
       "title": "Premium",
-      "premiumCampaignsTitle": "Campañas premium",
+      "premiumCampaignsTitle": "Mundos premium",
       "premiumCampaignsBody": "Algunas funciones solo están disponibles para campañas premium. Cuando un usuario se suscribe a Kanka, puede actualizar un número determinado de campañas. Estas campañas premium se pueden mover de una campaña a otra, por ejemplo cuando una campaña termina. Mientras un usuario siga siendo suscriptor, sus campañas premium permanecerán así.",
       "marketplaceTitle": "Biblioteca de plugins",
       "marketplaceBody": "Las campañas premium pueden instalar plugins desde la {pluginLibrary}. Estos son temas, hojas de personaje o paquetes de contenido, creados por la comunidad para la comunidad. Se agrega contenido nuevo con frecuencia.",
@@ -564,17 +564,17 @@
     "startFree": "Comienza gratis"
   },
   "premiumPage": {
-    "title": "Campañas premium",
-    "lead": "Personaliza tu campaña, sube mapas más grandes y juega sin anuncios.",
+    "title": "Mundos premium",
+    "lead": "Personaliza tu mundo, sube mapas más grandes y crea o juega sin anuncios.",
     "startingAt": "Desde {currency}",
     "perMonth": "por mes",
-    "tableTitle": "Comparación entre campañas estándar y premium",
+    "tableTitle": "Comparación entre mundos estándar y premium",
     "ctaTitle": "Ok, toma mi dinero",
-    "ctaBody": "¿Convencido y listo para ir premium con tus campañas? ¡Suscríbete a Kanka para desbloquear campañas premium!",
+    "ctaBody": "¿Convencido y listo para mejorar tus mundos? ¡Suscríbete a Kanka para desbloquear mundos premium!",
     "ctaButton": "Llévame a la página de suscripción",
     "perks": {
       "title": "¿Qué cambia con Premium?",
-      "lead": "Cuando pasas una campaña a Premium, todo el grupo disfruta de estas ventajas.",
+      "lead": "Activa Premium en un mundo — ya sea creando solo, compartiendo con lectores o dirigiendo una mesa — y todos sus miembros disfrutan estas ventajas.",
       "compare": "Comparar todas las funciones",
       "entries": {
         "title": "Fichas de personajes",
@@ -593,7 +593,7 @@
       },
       "members": {
         "title": "Miembros, roles y marcadores ilimitados",
-        "body": "Invita a todo tu grupo y decide qué puede ver cada persona. Todos los miembros disfrutan de la campaña sin anuncios."
+        "body": "Invita a todo tu grupo o colaboradores y decide qué puede ver cada persona. Todos los miembros disfrutan del mundo sin anuncios."
       },
       "gallery": {
         "title": "Archivos más grandes y al menos 3 GiB de espacio",
@@ -612,8 +612,8 @@
         "body": "Elige una imagen por categoría para que tu grupo distinga un lugar de un personaje antes de que añadas ilustraciones."
       },
       "achievements": {
-        "title": "Logros de la campaña",
-        "body": "Sigue el progreso de tu grupo a medida que crea lugares y añade marcadores al mapa."
+        "title": "Logros del mundo",
+        "body": "Sigue tu progreso y el de tu grupo a medida que crean lugares y añaden marcadores al mapa."
       }
     }
   },
@@ -1324,7 +1324,7 @@
     "p6Body": "Paquetes estructurados para sistemas de magia, panteones, casas nobles y esquemas de novelas.",
     "exploreCard": "Explorar en la biblioteca",
     "browseAll": "Ver 200+ temas y plantillas",
-    "seePremium": "Ver ventajas de campañas Premium"
+    "seePremium": "Ver ventajas de mundos Premium"
   },
   "mcpPage": {
     "heroTitle": "Servidor MCP de Kanka: conecta tu asistente de IA a tu mundo",

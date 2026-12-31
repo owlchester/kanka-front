@@ -157,8 +157,8 @@
       "galleryStorage": "Speicher in der Galerie",
       "maxFileSize": "Grösse pro Datei oder Bild",
       "maxFileAssets": "Anhänge pro Eintrag",
-      "aliases": "Aliasnamen pro Kampagne",
-      "adFreeMembers": "Keine Werbung für Kampagnenmitglieder",
+      "aliases": "Aliasnamen pro Welt",
+      "adFreeMembers": "Keine Werbung für alle Mitglieder",
       "plugins": "Plugins aus der {plugins} installieren",
       "pluginsLabel": "Plugin-Bibliothek",
       "forceTheme": "Einheitliches Design für Mitglieder und Besucher",
@@ -174,12 +174,12 @@
       "familyTrees": "Stammbäume erstellen",
       "fullLogs": "Alle Änderungen an Einträgen bis zu 30 Tage zurückverfolgen",
       "recoverEntries": "Gelöschte Einträge und Beiträge innerhalb von 30 Tagen wiederherstellen",
-      "achievements": "Erfolge deiner Kampagne ansehen",
+      "achievements": "Erfolge deiner Welt ansehen",
       "webhooks": "Änderungen per Webhook an Discord und andere Dienste senden",
-      "tierPerks": "Du kannst Premium jederzeit auf eine andere Kampagne übertragen. Die Premium-Daten der bisherigen Kampagne bleiben gespeichert und werden wieder sichtbar, sobald du Premium dort erneut aktivierst.",
+      "tierPerks": "Du kannst Premium jederzeit auf eine andere Welt übertragen. Die Premium-Daten der bisherigen Welt bleiben gespeichert und werden wieder sichtbar, sobald du Premium dort erneut aktivierst.",
       "mapLayers": "Ebenen pro Karte",
       "mapGroups": "Gruppen pro Karte",
-      "cssThemes": "CSS-Designs pro Kampagne",
+      "cssThemes": "CSS-Designs pro Welt",
       "messageLength": "Zeichen pro Nachricht in Gesprächen"
     },
     "comparison": {
@@ -191,11 +191,11 @@
       "tools": "Tools und Integrationen",
       "community": "Community und Roadmap",
       "storage": "Speicher und Uploads",
-      "campaign": "Grenzen pro Kampagne",
-      "shared": "In jeder Premium-Kampagne enthalten",
+      "campaign": "Grenzen pro Welt",
+      "shared": "In jeder Premium-Welt enthalten",
       "appearance": "Design und Darstellung",
       "worldbuilding": "Weltenbau",
-      "management": "Kampagnenverwaltung"
+      "management": "Weltverwaltung"
     }
   },
   "pricingTier": {
@@ -407,7 +407,7 @@
     },
     "premium": {
       "title": "Premium-Funktionen",
-      "premiumCampaignsTitle": "Premium-Kampagnen",
+      "premiumCampaignsTitle": "Premium-Welten",
       "premiumCampaignsBody": "Je nach Abo kannst du Premium für eine oder mehrere Kampagnen aktivieren. Wenn eine Kampagne endet, kannst du Premium auf deine nächste Kampagne übertragen.",
       "marketplaceTitle": "Plugin-Bibliothek",
       "marketplaceBody": "Mit einer Premium-Kampagne kannst du aus der {pluginLibrary} Charakterbögen, Designs und Inhaltspakete übernehmen, die andere für ihr Spiel erstellt haben.",
@@ -582,17 +582,17 @@
     "startFree": "Kostenlos starten"
   },
   "premiumPage": {
-    "title": "Premium-Kampagnen",
-    "lead": "Gestalte deine Kampagne nach deinem Geschmack, lade grössere Karten hoch und spiele ohne Werbung.",
+    "title": "Premium-Welten",
+    "lead": "Gestalte deine Welt nach deinem Geschmack, lade grössere Karten hoch und baue oder spiele ohne Werbung.",
     "startingAt": "Ab {currency}",
     "perMonth": "pro Monat",
     "tableTitle": "Standard und Premium im Vergleich",
-    "ctaTitle": "Premium für deine Kampagne aktivieren",
-    "ctaBody": "Wähle ein Abo und entscheide, welche Kampagnen du damit auf Premium umstellst.",
+    "ctaTitle": "Premium für deine Welt aktivieren",
+    "ctaBody": "Wähle ein Abo und entscheide, welche Welten du damit auf Premium umstellst.",
     "ctaButton": "Abos ansehen",
     "perks": {
-      "title": "Was bringt Premium deiner Gruppe?",
-      "lead": "Wenn du eine Kampagne auf Premium umstellst, profitiert die ganze Gruppe.",
+      "title": "Was bringt Premium für deine Welt?",
+      "lead": "Stellst du eine Welt auf Premium um — ob allein, für deine Leser oder deine Spielgruppe — profitieren alle Mitglieder.",
       "compare": "Alle Funktionen vergleichen",
       "entries": {
         "title": "Charakterseiten",
@@ -611,7 +611,7 @@
       },
       "members": {
         "title": "Unbegrenzt Mitglieder, Rollen und Lesezeichen",
-        "body": "Lade deine ganze Gruppe ein und lege fest, wer was sehen darf. Alle spielen ohne Werbung."
+        "body": "Lade deine ganze Gruppe oder Mitwirkende ein und lege fest, wer was sehen darf. Alle nutzen die Welt ohne Werbung."
       },
       "gallery": {
         "title": "Grössere Dateien und mindestens 3 GiB Speicher",
@@ -623,15 +623,15 @@
       },
       "themes": {
         "title": "Eigene Designs und Seitenleiste",
-        "body": "Ordne die Seitenleiste neu an, gestalte deine Kampagne mit eigenem CSS oder installiere ein Design aus der {library}."
+        "body": "Ordne die Seitenleiste neu an, gestalte deine Welt mit eigenem CSS oder installiere ein Design aus der {library}."
       },
       "defaults": {
         "title": "Standardbilder für jede Kategorie",
         "body": "Wähle für jede Kategorie ein Bild. So erkennt deine Gruppe auch ohne eigene Illustration, ob ein Eintrag einen Ort oder einen Charakter beschreibt."
       },
       "achievements": {
-        "title": "Erfolge deiner Kampagne",
-        "body": "Sieh, was deine Gruppe schon angelegt hat, etwa wie viele Orte ihr erstellt oder wie viele Marker ihr auf Karten gesetzt habt."
+        "title": "Erfolge deiner Welt",
+        "body": "Sieh, was du und deine Gruppe schon angelegt haben, etwa wie viele Orte ihr erstellt oder wie viele Marker ihr auf Karten gesetzt habt."
       }
     }
   },

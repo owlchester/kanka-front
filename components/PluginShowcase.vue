@@ -45,7 +45,7 @@
         {{ $t('pluginShowcase.browseAll', 'Browse 200+ themes & templates') }}
       </a>
       <NuxtLink v-if="showPremiumLink" :to="localePath('/premium')" class="btn rounded-full">
-        {{ $t('pluginShowcase.seePremium', 'See Premium Campaign perks') }}
+        {{ $t('pluginShowcase.seePremium', 'See Premium World perks') }}
       </NuxtLink>
     </div>
   </div>

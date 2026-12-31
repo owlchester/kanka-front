@@ -2,10 +2,13 @@
   <BaseHero
       :title="$t('premiumPage.title')"
       :lead="$t('premiumPage.lead')">
-    <div>
+    <div class="flex flex-wrap items-center justify-center gap-3">
       <a :href="subscriptionUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('premium_hero', { currency: country })">
         {{ $t('premiumPage.startingAt', { currency: currencyMeta.symbol }) }}{{ priceWhole }}.<small>{{ priceCents }}</small> {{ $t('premiumPage.perMonth') }}
       </a>
+      <NuxtLink :to="localePath('/pricing')" class="btn rounded-full">
+        {{ $t('pricing.comparePlans') }}
+      </NuxtLink>
     </div>
   </BaseHero>
 
@@ -44,6 +47,7 @@ import { CURRENCY_META } from '~/composables/currency'
 import { SOFTWARE_APP_SCHEMA } from '~/composables/useSeo'
 
 const runtimeConfig = useRuntimeConfig().public
+const localePath = useLocalePath()
 const { country } = asyncCurrency()
 
 const currencyMeta = computed(() => CURRENCY_META[country.value])
