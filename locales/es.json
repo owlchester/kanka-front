@@ -4,7 +4,7 @@
     "closeMenu": "Cerrar menú",
     "features": "Funciones",
     "pricing": "Precios",
-    "campaigns": "Campañas públicas",
+    "campaigns": "Mundos",
     "about": "Quiénes somos",
     "home": "Inicio",
     "signin": "Iniciar sesión",
@@ -31,7 +31,7 @@
     "platform": {
       "title": "Plataforma",
       "features": "Funciones",
-      "premiumCampaigns": "Campañas premium",
+      "premiumCampaigns": "Mundos premium",
       "pricing": "Precios",
       "plugins": "Plugins",
       "useCases": "Casos de uso",
@@ -68,7 +68,7 @@
     "community": {
       "title": "Comunidad",
       "news": "Novedades",
-      "campaigns": "Campañas públicas",
+      "campaigns": "Mundos",
       "showcase": "Escaparate",
       "roadmap": "Hoja de ruta",
       "hallOfFame": "Salón de la fama"
@@ -108,19 +108,19 @@
       "monthly": "Estas ventajas se aplican a tu cuenta. Pagas el precio indicado cada mes."
     },
     "premium": {
-      "title": "Campañas premium",
-      "lead": "Cada plan de pago te permite pasar al menos una campaña a Premium. Los límites del plan que uses para activarlo se aplican a todo el grupo."
+      "title": "Mundos premium",
+      "lead": "Cada plan de pago te permite mejorar al menos un mundo o campaña a Premium. Los límites del plan que uses se aplican a todos los miembros de ese mundo."
     },
     "faqTitle": "Preguntas frecuentes",
     "overview": {
-      "campaigns": "Campañas ilimitadas",
+      "campaigns": "Mundos ilimitados",
       "entries": "Entradas ilimitadas",
-      "members": "10 miembros por campaña",
+      "members": "10 miembros por mundo",
       "freeUploads": "Archivos de 3 MiB y mapas de 5 MiB",
       "updates": "Actualizaciones frecuentes",
-      "owlbear": "1 campaña premium activa",
-      "wyvern": "3 campañas premium activas",
-      "elemental": "7 campañas premium activas",
+      "owlbear": "1 mundo premium activo",
+      "wyvern": "3 mundos premium activos",
+      "elemental": "7 mundos premium activos",
       "uploads": "Archivos y mapas de hasta {size} MiB",
       "inherits": "Todas las ventajas de {plan}",
       "adFree": "Experiencia sin anuncios",
@@ -133,8 +133,8 @@
       "free": "Gratis",
       "fileUploadSizes": "Tamaños de carga de archivos e imágenes",
       "mapUploadSizes": "Tamaños de carga de mapas",
-      "campaigns": "Campañas",
-      "premiumCampaigns": "Campañas premium",
+      "campaigns": "Mundos",
+      "premiumCampaigns": "Mundos premium",
       "adFree": "Experiencia sin anuncios",
       "discordChannel": "Acceso a un canal privado de {discord}",
       "roadmapVote": "Vota ideas en la hoja de ruta",
@@ -286,9 +286,9 @@
       "cta": "Lee nuestra historia"
     },
     "featured": {
-      "title": "Campañas destacadas",
-      "lead": "Nuestra comunidad crea cosas increíbles que nos encanta mostrar como Campañas Destacadas. Estos son excelentes ejemplos de construcción de mundos que te recomendamos revisar. ¡También pueden mostrarte lo que otros usuarios han hecho con Kanka y darte algo de inspiración!",
-      "cta": "Mira lo que los DJs construyen en Kanka"
+      "title": "Mundos destacados",
+      "lead": "Nuestra comunidad crea cosas increíbles que nos encanta mostrar como Mundos Destacados. Son excelentes ejemplos de construcción de mundos y campañas que te recomendamos explorar para inspirarte.",
+      "cta": "Explora los mundos de la comunidad"
     },
     "register": {
       "title": "¿Listo para dirigir tu mejor campaña?",
@@ -521,21 +521,21 @@
     }
   },
   "campaigns": {
-    "title": "Campañas públicas",
-    "lead": "Muchas campañas en Kanka son públicas para que todos las vean. Esta página contiene una lista de todas las campañas públicas, así como algunas campañas destacadas de la comunidad.",
-    "spotlightTitle": "Campañas destacadas",
-    "spotlightBody": "Cada mes destacamos un puñado de campañas públicas sobresalientes de nuestra comunidad, elegidas por su profundidad de construcción de mundos, temas creativos y el cuidado que sus creadores pusieron en ellas.",
+    "title": "Mundos públicos",
+    "lead": "Explora mundos públicos y campañas de rol compartidas por la comunidad de Kanka, además de nuestra selección destacada.",
+    "spotlightTitle": "Mundos destacados",
+    "spotlightBody": "Cada mes destacamos un puñado de mundos públicos sobresalientes de nuestra comunidad, elegidos por su profundidad de construcción de mundos, temas creativos y el cuidado que sus creadores pusieron en ellos.",
     "viewShowcase": "Ver el escaparate",
-    "publicTitle": "Campañas públicas",
-    "publicBody": "Explora campañas compartidas por la comunidad de constructores de mundos, directores de juego y narradores de Kanka. Usa los filtros para explorar por tipo, ya sea que estés buscando un oscuro escenario de D&D, un intrincado mundo de fantasía o una campaña narrativa. Mira cómo otros creadores estructuran su trabajo y luego lleva esas ideas a la tuya.",
+    "publicTitle": "Mundos públicos",
+    "publicBody": "Explora mundos y campañas compartidas por la comunidad de constructores de mundos, directores de juego y narradores de Kanka. Usa los filtros para explorar por tipo, ya sea que estés buscando un oscuro escenario de D&D, un intrincado mundo de fantasía o una historia narrativa. Mira cómo otros creadores estructuran su trabajo y lleva esas ideas al tuyo.",
     "loading": "Cargando...",
-    "noResults": "Ninguna campaña coincide con los filtros seleccionados. Por favor intenta de nuevo con otros diferentes.",
+    "noResults": "Ningún mundo coincide con los filtros seleccionados. Intenta de nuevo con otros diferentes.",
     "previousPage": "Página anterior",
     "nextPage": "Página siguiente",
     "page": "Página {page}",
     "filtersTitle": "Filtros",
     "clearFilters": "Limpiar todo",
-    "featuredLabel": "Esta campaña está destacada",
+    "featuredLabel": "Este mundo está destacado",
     "viewSpotlight": "Ver selección",
     "filters": {
       "is_open": "Busca jugadores",
@@ -556,7 +556,7 @@
       "sk": "Eslovaco"
     },
     "ctaTitle": "Crea tu propio mundo en Kanka",
-    "ctaBody": "Mantén tu campaña privada para tu mesa o publícala para la comunidad — entradas ilimitadas, gratis para siempre."
+    "ctaBody": "Mantén tu mundo privado para tu mesa o publícalo para la comunidad — entradas ilimitadas, gratis para siempre."
   },
   "worldbuilding": {
     "title": "Construye un mundo que finalmente se mantenga coherente.",

@@ -4,7 +4,7 @@
     "closeMenu": "Close menu",
     "features": "Features",
     "pricing": "Pricing",
-    "campaigns": "Public campaigns",
+    "campaigns": "Worlds",
     "about": "About us",
     "home": "Home",
     "signin": "Sign in",
@@ -31,7 +31,7 @@
     "platform": {
       "title": "Platform",
       "features": "Features",
-      "premiumCampaigns": "Premium campaigns",
+      "premiumCampaigns": "Premium worlds",
       "pricing": "Pricing",
       "plugins": "Plugins",
       "useCases": "Use-cases",
@@ -68,7 +68,7 @@
     "community": {
       "title": "Community",
       "news": "What's new",
-      "campaigns": "Public campaigns",
+      "campaigns": "Worlds",
       "showcase": "Showcase",
       "roadmap": "Roadmap",
       "hallOfFame": "Hall of fame"
@@ -108,19 +108,19 @@
       "monthly": "Prices are per month, billed monthly. These benefits apply to your account."
     },
     "premium": {
-      "title": "Premium campaigns",
-      "lead": "Every paid plan lets you upgrade at least one campaign. The plan used to upgrade it sets the limits for everyone in that campaign."
+      "title": "Premium worlds",
+      "lead": "Every paid plan lets you upgrade at least one world or campaign. The plan used to upgrade it sets the limits for everyone in that world."
     },
     "faqTitle": "FAQ",
     "overview": {
-      "campaigns": "Unlimited campaigns",
+      "campaigns": "Unlimited worlds",
       "entries": "Unlimited entries",
-      "members": "10 members per campaign",
+      "members": "10 members per world",
       "freeUploads": "3 MiB files and 5 MiB maps",
       "updates": "Frequent updates",
-      "owlbear": "1 active premium campaign",
-      "wyvern": "3 active premium campaigns",
-      "elemental": "7 active premium campaigns",
+      "owlbear": "1 active premium world",
+      "wyvern": "3 active premium worlds",
+      "elemental": "7 active premium worlds",
       "uploads": "Files and maps up to {size} MiB",
       "inherits": "All {plan} benefits",
       "adFree": "Ad-free experience",
@@ -133,8 +133,8 @@
       "free": "Free",
       "fileUploadSizes": "File and image upload sizes",
       "mapUploadSizes": "Map upload sizes",
-      "campaigns": "Campaigns",
-      "premiumCampaigns": "Premium campaigns",
+      "campaigns": "Worlds",
+      "premiumCampaigns": "Premium worlds",
       "adFree": "Ad-free experience",
       "discordChannel": "Access to a private {discord} channel",
       "roadmapVote": "Upvote ideas on the roadmap",
@@ -286,9 +286,9 @@
       "cta": "Read our story"
     },
     "featured": {
-      "title": "Featured campaigns",
-      "lead": "Our community builds amazing things that we love to showcase as Featured Campaigns. These are great examples of worldbuilding that we recommend you check out. They can also showcase what other users have done with Kanka, and give you some inspiration!",
-      "cta": "See what GMs build in Kanka"
+      "title": "Featured worlds",
+      "lead": "Our community builds amazing things that we love to showcase as Featured Worlds. These are great examples of worldbuilding and RPG campaigns that we recommend you check out for inspiration!",
+      "cta": "Explore community worlds"
     },
     "register": {
       "title": "Ready to run your best campaign?",
@@ -521,21 +521,21 @@
     }
   },
   "campaigns": {
-    "title": "Public Campaigns",
-    "lead": "Many campaigns in Kanka are public for all to see. This page contains a list of all public campaigns, as well as some featured campaigns from the community.",
-    "spotlightTitle": "Spotlighted campaigns",
-    "spotlightBody": "Each month we spotlight a handful of standout public campaigns from our community, chosen for their depth of worldbuilding, creative themes, and the care their creators put into them.",
+    "title": "Public Worlds",
+    "lead": "Explore public worlds and RPG campaigns shared by the Kanka community, along with monthly featured spotlights.",
+    "spotlightTitle": "Spotlighted worlds",
+    "spotlightBody": "Each month we spotlight a handful of standout public worlds from our community, chosen for their depth of worldbuilding, creative themes, and the care their creators put into them.",
     "viewShowcase": "View the showcase",
-    "publicTitle": "Public campaigns",
-    "publicBody": "Browse campaigns shared by Kanka's community of worldbuilders, game masters, and storytellers. Use the filters to explore by type, whether you're looking for a gritty D&D setting, an intricate fantasy world, or a narrative-driven story campaign. See how other creators structure their work, then take those ideas into your own.",
+    "publicTitle": "Public worlds",
+    "publicBody": "Browse worlds and campaigns shared by Kanka's community of worldbuilders, game masters, and storytellers. Use the filters to explore by type, whether you're looking for a gritty D&D setting, an intricate fantasy world, or a narrative-driven story bible. See how other creators structure their work, then take those ideas into your own.",
     "loading": "Loading...",
-    "noResults": "No campaigns match the selected filters. Please try again with different ones.",
+    "noResults": "No worlds match the selected filters. Please try again with different ones.",
     "previousPage": "Previous page",
     "nextPage": "Next page",
     "page": "Page {page}",
     "filtersTitle": "Filters",
     "clearFilters": "Clear all",
-    "featuredLabel": "This campaign is featured",
+    "featuredLabel": "This world is featured",
     "viewSpotlight": "View spotlight",
     "languages": {
       "en": "English",
@@ -549,7 +549,7 @@
       "sk": "Slovak"
     },
     "ctaTitle": "Build your own world in Kanka",
-    "ctaBody": "Keep your campaign private for your players or publish it for the community — unlimited entries, free forever."
+    "ctaBody": "Keep your world private for your table or publish it for the community — unlimited entries, free forever."
   },
   "worldbuilding": {
     "title": "Build a world that finally stays consistent.",

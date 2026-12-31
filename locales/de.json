@@ -4,7 +4,7 @@
     "closeMenu": "Menü schliessen",
     "features": "Funktionen",
     "pricing": "Preise",
-    "campaigns": "Öffentliche Kampagnen",
+    "campaigns": "Welten",
     "about": "Über uns",
     "home": "Startseite",
     "signin": "Anmelden",
@@ -31,7 +31,7 @@
     "platform": {
       "title": "Plattform",
       "features": "Funktionen",
-      "premiumCampaigns": "Premium-Kampagnen",
+      "premiumCampaigns": "Premium-Welten",
       "pricing": "Preise",
       "plugins": "Plugins",
       "useCases": "Kanka für dein Projekt",
@@ -68,7 +68,7 @@
     "community": {
       "title": "Community",
       "news": "Neuigkeiten",
-      "campaigns": "Öffentliche Kampagnen",
+      "campaigns": "Welten",
       "showcase": "Kampagnen zum Entdecken",
       "roadmap": "Roadmap",
       "hallOfFame": "Unterstützer"
@@ -108,19 +108,19 @@
       "monthly": "Diese Vorteile gelten für dein Konto. Du zahlst den angegebenen Preis jeden Monat."
     },
     "premium": {
-      "title": "Premium-Kampagnen",
-      "lead": "Mit jedem kostenpflichtigen Abo kannst du Premium für mindestens eine Kampagne aktivieren. Die Grenzen dieses Abos gelten dann für die ganze Gruppe."
+      "title": "Premium-Welten",
+      "lead": "Mit jedem kostenpflichtigen Abo kannst du Premium für mindestens eine Welt aktivieren. Die Grenzen dieses Abos gelten dann für alle Mitglieder dieser Welt."
     },
     "faqTitle": "Fragen zum Abo",
     "overview": {
-      "campaigns": "Unbegrenzt viele Kampagnen",
+      "campaigns": "Unbegrenzt viele Welten",
       "entries": "Unbegrenzt viele Einträge",
-      "members": "10 Mitglieder pro Kampagne",
+      "members": "10 Mitglieder pro Welt",
       "freeUploads": "Dateien bis 3 MiB, Karten bis 5 MiB",
       "updates": "Regelmässige Updates",
-      "owlbear": "1 aktive Premium-Kampagne",
-      "wyvern": "3 aktive Premium-Kampagnen",
-      "elemental": "7 aktive Premium-Kampagnen",
+      "owlbear": "1 aktive Premium-Welt",
+      "wyvern": "3 aktive Premium-Welten",
+      "elemental": "7 aktive Premium-Welten",
       "uploads": "Dateien und Karten bis {size} MiB",
       "inherits": "Alle Vorteile von {plan}",
       "adFree": "Ohne Werbung",
@@ -133,8 +133,8 @@
       "free": "Kostenlos",
       "fileUploadSizes": "Maximale Grösse pro Datei oder Bild",
       "mapUploadSizes": "Maximale Grösse pro Karte",
-      "campaigns": "Kampagnen",
-      "premiumCampaigns": "Premium-Kampagnen",
+      "campaigns": "Welten",
+      "premiumCampaigns": "Premium-Welten",
       "adFree": "Ohne Werbung",
       "discordChannel": "Privater Kanal auf {discord}",
       "roadmapVote": "Für Ideen auf der Roadmap abstimmen",
@@ -286,9 +286,9 @@
       "cta": "Unsere Geschichte lesen"
     },
     "featured": {
-      "title": "Ausgewählte Kampagnen",
+      "title": "Ausgewählte Welten",
       "lead": "Schau dir an, wie andere ihre Welt aufgebaut haben. Vielleicht findest du dabei eine Idee für deine eigene Karte oder für den Aufbau deiner Notizen.",
-      "cta": "Öffentliche Kampagnen ansehen"
+      "cta": "Öffentliche Welten ansehen"
     },
     "register": {
       "title": "Fang mit einem Ort oder einer Figur an",
@@ -521,21 +521,21 @@
     "translationTeam": "Kanka-Team"
   },
   "campaigns": {
-    "title": "Öffentliche Kampagnen",
-    "lead": "Schau dir an, welche Welten andere Gruppen in Kanka gebaut und veröffentlicht haben. Du kannst sie auch ohne Konto erkunden.",
+    "title": "Öffentliche Welten",
+    "lead": "Schau dir an, welche Welten und Kampagnen andere in Kanka gebaut und veröffentlicht haben. Du kannst sie auch ohne Konto erkunden.",
     "spotlightTitle": "Unsere Auswahl",
-    "spotlightBody": "Jeden Monat stellen wir ein paar Kampagnen vor. Schau dir an, wie andere Gruppen ihre Welt aufbauen und ihre Geschichten festhalten.",
+    "spotlightBody": "Jeden Monat stellen wir ein paar Welten vor. Schau dir an, wie andere ihre Welt aufbauen und ihre Geschichten festhalten.",
     "viewShowcase": "Auswahl ansehen",
-    "publicTitle": "Alle öffentlichen Kampagnen",
-    "publicBody": "Filtere nach Spielsystem, Genre oder Sprache und hol dir Ideen für deine eigene Kampagne.",
-    "loading": "Kampagnen werden geladen …",
-    "noResults": "Keine Kampagne passt zu diesen Filtern. Versuch es mit anderen.",
+    "publicTitle": "Alle öffentlichen Welten",
+    "publicBody": "Filtere nach Spielsystem, Genre oder Sprache und hol dir Ideen für deine eigene Welt oder Kampagne.",
+    "loading": "Welten werden geladen …",
+    "noResults": "Keine Welt passt zu diesen Filtern. Versuch es mit anderen.",
     "previousPage": "Vorherige Seite",
     "nextPage": "Nächste Seite",
     "page": "Seite {page}",
     "filtersTitle": "Filter",
     "clearFilters": "Zurücksetzen",
-    "featuredLabel": "Ausgewählte Kampagne",
+    "featuredLabel": "Ausgewählte Welt",
     "viewSpotlight": "Zur Vorstellung",
     "filters": {
       "is_open": "Sucht Mitspieler",
@@ -574,7 +574,7 @@
       "western": "Western"
     },
     "ctaTitle": "Erstelle deine eigene Welt in Kanka",
-    "ctaBody": "Halte deine Kampagne privat für deine Gruppe oder teile sie mit der Community — unbegrenzte Einträge, für immer kostenlos."
+    "ctaBody": "Halte deine Welt privat für deine Gruppe oder teile sie mit der Community — unbegrenzte Einträge, für immer kostenlos."
   },
   "worldbuilding": {
     "title": "Behalte den Überblick über deine Welt",

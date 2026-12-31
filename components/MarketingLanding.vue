@@ -155,7 +155,7 @@
       </div>
     </div>
     <div class="flex flex-wrap items-center justify-center gap-4">
-      <NuxtLink :to="localePath('/campaigns')" class="block-btn btn">{{ $t('index.featured.cta') }}</NuxtLink>
+      <NuxtLink :to="localePath('/worlds')" class="block-btn btn">{{ $t('index.featured.cta') }}</NuxtLink>
       <a :href="bottomRegisterUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick(`${slug}_bottom`)">
         {{ $t('index.register.cta') }}
       </a>

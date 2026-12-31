@@ -4,7 +4,7 @@
     "closeMenu": "Fermer le menu",
     "features": "Fonctionnalités",
     "pricing": "Tarifs",
-    "campaigns": "Campagnes publiques",
+    "campaigns": "Mondes",
     "about": "Équipe",
     "home": "Accueil",
     "signin": "Se connecter",
@@ -31,7 +31,7 @@
     "platform": {
       "title": "Plateforme",
       "features": "Fonctionnalités",
-      "premiumCampaigns": "Campagnes premium",
+      "premiumCampaigns": "Mondes premium",
       "pricing": "Tarifs",
       "plugins": "Plugins",
       "useCases": "Kanka selon ton projet",
@@ -68,7 +68,7 @@
     "community": {
       "title": "Communauté",
       "news": "Nouveautés",
-      "campaigns": "Campagnes publiques",
+      "campaigns": "Mondes",
       "showcase": "Sélection de campagnes",
       "roadmap": "Feuille de route",
       "hallOfFame": "Panthéon"
@@ -108,19 +108,19 @@
       "monthly": "Ces avantages s’appliquent à ton compte. Tu paies le prix indiqué chaque mois."
     },
     "premium": {
-      "title": "Campagnes premium",
-      "lead": "Chaque abonnement payant te permet de passer au moins une campagne en premium. Les limites de cet abonnement s’appliquent à tout le groupe."
+      "title": "Mondes premium",
+      "lead": "Chaque abonnement payant te permet de passer au moins un monde en premium. Les limites de cet abonnement s’appliquent à tous ses membres."
     },
     "faqTitle": "Questions sur les abonnements",
     "overview": {
-      "campaigns": "Campagnes illimitées",
+      "campaigns": "Mondes illimités",
       "entries": "Entrées illimitées",
-      "members": "10 membres par campagne",
+      "members": "10 membres par monde",
       "freeUploads": "Fichiers de 3 Mio et cartes de 5 Mio",
       "updates": "Mises à jour régulières",
-      "owlbear": "1 campagne premium active",
-      "wyvern": "3 campagnes premium actives",
-      "elemental": "7 campagnes premium actives",
+      "owlbear": "1 monde premium actif",
+      "wyvern": "3 mondes premium actifs",
+      "elemental": "7 mondes premium actifs",
       "uploads": "Fichiers et cartes jusqu’à {size} Mio",
       "inherits": "Tous les avantages de {plan}",
       "adFree": "Sans publicité",
@@ -133,8 +133,8 @@
       "free": "Gratuit",
       "fileUploadSizes": "Taille maximale par fichier ou image",
       "mapUploadSizes": "Taille maximale par carte",
-      "campaigns": "Campagnes",
-      "premiumCampaigns": "Campagnes premium",
+      "campaigns": "Mondes",
+      "premiumCampaigns": "Mondes premium",
       "adFree": "Sans publicité",
       "discordChannel": "Salon {discord} privé",
       "roadmapVote": "Vote sur les idées de la feuille de route",
@@ -286,9 +286,9 @@
       "cta": "Lire notre histoire"
     },
     "featured": {
-      "title": "Campagnes à découvrir",
+      "title": "Mondes à découvrir",
       "lead": "Promène-toi dans les mondes de la communauté. Tu y trouveras peut-être une idée pour présenter ta carte ou organiser tes notes.",
-      "cta": "Explorer les campagnes publiques"
+      "cta": "Explorer les mondes publics"
     },
     "register": {
       "title": "Commence par un lieu ou un personnage",
@@ -521,21 +521,21 @@
     "translationTeam": "Équipe Kanka"
   },
   "campaigns": {
-    "title": "Campagnes publiques",
+    "title": "Mondes publics",
     "lead": "Explore les mondes que la communauté a choisi de partager. Tu peux les parcourir sans compte.",
     "spotlightTitle": "Notre sélection",
-    "spotlightBody": "Chaque mois, on choisit quelques campagnes pour montrer comment d’autres groupes organisent leur monde et racontent leurs histoires.",
+    "spotlightBody": "Chaque mois, on choisit quelques mondes pour montrer comment d’autres créateurs et groupes organisent leur univers et racontent leurs histoires.",
     "viewShowcase": "Voir la sélection",
-    "publicTitle": "Toutes les campagnes publiques",
-    "publicBody": "Cherche une campagne par système ou par thème. Tu peux y piocher des idées pour organiser ton propre monde.",
+    "publicTitle": "Tous les mondes publics",
+    "publicBody": "Cherche un monde ou une campagne par système ou par thème. Tu peux y piocher des idées pour organiser ton propre univers.",
     "loading": "Chargement…",
-    "noResults": "Aucune campagne ne correspond. Essaie avec d’autres filtres.",
+    "noResults": "Aucun monde ne correspond. Essaie avec d’autres filtres.",
     "previousPage": "Page précédente",
     "nextPage": "Page suivante",
     "page": "Page {page}",
     "filtersTitle": "Filtres",
     "clearFilters": "Tout effacer",
-    "featuredLabel": "Campagne à découvrir",
+    "featuredLabel": "Monde à découvrir",
     "viewSpotlight": "Voir la présentation",
     "filters": {
       "is_open": "Cherche des joueurs",
@@ -574,7 +574,7 @@
       "western": "Western"
     },
     "ctaTitle": "Crée ton propre monde dans Kanka",
-    "ctaBody": "Garde ta campagne privée pour ton groupe ou publie-la pour la communauté — entrées illimitées, gratuit pour toujours."
+    "ctaBody": "Garde ton monde privé pour ton groupe ou publie-le pour la communauté — entrées illimitées, gratuit pour toujours."
   },
   "worldbuilding": {
     "title": "Retrouve le fil de ton monde",

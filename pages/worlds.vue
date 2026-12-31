@@ -29,7 +29,7 @@
     </div>
   </Section>
 
-  <Section id="campaigns" tinted>
+  <Section id="worlds" tinted>
     <div class="mx-auto flex max-w-3xl flex-col gap-3 text-balance">
       <h2 class="text-purple">{{ $t('campaigns.publicTitle') }}</h2>
       <p class="text-pretty text-dark/85">{{ $t('campaigns.publicBody') }}</p>
@@ -283,9 +283,9 @@
 
   <RegistrationBanner id="register">
     <h2>{{ $t('campaigns.ctaTitle', 'Build your own world in Kanka') }}</h2>
-    <p class="lg:mx-auto lg:max-w-xl">{{ $t('campaigns.ctaBody', 'Keep your campaign private for your players or publish it for the community — unlimited entries, free forever.') }}</p>
+    <p class="lg:mx-auto lg:max-w-xl">{{ $t('campaigns.ctaBody', 'Keep your world private for your table or publish it for the community — unlimited entries, free forever.') }}</p>
     <p>
-      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('campaigns_bottom')">
+      <a :href="registerUrl" rel="nofollow" class="btn-round rounded-full" @click="trackRegisterClick('worlds_bottom')">
         {{ $t('index.register.cta') }}
       </a>
     </p>
@@ -312,7 +312,7 @@ interface CampaignsData {
 const runtimeConfig = useRuntimeConfig()
 const localePath = useLocalePath()
 const { t } = useI18n()
-const registerUrl = useRegisterUrl('campaigns_bottom')
+const registerUrl = useRegisterUrl('worlds_bottom')
 
 const filterUrl = ref(runtimeConfig.public.api + 'campaigns')
 const mobileFiltersOpen = ref(false)
@@ -336,21 +336,21 @@ const optionFilters = computed(() =>
 
 const activeFilterCount = computed(() => Object.keys(activeFilters.value).length)
 
-const title = 'Public Worldbuilding Campaigns: D&D, Fantasy & RPG — Kanka'
-const lead = 'Many campaigns in Kanka are public for all to see. This page contains a list of all public campaigns, as well as some featured campaigns from the community.'
+const title = 'Public Worlds & RPG Campaigns: D&D, Fantasy & Worldbuilding — Kanka'
+const lead = 'Explore public worlds and RPG campaigns shared by the Kanka community, along with monthly featured spotlights.'
 
 useSeo({
   title,
   description: lead,
-  path: '/campaigns',
-  ogTitle: 'Campaigns',
+  path: '/worlds',
+  ogTitle: 'Worlds',
   schemas: [
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanka.io" },
-        { "@type": "ListItem", "position": 2, "name": "Campaigns", "item": "https://kanka.io/campaigns" },
+        { "@type": "ListItem", "position": 2, "name": "Worlds", "item": "https://kanka.io/worlds" },
       ]
     },
   ],
@@ -419,7 +419,7 @@ function hasPages() {
 }
 
 function scrollToCatalog() {
-  document.getElementById('campaigns')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  document.getElementById('worlds')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 
 function previous() {

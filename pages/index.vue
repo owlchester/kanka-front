@@ -202,7 +202,7 @@
     </div>
 
     <div class="text-center">
-      <NuxtLink :to="localePath('/campaigns')" class="block-btn btn">{{ $t('index.featured.cta') }}</NuxtLink>
+      <NuxtLink :to="localePath('/worlds')" class="block-btn btn">{{ $t('index.featured.cta') }}</NuxtLink>
     </div>
   </Section>
 

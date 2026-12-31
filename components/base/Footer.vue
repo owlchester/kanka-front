@@ -50,7 +50,7 @@
         </BaseFooterSection>
         <BaseFooterSection :title="$t('footer.community.title')">
           <a href="https://blog.kanka.io/category/news">{{ $t('footer.community.news') }}</a>
-          <NuxtLink :to="localePath('/campaigns')">{{ $t('footer.community.campaigns') }}</NuxtLink>
+          <NuxtLink :to="localePath('/worlds')">{{ $t('footer.community.campaigns') }}</NuxtLink>
           <NuxtLink :to="localePath('/showcase')">{{ $t('footer.community.showcase') }}</NuxtLink>
           <a href="https://app.kanka.io/roadmap">{{ $t('footer.community.roadmap') }}</a>
           <NuxtLink :to="localePath('/hall-of-fame')">{{ $t('footer.community.hallOfFame') }}</NuxtLink>

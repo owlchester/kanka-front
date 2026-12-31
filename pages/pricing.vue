@@ -67,7 +67,7 @@ const yearly = ref(true)
 
 useSeo({
   title: 'Kanka Plans & Pricing - Worldbuilding Tool Subscriptions',
-  description: 'Choose from Kanka\'s free Kobold plan or paid tiers from $4.99/month. Unlock premium campaigns, larger file sizes, and an ad-free worldbuilding experience.',
+  description: 'Choose from Kanka\'s free Kobold plan or paid tiers from $4.99/month. Unlock premium worlds, larger file sizes, and an ad-free worldbuilding experience.',
   path: '/pricing',
   schemas: [
     SOFTWARE_APP_SCHEMA,

@@ -70,6 +70,13 @@ export default defineNuxtConfig({
     "/go/twitch": { redirect: { to: "https://twitch.tv/kankaio", statusCode: 301 } },
     "/go/github": { redirect: { to: "https://github.com/owlchester/kanka", statusCode: 301 } },
 
+    // Renamed /campaigns → /worlds
+    "/campaigns": { redirect: { to: "/worlds", statusCode: 301 } },
+    "/fr/campaigns": { redirect: { to: "/fr/worlds", statusCode: 301 } },
+    "/de/campaigns": { redirect: { to: "/de/worlds", statusCode: 301 } },
+    "/es/campaigns": { redirect: { to: "/es/worlds", statusCode: 301 } },
+    "/pt-BR/campaigns": { redirect: { to: "/pt-BR/worlds", statusCode: 301 } },
+
     // Legacy duplicate homepage redirect
     "/v2": { redirect: { to: "/", statusCode: 301 } },
     "/fr/v2": { redirect: { to: "/fr", statusCode: 301 } },
@@ -245,6 +252,7 @@ export default defineNuxtConfig({
   sitemap: {
     sources: ['/api/__sitemap__/urls'],
     exclude: [
+      '/campaigns',
       '/gone',
       '/goodbye',
       '/v2',

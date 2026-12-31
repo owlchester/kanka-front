@@ -28,7 +28,7 @@
                 {{ $t('nav.pricing') }}
             </NuxtLink>
             <NuxtLink
-                :to="localePath('/campaigns')"
+                :to="localePath('/worlds')"
                 class="link text-nav whitespace-nowrap"
                 @click="closeSidebar()"
             >
@@ -161,7 +161,7 @@
                     {{ $t('nav.pricing') }}
                 </NuxtLink>
                 <NuxtLink
-                    :to="localePath('/campaigns')"
+                    :to="localePath('/worlds')"
                     class="link text-nav"
                     @click="closeSidebar()"
                 >
