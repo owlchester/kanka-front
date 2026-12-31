@@ -85,7 +85,7 @@ const api = ref(runtimeConfig.public.api + 'showcase')
 const { data: campaigns, pending } = await useFetch<ShowcaseData>(() => api.value)
 
 const title = 'Showcase'
-const lead = 'Our showcase highlights a curated selection of campaigns built with Kanka. Each Spotlight features a closer look at how a world was created, what drives it, and the stories that emerge at the table.'
+const lead = 'Our showcase highlights a curated selection of worlds and campaigns built with Kanka. Each Spotlight features a closer look at how a world was created, what drives it, and the stories behind it.'
 
 useSeo({
   title: `${title} - Kanka`,

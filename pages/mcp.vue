@@ -107,7 +107,7 @@
       </div>
       <div class="rounded-xl border border-light/40 bg-purple/5 p-5 text-center flex flex-col gap-1.5">
         <div class="font-bold text-purple text-lg">{{ $t('mcpPage.trust3Title', 'Wyvern & Elemental') }}</div>
-        <div class="text-sm text-dark">{{ $t('mcpPage.trust3Body', 'Included alongside 3+ premium campaigns and an ad-free experience.') }}</div>
+        <div class="text-sm text-dark">{{ $t('mcpPage.trust3Body', 'Included alongside 3+ premium worlds and an ad-free experience.') }}</div>
       </div>
     </div>
   </Section>
@@ -119,7 +119,7 @@
 
   <RegistrationBanner id="cta">
     <h2>{{ $t('mcpPage.ctaTitle', 'Ready to connect your world to MCP?') }}</h2>
-    <p class="lg:max-w-xl lg:mx-auto">{{ $t('mcpPage.ctaBody', 'Start free on Kobold, or choose Wyvern to unlock the MCP server, 3 premium campaigns, and 50 MiB uploads.') }}</p>
+    <p class="lg:max-w-xl lg:mx-auto">{{ $t('mcpPage.ctaBody', 'Start free on Kobold, or choose Wyvern to unlock the MCP server, 3 premium worlds, and 50 MiB uploads.') }}</p>
     <div class="flex flex-wrap items-center justify-center gap-4">
       <a
         :href="bottomRegisterUrl"
@@ -161,11 +161,11 @@ const faqs = computed(() => [
   {
     id: 'mcp-pricing',
     q: t('mcpPage.faq.q3', 'Which Kanka plans include MCP server access?'),
-    a: t('mcpPage.faq.a3', 'MCP server access is included with Wyvern and Elemental subscriptions, alongside multiple premium campaigns, larger uploads, the campaign importer, and an ad-free experience.'),
+    a: t('mcpPage.faq.a3', 'MCP server access is included with Wyvern and Elemental subscriptions, alongside multiple premium worlds, larger uploads, the world importer, and an ad-free experience.'),
   },
   {
     id: 'mcp-privacy',
-    q: t('mcpPage.faq.q4', 'Does Kanka use my campaign data to train AI?'),
+    q: t('mcpPage.faq.q4', 'Does Kanka use my world data to train AI?'),
     a: t('mcpPage.faq.a4', 'No. Kanka never hosts or trains AI models on your content and does not add AI features to your workspace. Data returned to your client is handled by the assistant and model provider you choose, and you can revoke access anytime from your account’s API settings.'),
   },
 ])

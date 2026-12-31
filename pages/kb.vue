@@ -55,7 +55,7 @@
 import { marked } from 'marked'
 
 const title = 'Kanka Help Center - FAQ & Worldbuilding Guides'
-const lead = 'Quick answers to common questions about campaigns, permissions, maps, calendars, pricing, and more.'
+const lead = 'Quick answers to common questions about worlds, permissions, maps, calendars, pricing, and more.'
 
 
 const { kbFaqCollection } = useLocaleData()

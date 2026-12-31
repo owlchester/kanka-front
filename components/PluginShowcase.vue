@@ -75,7 +75,7 @@ const items = computed(() => [
     tag: t('pluginShowcase.tagTheme', 'Theme'),
     icon: 'fa-solid fa-moon',
     title: t('pluginShowcase.p2Title', 'Dark Fantasy & Gothic Themes'),
-    body: t('pluginShowcase.p2Body', 'Restyle your entire campaign into a moody dark-mode worldbook in one click—zero CSS coding needed.'),
+    body: t('pluginShowcase.p2Body', 'Restyle your entire world into a moody dark-mode worldbook in one click—zero CSS coding needed.'),
     href: 'https://plugins.kanka.io',
   },
   {

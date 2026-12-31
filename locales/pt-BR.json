@@ -141,7 +141,7 @@
       "hallOfFame": "Nome no {hallOfFame}",
       "apiRequests": "Até 90 requisições de API por minuto",
       "moreElements": "Mais elementos exibidos em cada página",
-      "campaignImporter": "Importador de campanhas",
+      "campaignImporter": "Importador de mundos",
       "mcp": "Acesso ao servidor MCP",
       "customDomain": "Nomes de domínio personalizados",
       "csvMarkdownImporter": "Importador de CSV e Markdown",
@@ -227,7 +227,7 @@
     },
     "features": {
       "f1Title": "O plano gratuito não é uma avaliação",
-      "f1Lead": "Todas as funcionalidades principais, campanhas ilimitadas, entradas ilimitadas. A maioria dos mestres nunca precisa pagar, e preferimos que tu fiques porque amas o Kanka, não porque um paywall prendeu o teu mundo.",
+      "f1Lead": "Todas as funcionalidades principais, mundos ilimitados, entradas ilimitadas. A maioria dos criadores nunca precisa pagar, e preferimos que tu fiques porque amas o Kanka, não porque um paywall prendeu o teu mundo.",
       "f2Title": "Joga com toda a tua mesa",
       "f2Lead": "Convida os teus jogadores e co-mestres, depois controla exatamente o que cada pessoa vê e edita. Os teus segredos ficam secretos até que estejas pronto para revelá-los.",
       "f3Title": "Faça do teu jeito",
@@ -267,7 +267,7 @@
       "f3Title": "Código disponível",
       "f3Lead": "O código do Kanka é público no GitHub, nada escondido em uma caixa preta.",
       "f4Title": "A tua propriedade intelectual é tua",
-      "f4Lead": "As campanhas são privadas por padrão."
+      "f4Lead": "Os mundos são privados por padrão."
     },
     "pricing": {
       "title": "Preços"
@@ -291,8 +291,8 @@
       "cta": "Explorar mundos da comunidade"
     },
     "register": {
-      "title": "Pronto para conduzir a tua melhor campanha?",
-      "cta": "Comece a tua campanha gratuita"
+      "title": "Pronto para criar o teu mundo?",
+      "cta": "Cria o teu mundo grátis"
     },
     "faq": {
       "title": "FAQ"
@@ -335,7 +335,7 @@
       "maps": "Mapas",
       "editor": "Editor",
       "premiumFeatures": "Funcionalidades premium",
-      "premium": "Campanhas premium",
+      "premium": "Mundos premium",
       "marketplace": "Marketplace",
       "theming": "Temas",
       "familyTrees": "Árvores genealógicas",
@@ -346,7 +346,7 @@
     "general": {
       "title": "Geral",
       "freeTitle": "Gratuito",
-      "freeBody": "Cansado de ter que pagar por funcionalidades básicas como campanhas ilimitadas, ter limites no número de elementos em uma campanha ou não poder controlar quem vê o quê? Nós também, por isso todas as funcionalidades principais do Kanka são absolutamente gratuitas. Também temos alguns {bonuses} que são legais de ter, mas não essenciais.",
+      "freeBody": "Cansado de ter que pagar por funcionalidades básicas como mundos ilimitados, ter limites no número de elementos em um mundo ou não poder controlar quem vê o quê? Nós também, por isso todas as funcionalidades principais do Kanka são absolutamente gratuitas. Também temos alguns {bonuses} que são legais de ter, mas não essenciais.",
       "freeBonuses": "bônus para os nossos assinantes",
       "collaborativeTitle": "Colaborativo",
       "collaborativeBody": "O Kanka foi construído para mundos com vários jogadores e autores. Convide os teus amigos, atribua-lhes papéis e controle exatamente o que eles podem ver e fazer. Para maior tranquilidade, tu podes visualizar a tua campanha da perspectiva de qualquer membro a qualquer momento para garantir que nada permaneça visível sem querer.",
@@ -355,11 +355,11 @@
       "updatesTitle": "Atualizações frequentes",
       "updatesBody": "O Kanka é moldado por uma grande e ativa comunidade de criadores de mundos e mestres. Temos orgulho de lançar funcionalidades que os nossos usuários realmente querem, com em média uma atualização importante a cada poucas semanas. Compartilhamos o que está por vir no nosso {discord} e coletamos feedback antes de construir, para que a comunidade sempre tenha voz em para onde o Kanka vai a seguir.",
       "updatesDiscord": "Discord",
-      "dashboardsTitle": "Painéis de campanha",
-      "dashboardsBody": "O painel é a base da tua campanha. Personalize-o com widgets de uma ampla seleção de opções, organizando tudo da forma que o teu grupo precisa. Conduzindo uma grande campanha west march com vários grupos de jogadores? Campanhas premium podem configurar painéis separados adaptados a cada papel.",
+      "dashboardsTitle": "Painéis do mundo",
+      "dashboardsBody": "O painel é a base do teu mundo. Personaliza-o com widgets de uma ampla seleção de opções, organizando tudo da forma que tu ou o teu grupo precisam. Conduzindo uma grande campanha west march com vários grupos de jogadores? Mundos premium podem configurar painéis separados adaptados a cada papel.",
       "dashboardsCaption": "Painéis totalmente personalizáveis para os teus mundos",
       "importerTitle": "Importador gratuito de CSV e Markdown",
-      "importerBody": "Vindo do Obsidian, Notion, LegendKeeper ou planilhas? Importa notas Markdown e arquivos CSV grátis no Kanka — e exporta toda tua campanha quando quiseres."
+      "importerBody": "Vindo do Obsidian, Notion, LegendKeeper ou planilhas? Importa notas Markdown e arquivos CSV grátis no Kanka — e exporta todo o teu mundo quando quiseres."
     },
     "rpgs": {
       "title": "RPGs",
@@ -408,18 +408,18 @@
     "premium": {
       "title": "Premium",
       "premiumCampaignsTitle": "Mundos premium",
-      "premiumCampaignsBody": "Algumas funcionalidades estão disponíveis apenas para campanhas premium. Quando um usuário assina o Kanka, ele pode promover um número definido de campanhas. Essas campanhas premium podem ser movidas de uma campanha para outra, por exemplo quando uma campanha termina. Enquanto um usuário permanecer assinante, as suas campanhas premium continuarão assim.",
+      "premiumCampaignsBody": "Algumas funcionalidades estão disponíveis apenas para mundos premium. Quando tu assinas o Kanka, podes ativar o Premium em um número definido de mundos e transferir o benefício para outro mundo quando quiseres — por exemplo, quando uma campanha termina. Enquanto permaneceres assinante, os teus mundos premium continuam ativos.",
       "marketplaceTitle": "Biblioteca de plugins",
-      "marketplaceBody": "Campanhas premium podem instalar plugins da {pluginLibrary}. São temas, fichas de personagem ou pacotes de conteúdo, criados pela comunidade para a comunidade. Novos conteúdos são adicionados com frequência.",
+      "marketplaceBody": "Mundos premium podem instalar plugins da {pluginLibrary}. São temas, fichas de personagem ou pacotes de conteúdo, criados pela comunidade para a comunidade. Novos conteúdos são adicionados com frequência.",
       "marketplacePluginLibrary": "biblioteca de plugins",
       "themingTitle": "Temas",
-      "themingBody": "Campanhas premium podem forçar o tema que os usuários veem ao visualizá-la, mas também podem escrever o seu próprio CSS para personalizar completamente a aparência e o estilo da campanha. Se CSS é uma língua estranha para ti, também temos um construtor de temas fácil de usar.",
+      "themingBody": "Mundos premium podem definir o tema que os usuários veem ao visitá-los e também permitem escrever CSS próprio para personalizar completamente a aparência e o estilo do mundo. Se CSS não é a tua praia, também temos um construtor de temas fácil de usar.",
       "familyTreesTitle": "Árvores genealógicas",
-      "familyTreesBody": "Famílias em campanhas premium têm acesso a belas árvores genealógicas.",
+      "familyTreesBody": "Famílias em mundos premium têm acesso a belas árvores genealógicas.",
       "webhooksTitle": "Webhooks",
-      "webhooksBody": "Campanhas premium podem definir fluxos de trabalho que enviam atualizações ao Discord e outras ferramentas via webhooks quando alterações em entradas são feitas.",
+      "webhooksBody": "Mundos premium podem definir fluxos de trabalho que enviam atualizações ao Discord e outras ferramentas via webhooks quando alterações em entradas são feitas.",
       "mcpTitle": "Servidor MCP oficial",
-      "mcpBody": "Conecta Claude, ChatGPT, Cursor ou qualquer assistente MCP diretamente às tuas campanhas com leitura, criação, edição e exclusão completas (Wyvern e Elemental)."
+      "mcpBody": "Conecta Claude, ChatGPT, Cursor ou qualquer assistente MCP diretamente aos teus mundos com leitura, criação, edição e exclusão completas (Wyvern e Elemental)."
     },
     "cta": {
       "title": "Gostou do que viu? Crie uma conta gratuita agora",
@@ -439,7 +439,7 @@
       "countries": "países",
       "entries": "entradas",
       "missedPlotHooks": "ganchos de trama perdidos",
-      "campaigns": "campanhas",
+      "campaigns": "mundos",
       "marketplacePlugins": "plugins do marketplace",
       "dailyApiCalls": "chamadas de API diárias",
       "ruinedSessions": "sessões arruinadas"
@@ -871,7 +871,7 @@
   },
   "kb": {
     "title": "Base de conhecimento do Kanka",
-    "lead": "Respostas rápidas para perguntas comuns sobre campanhas, permissões, mapas, calendários, preços e muito mais.",
+    "lead": "Respostas rápidas para perguntas comuns sobre mundos, permissões, mapas, calendários, preços e muito mais.",
     "notFoundTitle": "Não encontrou o que estava procurando?",
     "joinDiscord": "Entre no nosso Discord",
     "checkDocs": "Consulte a documentação",
@@ -904,11 +904,11 @@
   },
   "showcase": {
     "title": "Vitrine",
-    "lead": "A nossa vitrine destaca uma seleção curada de campanhas criadas com Kanka. Cada destaque apresenta um olhar mais próximo de como um mundo foi criado, o que o move e as histórias que surgem na mesa.",
+    "lead": "A nossa vitrine destaca uma seleção curada de mundos e campanhas criadas com o Kanka. Cada destaque apresenta um olhar mais próximo de como um mundo foi criado, o que o move e as histórias que nascem dele.",
     "applyButton": "Candidata-se ao destaque",
-    "spotlightTitle": "Campanhas em destaque",
+    "spotlightTitle": "Mundos em destaque",
     "loading": "Carregando...",
-    "noResults": "Nenhuma campanha em destaque ainda. Candidata-se para aparecer aqui!",
+    "noResults": "Nenhum mundo em destaque ainda. Candidata o teu para aparecer aqui!",
     "previousPage": "Página anterior",
     "nextPage": "Próxima página",
     "ctaTitle": "Inspirado? Cria teu mundo de graça",
@@ -998,7 +998,7 @@
     "title": "Recursos para desenvolvedores",
     "lead": "Crie integrações com o Kanka usando a nossa API REST, documentação e recursos legíveis por máquinas.",
     "apiTitle": "API REST do Kanka",
-    "apiBody": "Use a API REST do Kanka para consultar e gerenciar dados de campanhas, incluindo personagens, locais, missões, mapas e muito mais.",
+    "apiBody": "Usa a API REST do Kanka para consultar e gerenciar dados de mundos e campanhas, incluindo personagens, locais, missões, mapas e muito mais.",
     "apiLink": "Ler a documentação da API",
     "setupTitle": "Autenticação e configuração",
     "setupBody": "Crie uma chave de API, autentique as tuas solicitações com um token Bearer e confira os limites de requisições antes de começar.",
@@ -1008,7 +1008,7 @@
     "llmsLink": "Ler llms.txt",
     "baseUrlTitle": "URL base da API",
     "mcpTitle": "Servidor MCP oficial",
-    "mcpBody": "Conecta Claude, ChatGPT, Cursor ou agentes de IA direto às tuas campanhas do Kanka via Model Context Protocol. Incluso em Wyvern e Elemental.",
+    "mcpBody": "Conecta Claude, ChatGPT, Cursor ou agentes de IA direto aos teus mundos do Kanka via Model Context Protocol. Incluso em Wyvern e Elemental.",
     "mcpLearnMore": "Conhecer o servidor MCP do Kanka",
     "mcpAppLink": "Guia de configuração"
   },
@@ -1293,13 +1293,13 @@
   "learnCta": {
     "title": "Coloca isso em prática no Kanka",
     "body": "Cria personagens, locais, mapas, linhas do tempo e notas privadas de mestre sem limite — grátis para sempre, sem cartão de crédito.",
-    "button": "Começa tua campanha grátis"
+    "button": "Começa o teu mundo grátis"
   },
   "switcherCallout": {
     "badge": "Importador gratuito incluso",
     "b1": "Importa arquivos Markdown e planilhas CSV de graça no plano Kobold — sem paywall.",
     "b2": "Mantém teus mundos privados por padrão com permissões detalhadas desde o primeiro dia.",
-    "b3": "Exportação completa da campanha quando quiseres, sem ficar preso a nada.",
+    "b3": "Exportação completa do mundo quando quiseres, sem ficar preso a nada.",
     "cta": "Importa teu mundo grátis no Kanka",
     "seePricing": "Comparar planos grátis e pagos"
   },
@@ -1313,7 +1313,7 @@
     "p1Title": "Modelos de fichas e estatísticas D&D 5e",
     "p1Body": "Fichas prontas, blocos de monstros e rastreadores de magias usando os atributos personalizados do Kanka.",
     "p2Title": "Temas Dark Fantasy e Góticos",
-    "p2Body": "Transforma tua campanha num livro sombrio de modo escuro em um clique — zero CSS necessário.",
+    "p2Body": "Transforma teu mundo num livro sombrio de modo escuro em um clique — zero CSS necessário.",
     "p3Title": "Temas Pergaminho e Crônica Clássica",
     "p3Body": "Dá a cenários de fantasia um visual de crônica ilustrada que mergulha teus jogadores no mundo.",
     "p4Title": "Temas Sci-Fi e Cyberpunk",
@@ -1363,7 +1363,7 @@
     "trust2Title": "Sem treino de IA",
     "trust2Body": "O Kanka nunca hospeda nem treina modelos de IA nos teus mundos ou no teu lore.",
     "trust3Title": "Wyvern e Elemental",
-    "trust3Body": "Incluso junto com 3+ campanhas premium e experiência sem anúncios.",
+    "trust3Body": "Incluso junto com 3+ mundos premium e experiência sem anúncios.",
     "faqTitle": "Perguntas frequentes",
     "faq": {
       "q1": "O que um assistente de IA pode fazer com o servidor MCP do Kanka?",
@@ -1371,12 +1371,12 @@
       "q2": "Como configuro o Kanka MCP?",
       "a2": "Não existem configurações MCP separadas na tua conta do Kanka. Adiciona https://app.kanka.io/mcp como servidor MCP HTTP remoto no Claude, ChatGPT, Cursor, Codex ou outro cliente MCP e entra na tua conta do Kanka para autorizar o acesso.",
       "q3": "Quais planos do Kanka incluem acesso ao servidor MCP?",
-      "a3": "O servidor MCP está incluso nas assinaturas Wyvern e Elemental, junto com múltiplas campanhas premium, arquivos maiores, o importador de campanhas e experiência sem anúncios.",
-      "q4": "O Kanka usa meus dados de campanha para treinar IA?",
+      "a3": "O servidor MCP está incluso nas assinaturas Wyvern e Elemental, junto com múltiplos mundos premium, arquivos maiores, o importador de mundos e experiência sem anúncios.",
+      "q4": "O Kanka usa os dados do meu mundo para treinar IA?",
       "a4": "Não. O Kanka nunca hospeda nem treina modelos de IA no teu conteúdo nem adiciona recursos de IA ao teu espaço. Os dados retornados ao teu cliente são tratados pelo assistente e provedor de modelo que escolheres, e podes revogar o acesso a qualquer momento nas configurações de API da tua conta."
     },
     "ctaTitle": "Pronto para conectar teu mundo ao MCP?",
-    "ctaBody": "Começa grátis no Kobold ou escolhe Wyvern para liberar o servidor MCP, 3 campanhas premium e uploads de 50 MiB.",
+    "ctaBody": "Começa grátis no Kobold ou escolhe Wyvern para liberar o servidor MCP, 3 mundos premium e uploads de 50 MiB.",
     "seePricing": "Ver todos os planos e preços"
   },
   "vttCompanion": {

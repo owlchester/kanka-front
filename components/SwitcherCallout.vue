@@ -14,7 +14,7 @@
     <ul class="list-disc ml-5 text-sm sm:text-base text-dark flex flex-col gap-1.5">
       <li>{{ $t('switcherCallout.b1', 'Import Markdown files and CSV spreadsheets for free on the Kobold plan — no paywall.') }}</li>
       <li>{{ $t('switcherCallout.b2', 'Keep your worlds private by default with granular player permissions from day one.') }}</li>
-      <li>{{ $t('switcherCallout.b3', 'Full campaign export anytime, so you never trade one lock-in for another.') }}</li>
+      <li>{{ $t('switcherCallout.b3', 'Full world export anytime, so you never trade one lock-in for another.') }}</li>
     </ul>
     <div class="pt-2 flex flex-wrap items-center gap-4">
       <a

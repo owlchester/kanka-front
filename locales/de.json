@@ -141,7 +141,7 @@
       "hallOfFame": "Dein Name in der {hallOfFame}",
       "apiRequests": "Bis zu 90 API-Anfragen pro Minute",
       "moreElements": "Mehr Ergebnisse pro Seite",
-      "campaignImporter": "Kampagnen importieren",
+      "campaignImporter": "Welten importieren",
       "mcp": "Zugang zum MCP-Server",
       "customDomain": "Eigene Domainnamen",
       "csvMarkdownImporter": "CSV- und Markdown-Import",
@@ -227,7 +227,7 @@
     },
     "features": {
       "f1Title": "Kostenlos, ohne Zeitlimit",
-      "f1Lead": "Lege so viele Kampagnen und Einträge an, wie du brauchst. Die Grundfunktionen bleiben kostenlos, auch wenn deine Kampagne jahrelang läuft.",
+      "f1Lead": "Lege so viele Welten und Einträge an, wie du brauchst. Die Grundfunktionen bleiben kostenlos, auch wenn deine Welt jahrelang wächst.",
       "f2Title": "Teile mit deiner Runde, was sie wissen darf",
       "f2Lead": "Lass deine Mitspieler ihre Charakterbögen ergänzen oder auf der Karte nachschauen. Deine Vorbereitung kannst du mit anderen Spielleitern teilen und vor der Gruppe verbergen.",
       "f3Title": "Ordne deine Kampagne so, wie du spielst",
@@ -267,7 +267,7 @@
       "f3Title": "Öffentlicher Quellcode",
       "f3Lead": "Den Quellcode von Kanka kannst du auf GitHub einsehen.",
       "f4Title": "Kampagnen sind standardmässig privat",
-      "f4Lead": "Deine Welt gehört dir. Du entscheidest, wer Einblick in deine Kampagne bekommt."
+      "f4Lead": "Deine Welt gehört dir. Sie ist standardmässig privat und du entscheidest, wer Einblick bekommt."
     },
     "pricing": {
       "title": "Preise"
@@ -292,7 +292,7 @@
     },
     "register": {
       "title": "Fang mit einem Ort oder einer Figur an",
-      "cta": "Kostenlose Kampagne anlegen"
+      "cta": "Kostenlose Welt anlegen"
     },
     "faq": {
       "title": "Häufige Fragen"
@@ -335,7 +335,7 @@
       "maps": "Karten",
       "editor": "Texteditor",
       "premiumFeatures": "Premium-Funktionen",
-      "premium": "Premium-Kampagnen",
+      "premium": "Premium-Welten",
       "marketplace": "Plugin-Bibliothek",
       "theming": "Design",
       "familyTrees": "Stammbäume",
@@ -346,7 +346,7 @@
     "general": {
       "title": "Grundlagen",
       "freeTitle": "Kostenlos mit deiner Kampagne loslegen",
-      "freeBody": "Lege so viele Kampagnen und Einträge an, wie du brauchst. Du kannst auch kostenlos festlegen, wer welche Inhalte sieht und bearbeitet. Ein Abo bietet dir {bonuses}.",
+      "freeBody": "Lege so viele Welten und Einträge an, wie du brauchst. Du kannst auch kostenlos festlegen, wer welche Inhalte sieht und bearbeitet. Ein Abo bietet dir {bonuses}.",
       "freeBonuses": "zusätzliche Funktionen",
       "collaborativeTitle": "Deine Kampagne mit der Gruppe teilen",
       "collaborativeBody": "Lade deine Gruppe ein und lege über Rollen fest, wer deine Einträge sehen oder bearbeiten darf. In der Vorschau kannst du die Kampagne aus Sicht eines Mitglieds öffnen und prüfen, ob deine geheimen Notizen verborgen bleiben.",
@@ -356,7 +356,7 @@
       "updatesBody": "Wir aktualisieren Kanka regelmässig. Auf {discord} teilen wir unsere Pläne und fragen nach deiner Meinung, bevor wir sie umsetzen.",
       "updatesDiscord": "Discord",
       "dashboardsTitle": "Auf einen Blick sehen, was gerade wichtig ist",
-      "dashboardsBody": "Zeig auf dem Dashboard die offenen Quests, das letzte Logbuch oder eine Karte der Gegend, die ihr gerade erkundet. In Premium-Kampagnen kannst du je nach Rolle ein anderes Dashboard anzeigen.",
+      "dashboardsBody": "Zeig auf dem Dashboard die offenen Quests, das letzte Logbuch oder eine Karte der Gegend, die ihr gerade erkundet. In Premium-Welten kannst du je nach Rolle ein anderes Dashboard anzeigen.",
       "dashboardsCaption": "Das Dashboard einer Kampagne",
       "importerTitle": "Kostenloser CSV- & Markdown-Importer",
       "importerBody": "Wechselst du von Obsidian, Notion, LegendKeeper oder Tabellen? Importiere Markdown- und CSV-Dateien kostenlos in Kanka – und exportiere deine Welt jederzeit ohne Lock-in."
@@ -408,18 +408,18 @@
     "premium": {
       "title": "Premium-Funktionen",
       "premiumCampaignsTitle": "Premium-Welten",
-      "premiumCampaignsBody": "Je nach Abo kannst du Premium für eine oder mehrere Kampagnen aktivieren. Wenn eine Kampagne endet, kannst du Premium auf deine nächste Kampagne übertragen.",
+      "premiumCampaignsBody": "Je nach Abo kannst du Premium für eine oder mehrere Welten aktivieren. Wenn eine Kampagne endet, kannst du Premium jederzeit auf eine andere Welt übertragen.",
       "marketplaceTitle": "Plugin-Bibliothek",
-      "marketplaceBody": "Mit einer Premium-Kampagne kannst du aus der {pluginLibrary} Charakterbögen, Designs und Inhaltspakete übernehmen, die andere für ihr Spiel erstellt haben.",
+      "marketplaceBody": "Mit einer Premium-Welt kannst du aus der {pluginLibrary} Charakterbögen, Designs und Inhaltspakete übernehmen, die andere aus der Community erstellt haben.",
       "marketplacePluginLibrary": "Plugin-Bibliothek",
       "themingTitle": "Design",
-      "themingBody": "Lege fest, welches Design deine Mitglieder und Gäste sehen. Passe es mit dem Designeditor an oder gestalte deine Kampagne mit eigenem CSS.",
+      "themingBody": "Lege fest, welches Design deine Mitglieder und Gäste sehen. Passe es mit dem Designeditor an oder gestalte deine Welt mit eigenem CSS.",
       "familyTreesTitle": "Stammbäume",
       "familyTreesBody": "Zeichne die Geschichte einer Familie über mehrere Generationen nach. So kannst du auch später noch nachschlagen, wer von wem abstammt.",
       "webhooksTitle": "Webhooks",
       "webhooksBody": "Wenn sich ein Eintrag ändert, kannst du über Webhooks automatisch eine Nachricht an Discord oder andere Dienste senden.",
       "mcpTitle": "Offizieller MCP-Server",
-      "mcpBody": "Verbinde Claude, ChatGPT, Cursor oder jeden MCP-Assistenten direkt mit deinen Kanka-Kampagnen – mit vollem Lesen, Erstellen, Bearbeiten und Löschen (Wyvern & Elemental)."
+      "mcpBody": "Verbinde Claude, ChatGPT, Cursor oder jeden MCP-Assistenten direkt mit deinen Kanka-Welten – mit vollem Lesen, Erstellen, Bearbeiten und Löschen (Wyvern & Elemental)."
     },
     "cta": {
       "title": "Leg mit deinem ersten Eintrag los",
@@ -439,7 +439,7 @@
       "countries": "Länder",
       "entries": "Einträge",
       "missedPlotHooks": "übersehene Hinweise",
-      "campaigns": "Kampagnen",
+      "campaigns": "Welten",
       "marketplacePlugins": "Plugins in der Bibliothek",
       "dailyApiCalls": "API-Aufrufe pro Tag",
       "ruinedSessions": "verdorbene Spielrunden"
@@ -889,7 +889,7 @@
   },
   "kb": {
     "title": "Häufige Fragen zu Kanka",
-    "lead": "Hier findest du Antworten zu Kampagnen, Berechtigungen, Karten, Kalendern und Abos.",
+    "lead": "Hier findest du Antworten zu Welten, Berechtigungen, Karten, Kalendern und Abos.",
     "notFoundTitle": "Suchst du etwas anderes?",
     "joinDiscord": "Komm auf unseren Discord-Server",
     "checkDocs": "In der Dokumentation nachsehen",
@@ -922,11 +922,11 @@
   },
   "showcase": {
     "title": "Kampagnen zum Entdecken",
-    "lead": "Lerne die Menschen hinter den Kampagnen kennen. Sie erzählen, wie sie ihre Welt entworfen haben und was daraus am Spieltisch geworden ist.",
+    "lead": "Lerne die Menschen hinter den Welten kennen. Sie erzählen, wie sie ihre Welt entworfen haben und welche Geschichten darin entstehen.",
     "applyButton": "Deine Kampagne vorschlagen",
     "spotlightTitle": "Unsere Auswahl",
     "loading": "Kampagnen werden geladen …",
-    "noResults": "Hier sind noch keine Kampagnen zu sehen. Du kannst deine eigene vorschlagen.",
+    "noResults": "Hier sind noch keine Welten zu sehen. Du kannst deine eigene vorschlagen.",
     "previousPage": "Vorherige Seite",
     "nextPage": "Nächste Seite",
     "ctaTitle": "Inspiriert? Baue deine Welt kostenlos",
@@ -1016,7 +1016,7 @@
     "title": "API und Dokumentation für Entwickler",
     "lead": "Du möchtest ein anderes Werkzeug mit Kanka verbinden? In der API-Dokumentation findest du die ersten Schritte.",
     "apiTitle": "Die REST-API von Kanka",
-    "apiBody": "Über die REST-API kannst du Kampagnendaten lesen und ändern. Damit kannst du zum Beispiel einen Charakter nachschlagen oder eine Quest aus einem anderen Werkzeug heraus aktualisieren.",
+    "apiBody": "Über die REST-API kannst du Weltdaten lesen und ändern. Damit kannst du zum Beispiel einen Charakter nachschlagen oder eine Quest aus einem anderen Werkzeug heraus aktualisieren.",
     "apiLink": "API-Dokumentation lesen",
     "setupTitle": "Authentifizierung und Einrichtung",
     "setupBody": "Erstelle einen API-Schlüssel und sende das Bearer-Token im Authorization-Header deiner Anfragen mit. In der Dokumentation steht auch, wie viele Anfragen du senden kannst.",
@@ -1026,7 +1026,7 @@
     "llmsLink": "llms.txt lesen",
     "baseUrlTitle": "API-Basis-URL",
     "mcpTitle": "Offizieller MCP-Server",
-    "mcpBody": "Verbinde Claude, ChatGPT, Cursor oder eigene KI-Agenten über das Model Context Protocol direkt mit deinen Kanka-Kampagnen. In Wyvern und Elemental enthalten.",
+    "mcpBody": "Verbinde Claude, ChatGPT, Cursor oder eigene KI-Agenten über das Model Context Protocol direkt mit deinen Kanka-Welten. In Wyvern und Elemental enthalten.",
     "mcpLearnMore": "Kanka MCP-Server entdecken",
     "mcpAppLink": "Einrichtungsanleitung"
   },
@@ -1311,13 +1311,13 @@
   "learnCta": {
     "title": "Setze es direkt in Kanka um",
     "body": "Erstelle unbegrenzt Charaktere, Orte, Karten, Zeitlinien und private SL-Notizen — für immer kostenlos, ohne Kreditkarte.",
-    "button": "Kostenlose Kampagne starten"
+    "button": "Kostenlose Welt starten"
   },
   "switcherCallout": {
     "badge": "Kostenloser Importer inklusive",
     "b1": "Importiere Markdown-Dateien und CSV-Tabellen kostenlos im Kobold-Tarif – ohne Paywall.",
     "b2": "Halte deine Welten standardmässig privat mit feinen Spielerberechtigungen ab Tag eins.",
-    "b3": "Vollständiger Kampagnenexport jederzeit – nie wieder Lock-in.",
+    "b3": "Vollständiger Weltexport jederzeit – nie wieder Lock-in.",
     "cta": "Deine Welt kostenlos in Kanka importieren",
     "seePricing": "Kostenlose & bezahlte Tarife vergleichen"
   },
@@ -1331,7 +1331,7 @@
     "p1Title": "D&D 5e Charakter- & Werteblock-Vorlagen",
     "p1Body": "Sofort nutzbare Charakterbögen, Monster-Werteblöcke und Zaubertracker auf Basis von Kankas eigenen Attributen.",
     "p2Title": "Dark-Fantasy- & Gothic-Themes",
-    "p2Body": "Verwandle deine Kampagne mit einem Klick in ein atmosphärisches Dark-Mode-Weltenbuch – ohne CSS-Kenntnisse.",
+    "p2Body": "Verwandle deine Welt mit einem Klick in ein atmosphärisches Dark-Mode-Weltenbuch – ohne CSS-Kenntnisse.",
     "p3Title": "Pergament- & Chronik-Themes",
     "p3Body": "Verleihe Fantasy-Settings eine edle Chronik-Optik, die Spielende direkt in deine Welt zieht.",
     "p4Title": "Sci-Fi- & Cyberpunk-Themes",
@@ -1381,7 +1381,7 @@
     "trust2Title": "Kein KI-Training",
     "trust2Body": "Kanka hostet und trainiert niemals KI-Modelle auf deinen Welten oder deiner Lore.",
     "trust3Title": "Wyvern & Elemental",
-    "trust3Body": "Inklusive 3+ Premium-Kampagnen und werbefreier Nutzung.",
+    "trust3Body": "Inklusive 3+ Premium-Welten und werbefreier Nutzung.",
     "faqTitle": "Häufig gestellte Fragen",
     "faq": {
       "q1": "Was kann ein KI-Assistent mit Kankas MCP-Server tun?",
@@ -1389,12 +1389,12 @@
       "q2": "Wie richte ich Kanka MCP ein?",
       "a2": "Es gibt keine separaten MCP-Einstellungen in deinem Kanka-Konto. Füge https://app.kanka.io/mcp in Claude, ChatGPT, Cursor, Codex oder einem anderen MCP-Client als Remote-HTTP-MCP-Server hinzu und melde dich dann mit deinem Kanka-Konto an, um den Zugriff zu autorisieren.",
       "q3": "Welche Kanka-Tarife enthalten den MCP-Server?",
-      "a3": "Der MCP-Server ist in Wyvern und Elemental enthalten, zusammen mit mehreren Premium-Kampagnen, grösseren Uploads, dem Kampagnen-Importer und werbefreier Nutzung.",
-      "q4": "Nutzt Kanka meine Kampagnendaten zum KI-Training?",
+      "a3": "Der MCP-Server ist in Wyvern und Elemental enthalten, zusammen mit mehreren Premium-Welten, grösseren Uploads, dem Welt-Importer und werbefreier Nutzung.",
+      "q4": "Nutzt Kanka meine Weltdaten zum KI-Training?",
       "a4": "Nein. Kanka hostet und trainiert niemals KI-Modelle auf deinen Inhalten und fügt deinem Workspace keine KI-Funktionen hinzu. Daten, die an deinen Client zurückgegeben werden, verarbeitet der von dir gewählte Assistent und Modellanbieter, und du kannst den Zugriff jederzeit in deinen API-Einstellungen widerrufen."
     },
     "ctaTitle": "Bereit, deine Welt per MCP zu verbinden?",
-    "ctaBody": "Starte kostenlos mit Kobold oder wähle Wyvern für den MCP-Server, 3 Premium-Kampagnen und 50 MiB Uploads.",
+    "ctaBody": "Starte kostenlos mit Kobold oder wähle Wyvern für den MCP-Server, 3 Premium-Welten und 50 MiB Uploads.",
     "seePricing": "Alle Tarife & Preise ansehen"
   },
   "vttCompanion": {

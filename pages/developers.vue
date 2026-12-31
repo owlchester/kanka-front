@@ -52,7 +52,7 @@ useSeo({
 
       <article class="rounded border p-6 flex flex-col gap-4 md:col-span-2 bg-purple/5 border-purple/20">
         <h2 class="text-purple">{{ $t('developerResources.mcpTitle') }}</h2>
-        <p class="grow">{{ $t('developerResources.mcpBody', 'Connect Claude, ChatGPT, Cursor, or custom AI agents directly to your Kanka campaigns through the Model Context Protocol. Included with Wyvern and Elemental subscriptions.') }}</p>
+        <p class="grow">{{ $t('developerResources.mcpBody', 'Connect Claude, ChatGPT, Cursor, or custom AI agents directly to your Kanka worlds through the Model Context Protocol. Included with Wyvern and Elemental subscriptions.') }}</p>
         <div class="flex flex-wrap items-center justify-center gap-4">
           <NuxtLink :to="localePath('/mcp')" class="btn-round rounded-full">
             {{ $t('developerResources.mcpLearnMore', 'Explore Kanka MCP Server') }}

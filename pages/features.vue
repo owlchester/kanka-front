@@ -71,7 +71,7 @@
 
             <div id="importer" class="flex flex-col gap-5">
                 <h3>{{ $t('features.general.importerTitle', 'Free CSV & Markdown Importer') }}</h3>
-                <p>{{ $t('features.general.importerBody', 'Switching from Obsidian, Notion, LegendKeeper, or spreadsheets? Import your Markdown notes and CSV files directly into Kanka for free—and export your entire campaign anytime with zero lock-in.') }}</p>
+                <p>{{ $t('features.general.importerBody', 'Switching from Obsidian, Notion, LegendKeeper, or spreadsheets? Import your Markdown notes and CSV files directly into Kanka for free—and export your entire world anytime with zero lock-in.') }}</p>
             </div>
 
             <div id="dashboards" class="flex flex-col gap-5">
@@ -390,7 +390,7 @@
             </div>
             <div id="mcp" class="flex flex-col gap-5">
                 <h3>{{ $t('features.premium.mcpTitle', 'Official MCP Server') }}</h3>
-                <p>{{ $t('features.premium.mcpBody', 'Connect Claude, ChatGPT, Cursor, or any MCP-compatible assistant directly to your Kanka campaigns with full read, create, edit, and delete support (Wyvern & Elemental).') }}</p>
+                <p>{{ $t('features.premium.mcpBody', 'Connect Claude, ChatGPT, Cursor, or any MCP-compatible assistant directly to your Kanka worlds with full read, create, edit, and delete support (Wyvern & Elemental).') }}</p>
                 <p class="mt-5">
                     <NuxtLink :to="localePath('/mcp')" class="btn-round rounded-full">
                         {{ $t('features.learnMore') }}
