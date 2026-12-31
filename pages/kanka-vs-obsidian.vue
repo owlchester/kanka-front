@@ -205,7 +205,7 @@ const faqs = computed(() => [
 ])
 
 useSeo({
-  title: 'Kanka vs Obsidian for Worldbuilding & TTRPGs (2026 Comparison)',
+  title: 'Kanka vs Obsidian for Worldbuilding & TTRPGs (2027 Comparison)',
   description: "Kanka vs Obsidian compared for D&D and worldbuilding. Love Obsidian's linking but want zero plugin setup, built-in maps, calendars, and player permissions? Compare both.",
   path: '/kanka-vs-obsidian',
   schemas: [

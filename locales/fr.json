@@ -27,7 +27,7 @@
   "footer": {
     "tagline1": "Fait avec ❤️ à Genève, en Suisse.",
     "tagline2": "Merci à toutes les personnes qui soutiennent Kanka.",
-    "copyright": "Copyright © 2026 Owlchester SNC",
+    "copyright": "Copyright © 2027 Owlchester SNC",
     "platform": {
       "title": "Plateforme",
       "features": "Fonctionnalités",
@@ -1076,15 +1076,15 @@
       "description": "Découvre les mondes de la communauté et les personnes qui les font vivre."
     },
     "kanka-vs-worldanvil": {
-      "title": "Kanka vs World Anvil (2026): comparatif honnête et alternative gratuite",
+      "title": "Kanka vs World Anvil (2027): comparatif honnête et alternative gratuite",
       "description": "Compare Kanka et World Anvil sur l’offre gratuite, la prise en main, les cartes, les permissions et la propriété de tes données."
     },
     "kanka-vs-obsidian": {
-      "title": "Kanka vs Obsidian pour le worldbuilding et le JDR (2026)",
+      "title": "Kanka vs Obsidian pour le worldbuilding et le JDR (2027)",
       "description": "Tu aimes les liens d’Obsidian mais tu veux zéro configuration de plugins, des cartes, des calendriers et des permissions joueurs intégrés? Compare les deux."
     },
     "kanka-vs-legendkeeper": {
-      "title": "Kanka vs LegendKeeper (2026): comparatif d’outils de worldbuilding",
+      "title": "Kanka vs LegendKeeper (2027): comparatif d’outils de worldbuilding",
       "description": "Compare Kanka et LegendKeeper sur les tarifs, l’offre gratuite, les cartes, les calendriers, les chronologies et les outils de campagne."
     },
     "kb": {
@@ -1144,12 +1144,12 @@
       "description": "Par où commencer? Que préparer avant la première partie? Découvre des pistes pour avancer dans ton projet."
     },
     "kanka-vs-notion": {
-      "title": "Kanka vs Notion (2026): alternative dédiée au JDR et au worldbuilding",
+      "title": "Kanka vs Notion (2027): alternative dédiée au JDR et au worldbuilding",
       "description": "Compare Kanka et Notion pour tes campagnes D&D et ton worldbuilding. Évite des heures de templates et profite de cartes, calendriers et permissions gratuits."
     },
     "free-worldbuilding-websites": {
-      "title": "Meilleurs sites de worldbuilding gratuits (2026): comparatif",
-      "description": "Compare les meilleurs sites de worldbuilding gratuits en 2026: Kanka, World Anvil, Obsidian, Notion, Campfire et LegendKeeper."
+      "title": "Meilleurs sites de worldbuilding gratuits (2027): comparatif",
+      "description": "Compare les meilleurs sites de worldbuilding gratuits en 2027: Kanka, World Anvil, Obsidian, Notion, Campfire et LegendKeeper."
     },
     "mcp": {
       "title": "Serveur MCP Kanka: connecte Claude, ChatGPT et Cursor à ton univers",
@@ -1235,7 +1235,7 @@
     "switcherBody": "Tu as déjà des bases de PNJ ou des notes de session dans Notion? Exporte ton espace en Markdown et CSV puis importe-le gratuitement dans Kanka sur le plan Kobold — sans limite de blocs ni copier-coller."
   },
   "freeWorldbuilding": {
-    "title": "Meilleurs sites de worldbuilding gratuits (2026)",
+    "title": "Meilleurs sites de worldbuilding gratuits (2027)",
     "lead": "Un guide honnête des meilleurs sites et outils de worldbuilding gratuits pour les maîtres du jeu, écrivains et créateurs. Découvre ce que chaque offre gratuite inclut vraiment et où commencent les limites.",
     "tableTitle": "Comparatif rapide des sites de worldbuilding gratuits",
     "table": {

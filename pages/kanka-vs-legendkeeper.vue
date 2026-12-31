@@ -199,7 +199,7 @@ const faqs = computed(() => [
 ])
 
 useSeo({
-  title: 'Kanka vs LegendKeeper (2026): Worldbuilding Tool Comparison',
+  title: 'Kanka vs LegendKeeper (2027): Worldbuilding Tool Comparison',
   description: 'Compare Kanka and LegendKeeper on pricing, free tier, maps, calendars, timelines, and campaign tools. Honest breakdown for GMs and worldbuilders.',
   path: '/kanka-vs-legendkeeper',
   schemas: [

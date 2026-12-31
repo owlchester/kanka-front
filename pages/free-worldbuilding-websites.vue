@@ -1,6 +1,6 @@
 <template>
   <BaseHero
-      :title="$t('freeWorldbuilding.title', 'Best Free Worldbuilding Websites (2026)')"
+      :title="$t('freeWorldbuilding.title', 'Best Free Worldbuilding Websites (2027)')"
       :lead="$t('freeWorldbuilding.lead', 'An honest guide to the best free worldbuilding websites and tools for RPG game masters, writers, and hobbyists. See what each free plan actually includes and where the limits start.')"
       :trailing="$t('freeWorldbuilding.trailing', &quot;Are we biased? Sure, we built Kanka. Still, check the table below and try to tell us we don't have the best free tier.&quot;)" />
 
@@ -199,8 +199,8 @@ const faqs = computed(() => [
 ])
 
 useSeo({
-  title: 'Best Free Worldbuilding Websites (2026): Honest Comparison',
-  description: 'Compare the best free worldbuilding websites in 2026: Kanka, World Anvil, Obsidian, Notion, Campfire, and LegendKeeper. See which free plans allow private worlds.',
+  title: 'Best Free Worldbuilding Websites (2027): Honest Comparison',
+  description: 'Compare the best free worldbuilding websites in 2027: Kanka, World Anvil, Obsidian, Notion, Campfire, and LegendKeeper. See which free plans allow private worlds.',
   path: '/free-worldbuilding-websites',
   schemas: [
     {

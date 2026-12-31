@@ -197,7 +197,7 @@ const faqs = computed(() => [
 ])
 
 useSeo({
-  title: 'Kanka vs Notion (2026): Purpose-Built RPG & Worldbuilding Alternative',
+  title: 'Kanka vs Notion (2027): Purpose-Built RPG & Worldbuilding Alternative',
   description: 'Compare Kanka vs Notion for D&D campaigns and worldbuilding. Skip hours of template setup—get built-in maps, calendars, timelines, and player permissions free.',
   path: '/kanka-vs-notion',
   schemas: [

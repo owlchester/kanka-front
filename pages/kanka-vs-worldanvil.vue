@@ -228,7 +228,7 @@ const comparisonFaqs = computed(() => [
 ])
 
 useSeo({
-  title: 'Kanka vs World Anvil (2026): Free World Anvil Alternative & Comparison',
+  title: 'Kanka vs World Anvil (2027): Free World Anvil Alternative & Comparison',
   description: 'Looking for a free World Anvil alternative? Compare Kanka vs World Anvil on free private worlds, pricing, maps, timelines, ease of use, and full data export.',
   path: '/kanka-vs-worldanvil',
   schemas: [
