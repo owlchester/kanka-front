@@ -1,16 +1,19 @@
 items:
   - id: free
-    q: "Is the free plan really free, or just a trial?"
-    a: "Free forever. Unlimited campaigns and entries, all core features, no credit card. Plenty of GMs never upgrade. Paid tiers add premium campaigns, bigger uploads, and a few extras"
-  - id: ownership
-    q: "Do I own my world? Can I get my data out?"
-    a: "Yes. Your worlds are yours: export your whole campaign whenever you want"
+    q: "How far can I get with the free plan?"
+    a: "You can build as many worlds as you like, with unlimited entries and up to 10 members per world. There’s no time limit and you don’t need a credit card. Paid plans add larger uploads, remove ads and let you upgrade individual worlds to Premium."
   - id: system
-    q: "Do I have to play D&D?"
-    a: "Not at all. Kanka is an RPG campaign management tool that works with any TTRPG system, whether your own homebrew, or no system at all! Plenty of people use it purely for worldbuilding and writing"
-  - id: secrets
-    q: "Can I keep secrets from my players?"
-    a: "Yes. Invite your players and control exactly what each person sees and edits. Your spoilers stay hidden until you're ready to reveal them"
+    q: "Can I use Kanka without running a game?"
+    a: "Yes. You can keep a private wiki for a novel, trace a family tree or build a world just for fun. If you do play, Kanka works with D&D, other tabletop RPGs and your own rules."
   - id: started
-    q: "How long does it take to get started?"
-    a: "Minutes. Create an account, add a few characters and places, @mention to link them… you're building"
+    q: "What if I only have one idea?"
+    a: "Give a place or character a name and jot down one detail. Once you’ve added a second entry, type @ and its name in the first entry to link the two."
+  - id: import
+    q: "Can I bring my existing notes?"
+    a: "Yes. Import a ZIP of Markdown files or a CSV spreadsheet on the free plan. Try a handful of notes first to see how they fit into your world."
+  - id: secrets
+    q: "Can I share a character and keep their secrets hidden?"
+    a: "Yes. Give your players access to the character, then add a private article on the same page for the parts only you should see. You can change who sees it when the secret comes out."
+  - id: ownership
+    q: "Can I download my world if I leave Kanka?"
+    a: "Yes. You own your writing. Before closing your account, export your world from its settings. You can download a JSON export for free once a day per world. Premium worlds also support Markdown exports."

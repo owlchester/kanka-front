@@ -1,16 +1,19 @@
 items:
   - id: free
-    q: "Ist die kostenlose Version zeitlich begrenzt?"
-    a: "Du kannst die kostenlose Version so lange nutzen, wie du möchtest. Alle Grundfunktionen sind dabei. Lege beliebig viele Kampagnen und Einträge an, ganz ohne Kreditkarte. Mit einem Abo kannst du unter anderem Kampagnen auf Premium umstellen und grössere Dateien hochladen."
-  - id: ownership
-    q: "Kann ich meine Kampagne exportieren?"
-    a: "Ja. Deine Welt gehört dir, und du kannst deine gesamte Kampagne jederzeit exportieren."
+    q: "Wie weit komme ich mit dem kostenlosen Tarif?"
+    a: "Du kannst beliebig viele Welten und Einträge anlegen. Pro Welt sind bis zu 10 Mitglieder dabei. Es gibt kein Zeitlimit und du brauchst keine Kreditkarte. Mit einem Abo kannst du grössere Dateien hochladen, Kanka werbefrei nutzen und einzelne Welten auf Premium umstellen."
   - id: system
-    q: "Muss ich D&D spielen, um Kanka zu nutzen?"
-    a: "Kanka funktioniert mit jedem Rollenspiel, auch mit deinen eigenen Regeln. Du kannst Kanka auch zum Schreiben nutzen oder damit eine Welt ausarbeiten, ganz ohne Spielregeln."
-  - id: secrets
-    q: "Kann ich Notizen vor meiner Runde verbergen?"
-    a: "Ja. Wenn du deine Mitspieler einlädst, legst du fest, wer was sehen und bearbeiten darf. So kannst du etwa den Eintrag einer Figur teilen und ihre wahren Absichten für dich behalten."
+    q: "Kann ich Kanka auch ohne Rollenspielrunde nutzen?"
+    a: "Ja. Gestalte ein privates Wiki für deinen Roman, zeichne einen Stammbaum nach oder erfinde einfach zum Spass eine Welt. Wenn du spielst, funktioniert Kanka mit D&D, anderen Rollenspielen und deinen eigenen Regeln."
   - id: started
-    q: "Wie lange dauert der Einstieg?"
-    a: "Ein paar Minuten reichen. Erstelle ein Konto und lege erste Einträge für Figuren und Orte an. Um einen Eintrag in deinen Notizen zu verlinken, tippe @ und den Namen des Eintrags."
+    q: "Was, wenn ich erst eine einzige Idee habe?"
+    a: "Fang mit einem Ort oder einer Figur an. Schreib das eine Detail auf, das du schon im Kopf hast. Sobald du einen zweiten Eintrag hast, tippe im ersten @ und den Namen des zweiten ein, um die beiden zu verknüpfen."
+  - id: import
+    q: "Kann ich meine bisherigen Notizen mitnehmen?"
+    a: "Ja. Auch im kostenlosen Tarif kannst du Markdown-Dateien als ZIP-Archiv oder eine Tabelle im CSV-Format importieren. Probier es mit ein paar Notizen aus, um zu sehen, wie sie in deiner Welt aussehen."
+  - id: secrets
+    q: "Kann ich meiner Runde eine Figur zeigen und ihre Geheimnisse verbergen?"
+    a: "Ja. Gib den Eintrag der Figur für deine Runde frei und halte ihre Geheimnisse auf derselben Seite in einem privaten Artikel fest. Wenn es so weit ist, kannst du den Artikel für andere sichtbar machen."
+  - id: ownership
+    q: "Kann ich meine Welt herunterladen, wenn ich Kanka verlasse?"
+    a: "Ja. Deine Texte gehören dir. Exportiere deine Welt in den Einstellungen, bevor du dein Konto schliesst. Pro Welt ist ein kostenloser JSON-Export am Tag möglich. Bei Premium-Welten kannst du auch Markdown wählen."

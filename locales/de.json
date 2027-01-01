@@ -226,14 +226,21 @@
       "body": "Deine Gruppe kehrt nach Monaten in dieselbe Stadt zurück? Im Eintrag zur Stadt findest du, wer dort das Sagen hat und was beim letzten Besuch passiert ist. Tippe in deinen Spielnotizen {'@'} und den Namen einer Figur, um ihren Eintrag direkt zu verlinken."
     },
     "features": {
-      "f1Title": "Kostenlos, ohne Zeitlimit",
-      "f1Lead": "Lege so viele Welten und Einträge an, wie du brauchst. Die Grundfunktionen bleiben kostenlos, auch wenn deine Welt jahrelang wächst.",
-      "f2Title": "Teile mit deiner Runde, was sie wissen darf",
-      "f2Lead": "Lass deine Mitspieler ihre Charakterbögen ergänzen oder auf der Karte nachschauen. Deine Vorbereitung kannst du mit anderen Spielleitern teilen und vor der Gruppe verbergen.",
-      "f3Title": "Ordne deine Kampagne so, wie du spielst",
-      "f3Lead": "Blende Kategorien aus, die du nicht brauchst. Mit einer Premium-Kampagne kannst du sie auch umbenennen, das Aussehen anpassen oder Charakterbögen für dein Regelwerk installieren.",
-      "f4Title": "Verknüpfe, was in deiner Welt zusammengehört",
-      "f4Lead": "Spring vom Eintrag einer Figur zu ihrer Familie, von dort zu ihrem Wohnort und schliesslich zur Karte. So findest du Zusammenhänge wieder, ohne deine Notizen zu durchsuchen.",
+      "title": "Erschaffe deine Welt kostenlos",
+      "noLimit": "Ohne Zeitlimit",
+      "noCard": "Ohne Kreditkarte",
+      "worldbuilding": {
+        "title": "Entwirf eine Welt",
+        "body": "Bei Ebbe taucht unter den Stegen von Glashafen eine zweite Stadt auf. Markiere sie auf der Karte und verknüpfe sie mit der Gilde, die den Zugang bewacht."
+      },
+      "story": {
+        "title": "Schreib eine Geschichte",
+        "body": "Ein Brief in Veras eigener Handschrift kündigt einen Mord an. Halte fest, wen sie verdächtigt, wer ein Alibi hat und welche Lügen sie alle verbinden."
+      },
+      "campaign": {
+        "title": "Leite eine Kampagne",
+        "body": "Nell will mit Hilfe der Gruppe eine Glocke durchs Stadttor schmuggeln. Teile den Auftrag mit deiner Runde und behalte Nells Beweggründe für dich."
+      },
       "learnMore": "Funktionen ansehen"
     },
     "socialProof": {
@@ -257,6 +264,24 @@
         "quote": "«Ich habe Kanka gefunden, als ich nach Alternativen gesucht habe, die dich nicht für jede Kleinigkeit extra zur Kasse bitten. Bisher liebe ich es – es beflügelt meine Kreativität beim Weltenbau.»",
         "role": "Weltenbauer & Abonnent"
       }
+    },
+    "ownership": {
+      "title": "Deine Welt gehört dir",
+      "body": "Du behältst die Rechte an deinen Texten. Du entscheidest, wer sie lesen darf, und kannst eine Kopie auf deinem Computer speichern.",
+      "source": "Kankas Quellcode auf GitHub ansehen",
+      "privacy": {
+        "title": "Von Anfang an privat",
+        "body": "Auch im kostenlosen Tarif ist jede neue Welt privat. Schreib zu zweit, zeig Freunden einzelne Seiten oder mach deine Welt öffentlich."
+      },
+      "export": {
+        "title": "Du kannst jederzeit wechseln",
+        "body": "Du hast Jahre in deine Welt gesteckt. Du solltest nie dafür bezahlen müssen, sie mitzunehmen. Exportiere deine Welt kostenlos, wann immer du sie brauchst."
+      },
+      "backups": {
+        "title": "Zwei Sicherungen pro Tag",
+        "body": "Wir speichern deine Daten in der EU und testen regelmässig, ob wir unsere Datenbank aus einer Sicherung wiederherstellen können."
+      },
+      "security": "So schützen wir deine Daten"
     },
     "trust": {
       "title": "Deine Kampagne bleibt in deiner Hand",
@@ -295,7 +320,9 @@
       "cta": "Kostenlose Welt anlegen"
     },
     "faq": {
-      "title": "Häufige Fragen"
+      "title": "Häufige Fragen",
+      "heading": "Häufige Fragen",
+      "more": "Zur Wissensdatenbank"
     },
     "explore": {
       "title": "Gemacht für alle Worldbuilder und Spielleiter",

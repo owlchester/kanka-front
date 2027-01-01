@@ -228,16 +228,8 @@
 </template>
 <script setup lang="ts">
 const { locale, locales } = useI18n()
-const route = useRoute()
 const localePath = useLocalePath()
-const switchLocalePath = useSwitchLocalePath()
-const UNTRANSLATED_PATHS = new Set(['/privacy-policy', '/terms-and-conditions'])
-const localeSwitchTarget = (code: string) => {
-  if (UNTRANSLATED_PATHS.has(route.path)) {
-    return localePath('/', code as any)
-  }
-  return switchLocalePath(code as any) || localePath('/', code as any)
-}
+const localeSwitchTarget = useLocaleSwitchTarget()
 const localeObjects = computed(() =>
   (locales.value as Array<{ code: string; name?: string }>).map(l => ({
     code: l.code,

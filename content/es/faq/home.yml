@@ -1,16 +1,19 @@
 items:
   - id: free
-    q: "¿El plan gratuito es realmente gratis o solo una prueba?"
-    a: "Gratis para siempre. Campañas y entradas ilimitadas, todas las funciones principales, sin tarjeta de crédito. Muchos DMs nunca actualizan. Los niveles de pago añaden campañas premium, subidas más grandes y algunos extras"
-  - id: ownership
-    q: "¿Mi mundo es mío? ¿Puedo recuperar mis datos?"
-    a: "Sí. Tus mundos son tuyos: exporta tu campaña completa cuando quieras"
+    q: "¿Hasta dónde puedo llegar con el plan gratuito?"
+    a: "Puedes crear todos los mundos y entradas que quieras, con hasta 10 miembros por mundo. No hay límite de tiempo ni necesitas tarjeta de crédito. Con una suscripción puedes subir archivos más grandes, quitar los anuncios y pasar los mundos que elijas a Premium."
   - id: system
-    q: "¿Tengo que jugar D&D?"
-    a: "Para nada. Kanka funciona con cualquier sistema de TTRPG, ya sea tu propio homebrew o sin sistema alguno. Mucha gente lo usa puramente para construcción de mundos y escritura"
-  - id: secrets
-    q: "¿Puedo guardar secretos de mis jugadores?"
-    a: "Sí. Invita a tus jugadores y controla exactamente qué ve y edita cada persona. Tus spoilers permanecen ocultos hasta que estés listo para revelarlos"
+    q: "¿Puedo usar Kanka aunque no juegue rol?"
+    a: "Sí. Puedes crear una wiki privada para tu novela, armar un árbol genealógico o inventar un mundo por diversión. Si juegas, Kanka funciona con D&D, otros juegos de rol y tus propias reglas."
   - id: started
-    q: "¿Cuánto tiempo tarda empezar?"
-    a: "Minutos. Crea una cuenta, agrega algunos personajes y lugares, usa @menciones para enlazarlos… y ya estás construyendo"
+    q: "¿Y si solo tengo una idea?"
+    a: "Empieza con un lugar o un personaje y anota el único detalle que tengas en mente. Cuando crees otra entrada, escribe @ seguido de su nombre en la primera para conectarlas. El resto puede esperar."
+  - id: import
+    q: "¿Puedo importar las notas que ya tengo?"
+    a: "Sí. Con el plan gratuito puedes importar un ZIP con archivos Markdown o una hoja de cálculo en formato CSV. Prueba con unas cuantas notas para ver cómo quedan en tu mundo."
+  - id: secrets
+    q: "¿Puedo compartir un personaje sin revelar sus secretos?"
+    a: "Sí. Comparte la ficha con tus jugadores y agrega un artículo privado en la misma página para anotar sus secretos. Cuando llegue el momento, puedes cambiar quién tiene acceso al artículo."
+  - id: ownership
+    q: "¿Puedo descargar mi mundo si dejo Kanka?"
+    a: "Sí. Tus textos te pertenecen. Antes de cerrar tu cuenta, ve a la configuración de tu mundo para exportarlo. Puedes hacer una exportación gratuita en formato JSON al día por mundo. Los mundos Premium también permiten exportar en Markdown."

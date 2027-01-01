@@ -226,14 +226,21 @@
       "body": "Notes scattered across docs, wikis, and napkins don't survive contact with a live session. In Kanka, everything lives in one place and everything connects. {'@'}mention a character in a session log and it links automatically, so one click takes you from a city to its ruler to the war they started. When a player asks the question you didn't prep for, the answer is one search away, on any device."
     },
     "features": {
-      "f1Title": "The free tier isn't a trial",
-      "f1Lead": "All core features, unlimited worlds, unlimited entries. Most creators never need to pay, and we'd rather you stay because you love it, not because a paywall trapped your world.",
-      "f2Title": "Run it with your whole table",
-      "f2Lead": "Invite your players and co-GMs, then control exactly what each person sees and edits. Your secrets stay secret until you're ready to reveal them.",
-      "f3Title": "Make it yours",
-      "f3Lead": "Rename categories, restructure to fit your system, or go deep with custom CSS and community plugins. Kanka bends to how you run your game: 5e, a homebrew system, or no system at all.",
-      "f4Title": "A place for every part of your world",
-      "f4Lead": "Characters, locations, organizations, families, timelines, calendars, maps, 20+ categories, each built for a piece of your world, all linked together.",
+      "title": "Build your world for free",
+      "noLimit": "No time limit",
+      "noCard": "No credit card",
+      "worldbuilding": {
+        "title": "Build a world",
+        "body": "At low tide, a second city appears beneath the docks of Glasshaven. Pin it on your map and link it to the guild that guards the entrance."
+      },
+      "story": {
+        "title": "Write a story",
+        "body": "A letter in Vera’s own handwriting predicts a murder. Track her suspects, their alibis and the lies that tie them together."
+      },
+      "campaign": {
+        "title": "Run a campaign",
+        "body": "Nell needs the party to smuggle a bell through the city gates. Share the quest with your players and keep Nell’s real motive hidden."
+      },
       "learnMore": "Learn more about Kanka's features"
     },
     "socialProof": {
@@ -257,6 +264,24 @@
         "quote": "\"Found Kanka after looking for a website that doesn't nickel-and-dime you for every little thing. Loving it so far! It's really helping me release my creativity in worldbuilding.\"",
         "role": "Worldbuilder & subscriber"
       }
+    },
+    "ownership": {
+      "title": "Your world stays yours",
+      "body": "You own what you write in Kanka. You decide who gets to read it, and you can keep a copy of it on your own computer.",
+      "source": "See Kanka’s code on GitHub",
+      "privacy": {
+        "title": "Private from the start",
+        "body": "Every world starts out private, even on the free plan. Invite a co-author, share a few pages with friends or open your world to the public."
+      },
+      "export": {
+        "title": "No lock-in",
+        "body": "You’ve spent years building your world. You should never have to pay to get it back. Export your work for free, whenever you need it."
+      },
+      "backups": {
+        "title": "Backed up twice a day",
+        "body": "We host your data in the EU and regularly test that we can restore our database from a backup."
+      },
+      "security": "How we protect your data"
     },
     "trust": {
       "title": "Your world is safe, and it's yours",
@@ -295,7 +320,9 @@
       "cta": "Start your free world"
     },
     "faq": {
-      "title": "FAQ"
+      "title": "FAQ",
+      "heading": "Frequently asked questions",
+      "more": "Browse the knowledge base"
     },
     "explore": {
       "title": "Built for every worldbuilder and game master",

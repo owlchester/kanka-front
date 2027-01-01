@@ -226,14 +226,21 @@
       "body": "Anotações espalhadas por docs, wikis e guardanapos não sobrevivem a uma sessão ao vivo. No Kanka, tudo fica em um só lugar e tudo se conecta. {'@'}menciona um personagem no registro da sessão e ele cria um link automaticamente, então um clique te leva de uma cidade ao seu governante até a guerra que ele começou. Quando um jogador faz a pergunta para a qual tu não te preparaste, a resposta está a uma busca de distância, em qualquer dispositivo."
     },
     "features": {
-      "f1Title": "O plano gratuito não é uma avaliação",
-      "f1Lead": "Todas as funcionalidades principais, mundos ilimitados, entradas ilimitadas. A maioria dos criadores nunca precisa pagar, e preferimos que tu fiques porque amas o Kanka, não porque um paywall prendeu o teu mundo.",
-      "f2Title": "Joga com toda a tua mesa",
-      "f2Lead": "Convida os teus jogadores e co-mestres, depois controla exatamente o que cada pessoa vê e edita. Os teus segredos ficam secretos até que estejas pronto para revelá-los.",
-      "f3Title": "Faça do teu jeito",
-      "f3Lead": "Renomeie categorias, reestruture para se adequar ao teu sistema, ou aprofunde com CSS personalizado e plugins da comunidade. O Kanka se adapta à forma como tu conduzes o teu jogo: 5e, um sistema homebrew, ou nenhum sistema.",
-      "f4Title": "Um lugar para cada parte do teu mundo",
-      "f4Lead": "Personagens, locais, organizações, famílias, linhas do tempo, calendários, mapas, mais de 20 categorias, cada uma construída para um pedaço do teu mundo, todas interligadas.",
+      "title": "Cria teu mundo de graça",
+      "noLimit": "Sem limite de tempo",
+      "noCard": "Sem cartão de crédito",
+      "worldbuilding": {
+        "title": "Imagina um mundo",
+        "body": "Na maré baixa, outra cidade surge sob as docas de Porto de Vidro. Marca a cidade no mapa e liga a entrada dela à guilda que a protege."
+      },
+      "story": {
+        "title": "Escreve uma história",
+        "body": "Vera recebe uma carta que prevê um assassinato e reconhece a própria letra. Anota quem são os suspeitos, seus álibis e as mentiras que os unem."
+      },
+      "campaign": {
+        "title": "Mestra uma campanha",
+        "body": "Nell precisa que o grupo passe com um sino pelos portões da cidade sem chamar atenção. Compartilha a missão com teus jogadores e guarda o motivo de Nell em segredo."
+      },
       "learnMore": "Saiba mais sobre as funcionalidades do Kanka"
     },
     "socialProof": {
@@ -257,6 +264,24 @@
         "quote": "\"Encontrei o Kanka procurando alternativas que não cobram por cada pequena coisa. Estou adorando até agora — realmente me ajudando a liberar a minha criatividade no worldbuilding.\"",
         "role": "Criador de mundos e assinante"
       }
+    },
+    "ownership": {
+      "title": "Teu mundo te pertence",
+      "body": "Tu manténs os direitos sobre o que escreves no Kanka. Tu decides quem pode ler teus textos e podes guardar uma cópia no teu computador.",
+      "source": "Ver o código do Kanka no GitHub",
+      "privacy": {
+        "title": "Privado desde o início",
+        "body": "Todo mundo que tu crias começa privado, até no plano gratuito. Convida alguém para escrever contigo, compartilha algumas páginas com amigos ou torna teu mundo público."
+      },
+      "export": {
+        "title": "Sem amarras",
+        "body": "Tu passaste anos criando teu mundo. Nunca deverias ter que pagar para recuperá-lo. Exporta teu trabalho de graça sempre que precisares."
+      },
+      "backups": {
+        "title": "Dois backups por dia",
+        "body": "Hospedamos teus dados na União Europeia e testamos regularmente a restauração do banco de dados a partir dos backups."
+      },
+      "security": "Como protegemos teus dados"
     },
     "trust": {
       "title": "O teu mundo está seguro, e é teu",
@@ -295,7 +320,9 @@
       "cta": "Cria o teu mundo grátis"
     },
     "faq": {
-      "title": "FAQ"
+      "title": "FAQ",
+      "heading": "Perguntas frequentes",
+      "more": "Consulta a base de conhecimento"
     },
     "explore": {
       "title": "Feito para cada worldbuilder e mestre de RPG",

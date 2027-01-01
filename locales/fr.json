@@ -226,14 +226,21 @@
       "body": "Tes joueurs retournent dans une ville où ils n’ont pas mis les pieds depuis trois mois? Ouvre la fiche de la ville pour retrouver qui la dirige et ce qui s’y est passé. Pour relier un personnage à ton compte rendu de partie, tape {'@'} suivi de son nom. Tu pourras ouvrir sa fiche directement depuis tes notes."
     },
     "features": {
-      "f1Title": "Gratuit, sans limite de durée",
-      "f1Lead": "Crée autant de mondes et d’entrées que tu veux. Les fonctions de base restent gratuites, même si ton univers grandit pendant des années.",
-      "f2Title": "Partage ce que tu veux avec ton groupe",
-      "f2Lead": "Invite tes joueurs à consulter la carte ou à compléter leurs fiches. Tu peux partager tes notes de préparation avec un autre MJ et les garder hors de vue des joueurs.",
-      "f3Title": "Organise ta campagne à ta façon",
-      "f3Lead": "Garde les catégories qui te servent. Avec une campagne premium, tu peux aussi les renommer, modifier l’apparence de ta campagne et installer des fiches adaptées à tes règles.",
-      "f4Title": "Relie les éléments de ton monde",
-      "f4Lead": "Passe d’un personnage à sa famille, de sa famille à son fief, puis retrouve ce fief sur ta carte. Chaque élément a sa fiche et tu peux la relier aux autres.",
+      "title": "Crée ton univers gratuitement",
+      "noLimit": "Sans limite de temps",
+      "noCard": "Sans carte de crédit",
+      "worldbuilding": {
+        "title": "Imagine un monde",
+        "body": "À marée basse, une seconde ville apparaît sous les quais de Port-de-Verre. Place-la sur ta carte et relie-la à la guilde qui en garde l’entrée."
+      },
+      "story": {
+        "title": "Écris une histoire",
+        "body": "Vera reçoit une lettre qui annonce un meurtre. Elle reconnaît sa propre écriture. Note les suspects, leurs alibis et les mensonges qui les lient."
+      },
+      "campaign": {
+        "title": "Mène une campagne",
+        "body": "Nell a besoin du groupe pour faire entrer une cloche en ville en douce. Partage la quête avec tes joueurs et garde pour toi les vraies raisons de Nell."
+      },
       "learnMore": "Voir les fonctionnalités"
     },
     "socialProof": {
@@ -257,6 +264,24 @@
         "quote": "«J’ai trouvé Kanka en cherchant des alternatives qui ne te facturent pas le moindre petit truc. J’adore jusqu’ici, ça libère vraiment ma créativité pour créer des mondes.»",
         "role": "Créateur de monde et abonné"
       }
+    },
+    "ownership": {
+      "title": "Ton univers t’appartient",
+      "body": "Tu gardes les droits sur tes textes. Tu choisis qui peut les lire et tu peux en conserver une copie sur ton ordinateur.",
+      "source": "Voir le code de Kanka sur GitHub",
+      "privacy": {
+        "title": "Un monde privé dès le départ",
+        "body": "Même avec le plan gratuit, ton monde est privé par défaut. Écris à deux, partage quelques pages avec tes proches ou ouvre ton univers au public."
+      },
+      "export": {
+        "title": "Libre de changer d’outil",
+        "body": "Tu as passé des années à créer ton univers. Tu ne devrais jamais avoir à payer pour le récupérer. Exporte tes créations gratuitement quand tu en as besoin."
+      },
+      "backups": {
+        "title": "Deux sauvegardes par jour",
+        "body": "On héberge tes données dans l’Union européenne et on vérifie régulièrement qu’on peut restaurer la base de données à partir d’une sauvegarde."
+      },
+      "security": "Comment on protège tes données"
     },
     "trust": {
       "title": "Tu gardes la main sur ton contenu",
@@ -295,7 +320,9 @@
       "cta": "Créer un monde gratuitement"
     },
     "faq": {
-      "title": "Questions fréquentes"
+      "title": "Questions fréquentes",
+      "heading": "Questions fréquentes",
+      "more": "Consulter la base de connaissances"
     },
     "explore": {
       "title": "Conçu pour chaque créateur de monde et maître du jeu",
