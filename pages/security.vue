@@ -1,47 +1,36 @@
 <template>
-  <BaseHero
-      :title="$t('security.title')"
-      :lead="$t('security.lead')" />
+  <BaseHero :title="$t('security.title')" :lead="$t('security.lead')" />
 
+  <article class="prose reading mx-auto max-w-3xl px-5 py-10 md:py-14">
+    <h2>{{ $t('security.hostingTitle') }}</h2>
+    <p>{{ $t('security.hostingBody') }}</p>
 
-  <Section align="left">
-
-    <h2 class="text-purple">{{ $t('security.dataCenterTitle') }}</h2>
-
-    <p>{{ $t('security.dataCenterBody') }}</p>
-
-    <h2 class="text-purple">{{ $t('security.euTitle') }}</h2>
-
-    <p>{{ $t('security.euBody') }}</p>
-
-    <h2 class="text-purple">{{ $t('security.commsTitle') }}</h2>
-
-    <p>{{ $t('security.commsBody') }}</p>
-
-    <h2 class="text-purple">{{ $t('security.creditTitle') }}</h2>
-
-    <p>{{ $t('security.creditBody') }}</p>
-
-    <h2 class="text-purple">{{ $t('security.backupsTitle') }}</h2>
-
+    <h2>{{ $t('security.backupsTitle') }}</h2>
     <p>{{ $t('security.backupsBody') }}</p>
 
-    <h2 class="text-purple">{{ $t('security.logsTitle') }}</h2>
+    <h2>{{ $t('security.commsTitle') }}</h2>
+    <p>{{ $t('security.commsBody') }}</p>
 
+    <h2>{{ $t('security.creditTitle') }}</h2>
+    <p>{{ $t('security.creditBody') }}</p>
+
+    <h2>{{ $t('security.logsTitle') }}</h2>
     <p>{{ $t('security.logsBody') }}</p>
+    <p>
+      <NuxtLink to="/privacy-policy#what-data-do-we-collect">{{ $t('security.retention') }}</NuxtLink>
+    </p>
 
-    <h2 class="text-purple">{{ $t('security.breachTitle') }}</h2>
-
+    <h2>{{ $t('security.breachTitle') }}</h2>
     <p>{{ $t('security.breachBody') }}</p>
-  </Section>
+  </article>
 
   <RegistrationBanner id="register" source="security_bottom" />
 </template>
 
 <script setup lang="ts">
 useSeo({
-  title: 'Security - Kanka',
-  description: 'Our small team is commited to providing top notch data protection standards to ensure that your data is safe with us.',
+  title: 'Security and backups - Kanka',
+  description: 'Learn where Kanka stores your world, how we protect your connection and how often we back up your data.',
   path: '/security',
   schemas: [
     {

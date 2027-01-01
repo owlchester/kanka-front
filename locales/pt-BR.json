@@ -965,22 +965,21 @@
     "gramelBody": "Gramel Books é uma pequena editora polonesa de RPG, responsável pelas edições polonesas de Savage Worlds, Dungeon World, Monsterhearts, Beyond the Wall and Other Adventures e Eclipse Phase. Eles também publicaram alguns suplementos em inglês para Savage Worlds, mais notavelmente Beasts and Barbarians e Tropicana, além de um sistema de jogo simplificado chamado Adventurers. Publicar e jogar RPGs de mesa é a paixão e o passatempo favorito deles há mais de 20 anos, e eles têm orgulho e alegria de fazer parte do projeto Kanka!"
   },
   "security": {
-    "title": "Segurança",
-    "lead": "A nossa pequena equipe está comprometida em fornecer os mais altos padrões de proteção de dados para garantir que os teus dados estejam seguros conosco.",
-    "dataCenterTitle": "Segurança do data center",
-    "dataCenterBody": "O Kanka é hospedado em vários servidores para garantir redundância, e temos procedimentos de recuperação de desastres implementados caso algo ruim aconteça. Nossos servidores são hospedados pela Hetzner.",
-    "euTitle": "Infraestrutura hospedada na UE",
-    "euBody": "Nossos servidores e todos os teus dados são hospedados em servidores dentro da União Europeia. Isso nos permite atender a requisitos regulatórios e de conformidade específicos que garantem que os teus dados estejam seguros conosco. Nossos provedores de data center Hetzner e Amazon Cloud Europe têm um histórico de qualidade e experiência no tratamento de dados digitais.",
-    "commsTitle": "Comunicação segura",
-    "commsBody": "Todos os dados dos usuários são transportados de forma segura e privada, pois são criptografados em trânsito via SSL. A criptografia de dados em trânsito os protege de espionagem não autorizada, modificações e ataques de intermediários.",
-    "creditTitle": "Cartões de crédito",
-    "creditBody": "Não armazenamos as informações do teu cartão de crédito. Usamos o Stripe para processar cartões de crédito, com toda a comunicação entre ti, nossos servidores e o Stripe sendo criptografada. As únicas informações de cartão de crédito fornecidas pelo Stripe que armazenamos são a data de validade e a bandeira do teu cartão, para que possamos notificar-te quando o teu cartão expirar.",
-    "backupsTitle": "Backups de dados",
-    "backupsBody": "O nosso banco de dados é armazenado em backup duas vezes por dia para garantir que os teus dados permaneçam seguros e altamente disponíveis. Os nossos backups de banco de dados são testados regularmente para garantir que possamos restaurar dados rapidamente se necessário.",
-    "logsTitle": "Coleta de logs",
-    "logsBody": "Coletamos automaticamente logs detalhados para garantir que possamos resolver bugs e problemas com usuários de forma rápida e eficaz. Esses logs detalhados são frequentemente excluídos e também são automaticamente excluídos quando tu deletares a tua conta.",
-    "breachTitle": "Violação de dados",
-    "breachBody": "Se o Kanka for alvo de uma violação de dados envolvendo dados pessoais, relataremos prontamente às autoridades locais, bem como aos usuários envolvidos."
+    "title": "Como protegemos teus dados",
+    "lead": "Hospedamos teu mundo na União Europeia, criptografamos tua conexão e fazemos backup do banco de dados duas vezes por dia.",
+    "hostingTitle": "Onde guardamos teu mundo",
+    "hostingBody": "Guardamos teus dados nos servidores da Hetzner na Alemanha e da Amazon Web Services na União Europeia. O Kanka usa vários servidores e temos um plano para restabelecer o serviço em caso de falha.",
+    "backupsTitle": "Backups e recuperação",
+    "backupsBody": "Fazemos backup do banco de dados duas vezes por dia e testamos a restauração regularmente. Se quiseres guardar uma cópia, podes exportar teu mundo nas configurações dele, mesmo no plano gratuito.",
+    "commsTitle": "Tua conexão com o Kanka",
+    "commsBody": "O Kanka usa HTTPS para criptografar os dados que circulam entre teu navegador e nossos servidores. Isso inclui a senha que digitas ao entrar na conta e as anotações que salvas no teu mundo.",
+    "creditTitle": "Pagamentos com cartão",
+    "creditBody": "A Stripe processa os pagamentos com cartão. O Kanka guarda a bandeira e os últimos quatro dígitos para que possas identificar o cartão cadastrado. Nunca armazenamos o número completo.",
+    "logsTitle": "Registros técnicos",
+    "logsBody": "Quando algo dá errado, consultamos os registros técnicos para descobrir a causa. Apagamos esses registros regularmente. Se excluíres tua conta, os registros vinculados a ela serão apagados automaticamente.",
+    "retention": "Quais dados coletamos e por quanto tempo os guardamos",
+    "breachTitle": "Em caso de vazamento de dados",
+    "breachBody": "Se um vazamento afetar teus dados pessoais, avisaremos a ti e às autoridades locais competentes o quanto antes."
   },
   "pressKit": {
     "title": "Kit de imprensa",
@@ -1105,8 +1104,8 @@
       "description": "Acesse a documentação da API REST do Kanka e crie integrações, bots ou ferramentas personalizadas para suas campanhas."
     },
     "security": {
-      "title": "Segurança, Privacidade e Backups no Kanka",
-      "description": "Saiba como o Kanka hospeda, protege e faz backup dos seus mundos e campanhas, com exportação completa disponível a qualquer momento."
+      "title": "Segurança e backups no Kanka",
+      "description": "Descobre onde guardamos teu mundo, como protegemos tua conexão e com que frequência fazemos backup dos teus dados."
     },
     "press-kit": {
       "title": "Kit de Imprensa do Kanka — Logos e Informações Oficiais",

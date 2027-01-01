@@ -3,9 +3,7 @@
       title="Terms & Conditions"
       lead="Effective date: Jul 12, 2023" />
 
-
-  <Section align="left">
-
+  <article class="prose reading mx-auto max-w-3xl px-5 py-10 md:py-14">
     <h2 class="text-purple" id="agreement-to-terms"><a href="#agreement-to-terms">AGREEMENT TO TERMS</a></h2>
 
     <p>These Terms and Conditions constitute a legally binding agreement made between you, whether personally or on behalf of an entity (“you”) and Kanka (“we,” “us” or “our”), concerning your access to and use of the www.kanka.io website as well as any other media form, media channel, mobile website or mobile application related, linked, or otherwise connected thereto (collectively, the “Site”).</p>
@@ -105,7 +103,7 @@
     <p>These Terms and Conditions and any policies or operating rules posted by us on the Site constitute the entire agreement and understanding between you and us. Our failure to exercise or enforce any right or provision of these Terms and Conditions shall not operate as a waiver of such right or provision.</p>
 
     <p>If any provision or part of a provision of these Terms and Conditions is determined to be unlawful, void, or unenforceable, that provision or part of the provision is deemed severable from these Terms and Conditions and does not affect the validity and enforceability of any remaining provisions.</p>
-    </Section>
+  </article>
 </template>
 
 <script setup lang="ts">
